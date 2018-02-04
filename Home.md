@@ -1,1 +1,1 @@
-<welcome message and page map> 
+*welcome message and page map*
