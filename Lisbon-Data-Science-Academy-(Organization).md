@@ -5,6 +5,15 @@ It was started in June 2017 by a group of [volunteers](link_to_team) who love da
 
 The scope of the organization may grow through time. For now, that's all it does.  
 
+## Mission and Vision
+
+### Mission: 
+To help people become entry-level data scientists
+
+### Vision
+Create the learning community for data science in Lisbon
+
+
 ## Objectives / Charter 
 It's stated objectives are (...) 
 
