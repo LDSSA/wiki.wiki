@@ -1,1 +1,1 @@
-Welcome to the wiki!
+<welcome message and page map> 
