@@ -8,10 +8,10 @@ The scope of the organization may grow through time. For now, that's all it does
 ## Mission and Vision
 
 ### Mission
-To help people become entry-level data scientists
+> To help people become entry-level data scientists
 
 ### Vision
-Create the learning community for data science in Lisbon
+> Create the learning community for data science in Lisbon
 
 ## Key principles
 * Independent (not owned by any company)
