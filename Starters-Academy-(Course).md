@@ -2,14 +2,33 @@
 
 The Lisbon Data Science Starters Academy is a regular course, consisting of approximately 25 Learning Units, 6 Hackathons and 1 capstone project. It should not be mistaken for the Lisbon Data Science Academy, which is the organization that runs the courses.
 
-# Structure 
+## Structure 
+- Learning Units 
+- Hackathons 
+- Capstone Project 
 
-# Target 
+## Target
+- Python programmers 
+- Peeps who want to enter data science as a profession 
 
-# Participating 
+## Curriculum
+- Show current curriculum 
 
-# Honor code 
+## Participating as a student  
+- How to apply 
+- Time 
 
-# Contributing 
+## Honor code 
+- Detail the highlights here, and link to full doc 
 
-# Commitment to Open Source 
+## Participating as an instructor 
+- Detail highlights here, and link to full doc 
+
+## Participating as a monitor 
+- Detail highlights here, and link to full doc 
+
+## Participating as non-technical staff 
+- Detail highlights here, and link to full doc 
+
+## Commitment to Open Source 
+- Explain highlights and link to how to copy 
