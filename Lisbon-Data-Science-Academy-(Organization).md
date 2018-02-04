@@ -25,9 +25,9 @@ The scope of the organization may grow through time. For now, that's all it does
 The meetup is run by a group of unpaid volunteers.  
 
 The founding members, responsible for setting up the organizing body are:
-* Ricardo Pereira
-* Sam Hopkins 
-* Pedro Fonseca
+* Ricardo Pereira - CEO 
+* Sam Hopkins - Head Teacher 
+* Pedro Fonseca - Curriculum Lead
 
 The confirmed instructors for the Spring Edition of 2018 are: 
 * Maria (Chi) Dominguez 
