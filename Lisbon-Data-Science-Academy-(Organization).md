@@ -29,6 +29,13 @@ The founding members, responsible for setting up the organizing body are:
 * Sam Hopkins 
 * Pedro Fonseca
 
+The confirmed instructors for the Spring Edition of 2018 are: 
+* Maria (Chi) Dominguez 
+* Hugo Lopes 
+* João Rodrigues 
+* João Ascensão 
+<to be completed> 
+
 ## Main objectives 
 
 * Taking people with basic understanding of the Python programming language and teaching them the basics of data science, including:
@@ -36,7 +43,7 @@ The founding members, responsible for setting up the organizing body are:
    * Classification and Regression 
    * Validation techniques 
 * Developing the Lisbon data science community, and bring people interested in data science together. 
-* Filling the growing need of Data Scientists in industry.
+* Filling the growing need for Data Scientists in industry.
 
 
 ## Target audience
