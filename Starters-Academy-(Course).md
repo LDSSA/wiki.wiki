@@ -22,6 +22,14 @@ _It should not be mistaken for the [Lisbon Data Science Academy](https://github.
 - How to apply 
 - Time 
 
+## Application Process and Acceptance Criteria
+The organizing body will attempt to select students that will gain the most from the coursework. In order to do this, we must filter students to ensure that they (1) have enough skills that they will be able to keep up with the coursework and (2) do not already have deep knowledge in all subject matter to be taught.
+
+### In greater detail: 
+Students will be required to provide proof of minimum proficiency in python
+A simple website will be provided to accept submissions (including the coding exercise to prove minimum proficiency in python)
+Students that are obviously experts in all subjects to be presented will be rejected
+
 ## Honor code 
 - Detail the highlights here, and link to full doc 
 
