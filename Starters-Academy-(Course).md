@@ -20,7 +20,7 @@ _Learning Units_ are the backbone of the Academy coursework. They consist of
 3. An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises.
 
 ### Hackathons 
-_Hackathons _ are longer and less structured exercises, often done in teams, in which the students must complete a relatively advanced project. Hackathons require the students to make use of the skills they learned in the _Learning Units_, but also to excel at teamwork and communication. Hackathons are graded both on the technical performance of the teams and on their presentation / communication. 
+_Hackathons_ are longer and less structured exercises, often done in teams, in which the students must complete a relatively advanced project. Hackathons require the students to make use of the skills they learned in the _Learning Units_, but also to excel at teamwork and communication. Hackathons are graded both on the technical performance of the teams and on their presentation / communication. 
 
 Hackathons consist of: 
 1. A set of instructions 
