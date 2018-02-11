@@ -7,11 +7,34 @@ As of its second edition (Spring 2018) it consists of approximately 25 Learning 
 _It should not be mistaken for the [Lisbon Data Science Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)), which is the organization responsible for running the course._
 
 ## Structure 
-- Learning Units 
-- Hackathons 
-- Capstone Project 
 
-## Target
+### Bootcamp days 
+The _Bootcamp_ is a 3-day event that kicks off each Academy. Ideally it will coincide with a long weekend, but may sometimes be a weekend + 1 day. 
+
+During the _Bootcamp_ the students and teachers will be in the same building for 10 hours per day, and the students will go through their first 20 _Learning Units_. The _Bootcamp_ ends with the first _Hackathon_. 
+
+### Learning Units 
+_Learning Units_ are the backbone of the Academy coursework. They consist of 
+1. A guide or presentation
+2. An example notebook, which explains the concepts and shows how to solve the problems
+3. An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises.
+
+### Hackathons 
+_Hackathons _ are longer and less structured exercises, often done in teams, in which the students must complete a relatively advanced project. Hackathons require the students to make use of the skills they learned in the _Learning Units_, but also to excel at teamwork and communication. Hackathons are graded both on the technical performance of the teams and on their presentation / communication. 
+
+Hackathons consist of: 
+1. A set of instructions 
+2. A submissions platform for students to submit their answers 
+3. A presentations stage, where each team must present their methodology. 
+4. A leaderboard for students to know where they stand in the rankings 
+
+### Challenges 
+Challenges are sets of _Learning Units_ and _Hackathons_. After the _Bootcamp_, students must complete 5 challenges to graduate. 
+
+### Capstone  
+The _Capstone_ is the final _Challenge_. Unlike the others, the _Capstone_ must be completed individually, and requires a grade of at least 80% in order for the student to graduate.  
+
+## Target audience
 - Python programmers 
 - Peeps who want to enter data science as a profession 
 
