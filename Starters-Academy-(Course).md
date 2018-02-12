@@ -56,7 +56,17 @@ For an idea of whether you have enough skills of each, consider the following:
 Can you `cd` around? Do you know how to `ls` and `pwd`? Do you shiver when you see `rm -rf *`? You'll be fine. 
 
 #### Python
-You should be able to do all the basic programming stuff (_flow control_, _list comprehensions_, _object-oriented programming_), but don't need to be able to do anything too fancy.  
+You should be able to do the following: 
+- if and else statements
+- for loops
+- handle arrays and tuples (including slicing)
+- handle lists and dictionaries (including list comprehension)
+- string manipulation
+- data types (like int, float, string and how to convert variables between them)
+- define and use functions
+- lambda functions and map
+- try except statements
+- basics of OOP (like what's a class, how to instantiate one and use methods from the class)
 
 #### Git
 you will be expected to use the most frequent Git commands (`pull`, `push`, `add`, `commit`, `checkout`) quite frequently, but nothing much more sophisticated. If I'm being completely honest, [**this**](https://imgs.xkcd.com/comics/git.png) is all the Git that most data scientists know, and we seem to get along fine. 
