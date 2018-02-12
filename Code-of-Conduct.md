@@ -10,7 +10,9 @@ Students found (even retroactively) to have cheated on the application tests wil
 
 ### Academic integrity on all assignments and exercises  
 Your answers to homework, quizzes, and exams must be your own work (except for assignments that explicitly permit collaboration).
+
 You may not share your solutions to homework, quizzes, or exams with anyone else unless explicitly permitted by the instructor. This includes anything written by you, as well as any official solutions provided by the course staff.
+
 You may not engage in any other activities that will dishonestly improve your results or dishonestly improve or damage the results of others. Plagiarism may result in permanent exclusion from the Academy. 
 
 ### Hints, not answers! 
@@ -18,7 +20,9 @@ When students are stuck on an assignment, they can (and should!) reach out to ot
 
 Please **do not share the code solutions** with fellow students or anywhere online, as it is important that they manage to get the answers themselves so that the logic "sinks in" on their own merits. 
 
-Having answers posted on slack channels, GitHub issues etc makes the temptation to look up the answer too great. Posting code answers online will be considered a breach of the code of conduct that will result in a warning. Repeated and intentional postings of answers can result in eventual suspension of the offending student, mentor or instructor. When in doubt, ask a mentor for advice on whether something is a hint or if infringes the code of conduct.  
+Having answers posted on slack channels, GitHub issues etc makes the temptation to look up the answer too great. Posting code answers online will be considered a breach of the code of conduct that will result in a warning. 
+
+Repeated and intentional postings of answers can result in eventual suspension of the offending student, mentor or instructor. When in doubt, ask a mentor for advice on whether something is a hint or if infringes the code of conduct.  
 
 ### Plagiarism
 Plagiarism is when you copy words, ideas, or any other materials from another source without giving credit. Plagiarism is unacceptable in any academic environment and is a serious violation of the Academy's Honor Code.
