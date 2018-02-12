@@ -50,11 +50,10 @@ The organizing body will attempt to select students that will gain the most from
 Students will be required to provide proof of minimum proficiency in python. A simple website will be provided to accept submissions (including the coding exercise to prove minimum proficiency in python). Students that are obviously experts in all subjects to be presented will be rejected.
 
 ### Cost to students  
-In order to help ensure students are committed to the class and to cover the organizing costs, the organizing body feels that there should be a nominal investment from each student will be required. 
+While not a profit-making organization, the Academy has a cost to students, to ensure that it is sustainable in the long term and that the students are committed to the learning experience. This cost to students is however much lower than for-profit initiatives, as the teaching staff is volunteer based. All revenues are re-invested into future editions of the Academy, or donated to Python based Open Source initiatives. 
 
-
-### Honor code 
-- Detail the highlights here, and link to full doc 
+### Code of Conduct  
+The Academy operates under a strict [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct), based on documents by Coursera and Pydata. Please read the Code of Conduct in full before applying. 
 
 ## Participating as an instructor 
 - Detail highlights here, and link to full doc 
