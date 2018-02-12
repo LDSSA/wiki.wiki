@@ -14,12 +14,12 @@ The scope of the organization may grow through time. For now, that's all it does
 > Create the learning community for data science in Lisbon
 
 ## Key principles
-* Independent (not owned by any company)
-* Collaborative
-* Nonprofit
-* Open-source 
-* Inclusive (hence open)
-* Geeky
+> **Independent**    - the Academy has volunteers from many companies and Academia, and is run only for Education 
+> **Collaborative**  - we volunteer our time at the Academy because we believe we can make a better world  
+> **Not for profit** - the Academy re-invests revenues back into students' education   
+> **Open-source**    - OS rocks!   
+> **Inclusive (hence open)** - no discrimination on gender, orientation, religion, color, or nationality   
+> **Geeky**          - we're all geeks, and happy about it   
 
 # Organizing body
 The meetup is run by a group of unpaid volunteers.  
@@ -44,11 +44,3 @@ The confirmed instructors for the Spring Edition of 2018 are:
    * Validation techniques 
 * Developing the Lisbon data science community, and bring people interested in data science together. 
 * Filling the growing need for Data Scientists in industry.
-
-
-## Target audience
-- Students at University level
-- Professionals in technical or analytical fields 
-- Self-taught data science enthusiasts
-_Note: This might require updating, as it feels written for the course, rather than for the organization_
-
