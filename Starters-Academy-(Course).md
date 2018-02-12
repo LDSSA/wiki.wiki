@@ -61,7 +61,7 @@ You should be able to do all the basic programming stuff (_flow control_, _list 
 #### Git
 you will be expected to use the most frequent Git commands (`pull`, `push`, `add`, `commit`, `checkout`) quite frequently, but nothing much more sophisticated. If I'm being completely honest, [**this**](https://imgs.xkcd.com/comics/git.png) is all the Git that most data scientists know, and we seem to get along fine. 
 
-Quantitative skills are highly encouraged: if you have a good basis of university level algebra and statistics that will definitely help. 
+Quantitative skills are highly encouraged: if you have a good basis of university level algebra and statistics that will definitely help. Mostly the Academy requires the kind of skills that results from having an education or working experience in the fields of (but not only) Engineering, Physics, Mathematics, Management, Economics, etc.. 
 
 ### Application Process and Acceptance Criteria
 We wish to ensure that the students that participate take full advantage of the course. In order to do this, we must filter students to ensure that they (1) have enough skills that they will be able to keep up with the coursework and (2) do not already have deep knowledge in all subject matter. 
