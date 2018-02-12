@@ -42,9 +42,6 @@ The _Capstone_ is the final _Challenge_. Unlike the others, the _Capstone_ must 
 - Python programmers 
 - Peeps who want to enter data science as a profession 
 
-## Curriculum
-- Show current curriculum 
-
 ## Participating as a Student 
 
 ### Application Process and Acceptance Criteria
