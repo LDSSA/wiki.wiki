@@ -44,10 +44,36 @@ The _Capstone_ is the final _Challenge_. Unlike the others, the _Capstone_ must 
 
 ## Participating as a Student 
 
-### Application Process and Acceptance Criteria
-The organizing body will attempt to select students that will gain the most from the coursework. In order to do this, we must filter students to ensure that they (1) have enough skills that they will be able to keep up with the coursework and (2) do not already have deep knowledge in all subject matter. 
+### Pre-requisites 
+The Lisbon Data Science Starters Academy is for [spoiler alert...] Starters! 
 
-Students will be required to provide proof of minimum proficiency in python. A simple website will be provided to accept submissions (including the coding exercise to prove minimum proficiency in python). Students that are obviously experts in all subjects to be presented will be rejected.
+No prior knowledge of Data Science is required. 
+
+Comfort with the Python language and [super-basic] Git are however a pre-requisite.  Python and Git will not be taught. 
+
+For an idea of whether you have enough skills of each, consider the following: 
+###### Unix
+
+###### Python
+You should be able to do all the basic programming stuff (`flow control`, `list comprehensions`, `object-oriented programming`), but don't need to be able to do anything too fancy.  
+
+######Git: 
+you will be expected to use the most frequent Git commands (`pull`, `push`, `add`, `commit`, `checkout`) quite frequently, but nothing much more sophisticated. If I'm perfectly honest, [this](https://imgs.xkcd.com/comics/git.png) has done it for me for over 5 years. 
+
+Quantitative skills are highly encouraged: if you have a good basis of university level algebra and statistics that will definitely help. 
+
+### Application Process and Acceptance Criteria
+We wish to ensure that the students that participate take full advantage of the course. In order to do this, we must filter students to ensure that they (1) have enough skills that they will be able to keep up with the coursework and (2) do not already have deep knowledge in all subject matter. 
+
+Students will be required to provide proof of minimum proficiency in python. A simple website will be provided to accept submissions (including the coding exercise to prove minimum proficiency in python). Students with either (1) insufficient Python skills or (2) who are obviously experts in all subjects to be presented will be rejected.
+
+#### Who should apply
+* Technical professionals who want to break into the wonderful world of Data Science 
+* Students of technical fields who wish to make data science their first job 
+* Technically minded people with little formal training but who are strong self learners (we check skills, not CVs)
+
+#### Who should **not** apply
+* People who do not have a comfortable working knowledge of Python. You'll be frustrated, bored, and we won't be able to help you with basic code questions. If you aren't familiar with Python we suggest doing the wonderful [Codecademy Python Course](https://www.codecademy.com/learn/learn-python). If you can  
 
 ### Cost to students  
 While not a profit-making organization, the Academy is not free, to ensure that it is sustainable in the long-term, and that the students are committed to the learning experience. The fees are much lower than for-profit initiatives, as the teaching staff is volunteer based. All revenues are re-invested into future editions of the Academy, or donated to Python-based Open Source initiatives. 
