@@ -1,8 +1,8 @@
-Applications to the Lisbon Data Science Starters Academy are designed to be fair and equal to anyone who wants to join. They function on a first-come-first-served basis, with a test that requires students to show that they have sufficient skills to participate (see [pre-requisites](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#pre-requisites)). 
+Applications to the [**Lisbon Data Science Starters Academy**](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)) are designed to be fair and equal to anyone who wants to join. Candidates are accepted in "calls", with acceptance on a first-come-first-served basis, with a test that requires students to show that they have sufficient skills to participate (see [**pre-requisites**](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#pre-requisites)). 
 
-The test is relatively basic, and aims to test whether you will be able to take full advantage of the Academy, without being stuck in technical implementation problems. It is a test for _sufficiency_, meaning we're not aiming to take "the best", just to confirm that your skills are sufficient. 
+The test is quite basic and aims to test whether you will be able to take full advantage of the Academy, without being stuck in technical implementation problems. It is a test for _sufficiency_, meaning we're not aiming to take "the best", just to confirm that your skills are sufficient. 
 
-The test should take ~30 minutes to complete, and you will have an entire weekend to do so, at your leasure. Please read the [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, as it explains how cheating will not be tolerated.  
+The test should take ~30 minutes to complete, and you will have an entire weekend to do so, at your leasure. Please read the [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, as it explains how cheating will not be tolerated.  
 
 The [_**PROVISIONAL, DATES ARE NOT YET CONFIRMED**_] application process is as follows: 
 
