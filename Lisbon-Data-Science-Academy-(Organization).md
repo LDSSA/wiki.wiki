@@ -8,10 +8,10 @@ The scope of the organization may grow through time. For now, that's all it does
 ## Mission and Vision
 
 ### Mission
-> To help people become entry-level data scientists
+> _**To help people become entry-level data scientists**_
 
 ### Vision
-> Create the learning community for data science in Lisbon
+> _**Create the learning community for data science in Lisbon**_
 
 ## Key principles
 > **Independent**    - the Academy has volunteers from many companies and Academia, and is run only for Education 
@@ -21,7 +21,7 @@ The scope of the organization may grow through time. For now, that's all it does
 > **Inclusive (hence open)** - no discrimination on gender, orientation, religion, color, or nationality   
 > **Geeky**          - we're all geeks, and happy about it   
 
-# Organizing body
+## Organizing body
 The meetup is run by a group of unpaid volunteers.  
 
 The founding members, responsible for setting up the organizing body are:
