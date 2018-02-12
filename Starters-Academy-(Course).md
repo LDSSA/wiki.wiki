@@ -53,11 +53,12 @@ Comfort with the Python language and [super-basic] Git are however a pre-requisi
 
 For an idea of whether you have enough skills of each, consider the following: 
 ###### Unix
+Can you `cd` around? Do you know how to `ls` and `pwd`? Do you shiver when you see `rm -rf *`? You'll be fine. 
 
 ###### Python
 You should be able to do all the basic programming stuff (_flow control_, _list comprehensions_, _object-oriented programming_), but don't need to be able to do anything too fancy.  
 
-######Git: 
+###### Git: 
 you will be expected to use the most frequent Git commands (`pull`, `push`, `add`, `commit`, `checkout`) quite frequently, but nothing much more sophisticated. If I'm being completely honest, [**this**](https://imgs.xkcd.com/comics/git.png) is all the Git that most data scientists know, and we seem to get along fine. 
 
 Quantitative skills are highly encouraged: if you have a good basis of university level algebra and statistics that will definitely help. 
