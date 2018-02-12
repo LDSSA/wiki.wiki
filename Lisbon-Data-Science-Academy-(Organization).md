@@ -52,19 +52,3 @@ The confirmed instructors for the Spring Edition of 2018 are:
 - Self-taught data science enthusiasts
 _Note: This might require updating, as it feels written for the course, rather than for the organization_
 
-## Organization Design and Responsibilities 
-(...) 
-
-### Dictators for Life
-(...)
- 
-### Instructors 
-(...)
-
-### Monitors 
-(...) # <-- or are these associated with an Academy (Event)? 
-
-
-
-
-
