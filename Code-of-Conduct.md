@@ -1,7 +1,7 @@
 # Lisbon Data Science Academy Code of Conduct 
 _(closely based on the [Coursera honour code](https://learner.coursera.help/hc/en-us/articles/209818863-Coursera-Honor-Code) and the [Pydata code of conduct](https://pydata.org/code-of-conduct.html))_
 
-Students are expected to follow the LDSSA Honor Code, in letter and in spirit. Failure to do so may result in permanent exclusion from the Academy.
+Students are expected to follow the LDSSA Honor Code, in letter and in spirit. 
 
 ### Application to the Academy 
 Your application to the Academy must consist entirely of your own work, done without assistance from more experienced programmers.  
@@ -9,7 +9,14 @@ Your application to the Academy must consist entirely of your own work, done wit
 ### Academic integrity on all assignments and exercises  
 Your answers to homework, quizzes, and exams must be your own work (except for assignments that explicitly permit collaboration).
 You may not share your solutions to homework, quizzes, or exams with anyone else unless explicitly permitted by the instructor. This includes anything written by you, as well as any official solutions provided by the course staff.
-You may not engage in any other activities that will dishonestly improve your results or dishonestly improve or damage the results of others.
+You may not engage in any other activities that will dishonestly improve your results or dishonestly improve or damage the results of others. Plagiarism may result in permanent exclusion from the Academy. 
+
+### Hints, not answers! 
+When students are stuck on an assignment, they can (and should!) reach out to other students and mentors for help. The code of conduct is to answer such requests with hints. These can be, for instance, a link to some documentation, or a reference of what the logic should be, and (if nothing else works) pseudo code with the sequence to follow.
+
+Please **do not share the code solutions** with fellow students or anywhere online, as it is important that they manage to get the answers themselves so that the logic "sinks in" on their own merits. 
+
+Having answers posted on slack channels, GitHub issues etc makes the temptation to look up the answer too great. Posting code answers online will be considered a breach of the code of conduct that will result in a warning. Repeated and intentional postings of answers can result in eventual suspension of the offending student, mentor or instructor. When in doubt, ask a mentor for advice on whether something is a hint or if infringes the code of conduct.  
 
 ### Plagiarism
 Plagiarism is when you copy words, ideas, or any other materials from another source without giving credit. Plagiarism is unacceptable in any academic environment and is a serious violation of the Academy's Honor Code.
