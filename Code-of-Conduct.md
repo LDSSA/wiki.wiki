@@ -4,7 +4,7 @@ _(closely based on the [Coursera honour code](https://learner.coursera.help/hc/e
 Students are expected to follow the LDSSA Honor Code, in letter and in spirit. 
 
 ### Application to the Academy 
-Your application to the Academy must consist entirely of your own work, done without assistance from more experienced programmers.  
+Your application to the Academy must consist entirely of your own work, done without assistance from more experienced programmers. Cheating on any stage of the Academy is a grave infringement of the Code of Conduct, and is especially serious on the application tests as it means exlucing another student who would want to participate. Students found (even retroactively) to have cheated on the application tests will be expelled, with not right to refund or redress. Remember: the test exists to make sure you have the skills to fully enjoy the Academy, so cheating is counter-productive for everyone. 
 
 ### Academic integrity on all assignments and exercises  
 Your answers to homework, quizzes, and exams must be your own work (except for assignments that explicitly permit collaboration).
