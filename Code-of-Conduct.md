@@ -1,5 +1,5 @@
 # Lisbon Data Science Academy Code of Conduct 
-(closely inspired by the [Coursera honour code](https://learner.coursera.help/hc/en-us/articles/209818863-Coursera-Honor-Code) and the [Pydata code of conduct](https://pydata.org/code-of-conduct.html))
+_(closely based on the [Coursera honour code](https://learner.coursera.help/hc/en-us/articles/209818863-Coursera-Honor-Code) and the [Pydata code of conduct](https://pydata.org/code-of-conduct.html))_
 
 Students are expected to follow the LDSSA Honor Code, in letter and in spirit. Failure to do so may result in permanent exclusion from the Academy.
 
