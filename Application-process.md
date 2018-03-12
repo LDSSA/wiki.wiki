@@ -32,9 +32,28 @@ It is quite likely that this first wave will complete all 50 vacancies. Should t
 
 ## Selection Process
 
+### Test
+
 The most important date for the student is the application date. The application date is the date
 that applicants are ordered by when selecting the top 50 that are able to complete the python
 test within the given time. 
 
 To be clear: the date that matters is the time in which you *apply*. *Not* when you complete your test or the relative score you get on the test because it is pass-fail. You can either get more than X% on the test or you
 don't. This exact percentage is TBD.
+
+### Payment
+
+Once the test period has closed and the 50 applicants have been selected, you will be asked to pay via
+bank transfer. Once the payment is made via bank transfer, your ticket is reserved!
+
+If we don't hear anything back from you or you tell us that you are no longer planning on participating
+in the Academy, we will then continue down application date ordered list of applicants and offer
+the seat to the next eligible person.
+
+For example, take the following events:
+
+- Sam is the 50th person to fill in the application form and pass the test
+- Ricardo is the 51st person to fill in the application form and pass the test
+- Sam is asked to make the bank transfer
+- Sam has decided he doesn't want to participate
+- Ricardo is offered the seat, makes the transfer, and enters the Academy
