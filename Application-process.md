@@ -25,7 +25,7 @@ The [_**PROVISIONAL, DATES ARE NOT YET CONFIRMED**_] application process is as 
 1. **March 23th, 11 PM (Friday):** Applications close for wave #1   
 1. **March 24th, 09 AM (Saturday):** Python tests sent out to applicants    
 1. **March 26th, 11 PM (Sunday):** End date for submitting Python tests 
-1. **April 1st, 09 AM (Saturday):** All tests scored. Qualifying students can now pay the fees and secure their place in the Academy.
+1. **April 1st, 09 AM (Sunday):** All tests scored. Qualifying students can now pay the fees and secure their place in the Academy.
 1. **April 4th, 23 PM (Wednesday):** Last day to pay the fee and secure place. 
 
 It is quite likely that this first wave will complete all 50 vacancies. Should there be any free places left (for instance due to a high rejection rate in the Python test), a new wave of applications may be re-open, but this is not guaranteed. 
