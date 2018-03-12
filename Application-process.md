@@ -2,7 +2,7 @@ Applications to the [**Lisbon Data Science Starters Academy**](https://github.co
 
 The test is quite basic and aims to test whether you will be able to take full advantage of the Academy, without being stuck in technical implementation problems. It is a test for _sufficiency_, meaning we're not aiming to take "the best", just to confirm that your skills are sufficient. 
 
-The test should take ~30 minutes to complete, and you will have an entire weekend to do so, at your leasure. (please read the [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, cheating will not be tolerated).  
+The test should take ~1 hour to complete, and you will have an entire weekend to do so, at your leisure. (please read the [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, cheating will not be tolerated).  
 
 The [_**PROVISIONAL, DATES ARE NOT YET CONFIRMED**_] application process is as follows: 
 
