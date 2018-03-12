@@ -19,6 +19,8 @@ or detect cheating. Instead, we ask that, when applying and taking the test, you
 
 ## Important dates
 
+The official calendar is [here](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_gjrjsr1q3q7ns42mgg38e7i4f0%40group.calendar.google.com&ctz=Europe%2FLisbon).
+
 The [_**PROVISIONAL, DATES ARE NOT YET CONFIRMED**_] application process is as follows: 
 
 1. **March 16th, 09 AM (Friday):** Applications open for wave #1   
@@ -30,7 +32,7 @@ The [_**PROVISIONAL, DATES ARE NOT YET CONFIRMED**_] application process is as 
 
 It is quite likely that this first wave will complete all 50 vacancies. Should there be any free places left (for instance due to a high rejection rate in the Python test), a new wave of applications may be re-open, but this is not guaranteed. 
 
-## Selection Process
+## Selection Criteria and Process
 
 ### Test
 
