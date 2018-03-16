@@ -21,7 +21,7 @@ or detect cheating. Instead, we ask that, when applying and taking the test, you
 
 The official calendar is [here](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_gjrjsr1q3q7ns42mgg38e7i4f0%40group.calendar.google.com&ctz=Europe%2FLisbon).
 
-The [_**PROVISIONAL, DATES ARE NOT YET CONFIRMED**_] application process is as follows: 
+The application process is as follows: 
 
 1. **March 17th, 09 AM (Friday):** First wave of applications starts and you receive a python challenge   
 1. **March 25th, 11 PM (Friday):** First wave ends, all tests need to be submitted by midnight   
