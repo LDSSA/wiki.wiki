@@ -23,7 +23,7 @@ The official calendar is [here](https://calendar.google.com/calendar/embed?src=l
 
 The [_**PROVISIONAL, DATES ARE NOT YET CONFIRMED**_] application process is as follows: 
 
-1. **March 16th, 09 AM (Friday):** Applications open for wave #1   
+1. **March 17th, 09 AM (Friday):** Applications open for wave #1   
 1. **March 23th, 11 PM (Friday):** Applications close for wave #1   
 1. **March 24th, 09 AM (Saturday):** Python tests sent out to applicants    
 1. **March 26th, 11 PM (Sunday):** End date for submitting Python tests 
