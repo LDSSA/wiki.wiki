@@ -23,12 +23,18 @@ The official calendar is [here](https://calendar.google.com/calendar/embed?src=l
 
 The application process is as follows: 
 
-1. **March 17th, 09 AM (Friday):** First wave of applications starts and you receive a python challenge   
-1. **March 25th, 11 PM (Friday):** First wave ends, all tests need to be submitted by midnight   
-1. **March 26th - 27th @11 PM(Sunday):** Payment for the first wave
-1. **March 28th, 09 AM (Sunday):** Second wave of applications starts and you receive a python challenge
-1. **April 1st, 11 PM (Wednesday):** Second wave ends, all tests need to be submitted by midnight
-1. **April 1st - 3rd 11 PM (Wednesday):** Payments for the second wave
+1. March 17th, 09 AM (Friday):
+    - First wave of applications starts and you receive a python challenge   
+1. March 25th, 11 PM (Friday):
+    - First wave ends, all tests need to be submitted by midnight   
+1. March 26th - 27th @11 PM(Sunday):
+    - Payment for the first wave
+1. March 28th, 09 AM (Sunday):
+    - Second wave of applications starts and you receive a python challenge
+1. April 1st, 11 PM (Wednesday):
+    - Second wave ends, all tests need to be submitted by midnight
+1. April 1st - 3rd 11 PM (Wednesday):
+    - Payments for the second wave
 
 It is quite likely that this first wave will complete all 50 vacancies. Should there be any free places left (for instance due to a high rejection rate in the Python test), a new wave of applications may be re-open, but this is not guaranteed. 
 
