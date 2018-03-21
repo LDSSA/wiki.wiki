@@ -27,7 +27,7 @@ The application process is as follows:
     - First wave of applications starts and you receive a python challenge   
 1. March 25th, 11 PM (Friday):
     - First wave ends, all tests need to be submitted by midnight   
-1. March 26th - 27th @11 PM(Sunday):
+1. March 26th - 27th @11 PM(Tuesday):
     - Payment for the first wave
 1. March 28th, 09 AM (Sunday):
     - Second wave of applications starts and you receive a python challenge
