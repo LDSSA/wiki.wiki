@@ -1,5 +1,7 @@
 # Areas of Responsibility
 
+![Areas of Responsibility](https://i.imgur.com/GPmHS5Z.png)
+
 The purpose of defining Areas of Responsibility is so that when a task needs to get done
 
 1. The task can be unambiguously assigned to someone
