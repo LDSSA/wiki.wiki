@@ -161,3 +161,8 @@ Sam Hopkins
 
 - Ensure that big organization-critical tasks are done
 - This includes writing job descriptions, getting bank account, strategies are written
+
+## Final Notes
+
+If you have issues deciding where a task should go, feel free to contact Sam directly! It is
+his responsibility to make sure that everyone is happily contributing :-)
