@@ -41,6 +41,8 @@ of the kinds of tasks that fall under each one.
 
 ### Ops
 
+#### Primary Enabler
+
 Nuno Reis
 
 #### Primary Responsibilities
@@ -51,6 +53,7 @@ Nuno Reis
 
 ### Curriculum Development
 
+#### Primary Enabler
 João Ascencão
 
 #### Primary Responsibilities
@@ -59,6 +62,8 @@ João Ascencão
 - Define the order in which these concepts should be taught
 
 ### Student Success
+
+#### Primary Enabler
 
 Ricardo Pereira
 
@@ -70,6 +75,8 @@ Ricardo Pereira
 
 ### Community
 
+#### Primary Enabler
+
 Elena Kolevska
 
 #### Primary Responsibilities
@@ -79,6 +86,8 @@ Elena Kolevska
 
 ### Helpdesk
 
+#### Primary Enabler
+
 Maria Dominguez
 
 #### Primary Responsibilities
@@ -86,6 +95,8 @@ Maria Dominguez
 - Answer or route questions that come in on open channels (info@, fb messenger, etc)
 
 ### Teaching
+
+#### Primary Enabler
 
 Sam Hopkins
 
@@ -97,6 +108,8 @@ Sam Hopkins
 
 ### Dev-Ops
 
+#### Primary Enabler
+
 Hugo Castilho
 
 #### Primary Responsibilities
@@ -107,6 +120,8 @@ Hugo Castilho
 
 ### Finance
 
+#### Primary Enabler
+
 Ricardo Pereira
 
 #### Primary Responsibilities
@@ -115,6 +130,8 @@ Ricardo Pereira
 
 ### Marketing
 
+#### Primary Enabler
+
 Carol Martins
 
 #### Primary Responsibilities
@@ -122,6 +139,8 @@ Carol Martins
 - TODO
 
 ### Organization Admin
+
+#### Primary Enabler
 
 Sam Hopkins
 
