@@ -136,7 +136,9 @@ Carol Martins
 
 #### Primary Responsibilities
 
-- TODO
+- Ensure that visibility and credibility of the academy is communicated
+- Identify target audiences
+- Set and execute communication strategies for audiences
 
 ### Organization Admin
 
@@ -148,7 +150,3 @@ Sam Hopkins
 
 - Ensure that big organization-critical tasks are done
 - This includes writing job descriptions, getting bank account, strategies are written
-
-## What do they contain
-
-## Tools
