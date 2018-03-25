@@ -1,8 +1,17 @@
 # Areas of Responsibility
 
-DRAFT
+The purpose of defining Areas of Responsibility is so that when a task needs to get done
 
-## What are they
+1. The task can be unambiguously assigned to someone
+1. Someone is responsible for ensuring that the task is done
+1. The task doesn't end up in no-mans-land
+
+If we can control for these 3 factors, the enjoyment of volunteer work for the Academy
+should stay much higher. Remember, we don't want tasks to be a source of stress
+so the process of distributing them and executing on them should have the smallest
+number of ambiguous steps as possible.
+
+## What exactly is an Area of Responsibility?
 
 An Area of Responsibility corresponds to a type of job that needs to be done in order
 for LDSA to achieve it's mission. This kind of organization design is obviously not
