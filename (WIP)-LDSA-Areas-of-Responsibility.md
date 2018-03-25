@@ -113,7 +113,8 @@ Sam Hopkins
 
 #### Primary Responsibilities
 
-- Ensure that instructional material is owned and delivered
+- Ensure that instructional material is owned and delivered. This includes assigning LUs to
+  instructors and making sure that they get done on schedule.
 - Ensuring that guest instructors clearly understand what is
   expected of them and make realistic commitments.
 
