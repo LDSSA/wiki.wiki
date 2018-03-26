@@ -134,7 +134,7 @@ Hugo Castilho
 
 #### Primary Enabler
 
-Ricardo Pereira
+Ricardo Pereira and Hugo Lopes
 
 #### Primary Responsibilities
 
