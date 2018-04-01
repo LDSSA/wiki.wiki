@@ -1,14 +1,22 @@
 # Teaching Philosophy 
 The Lisbon Data Science Academy has developed its own teaching philosophy, which is evolving over time. This document attempts to formalize it. 
 
-## Academy program structure 
-
 ## Practical over theoretical 
-
+- Enough theory to know what they are doing 
+- Assumption that they will learn by doing, and then go deeper 
 
 ## Teaching staff 
+- Industry expertise 
+- Strong communicators 
+- Volunteer with enough time 
+- Teachers, TAs and Monitors 
 
-## Learning units, big or large
+## Academy program structure overview, and main concepts  
+- Bootcamp, Specializations, Learning units, hackathons
+- Remote support 
+
+## Learning units
+
 A Learning Unit is a concept developed in the Academy. It is composed of the following: 
 #### 1. Teaching Notebooks (Jupyter Notebooks)
 The high granularity teaching should be done in the Teaching Notebooks. These should be sufficient to teach the materials on their own. We should assume that notebooks will be used in future for reference by the students, and therefore shouldn't assume that they remember a presentation or any other immediate context. 
@@ -18,22 +26,40 @@ It is critical that Teaching Notebooks also teach only the new concepts, and ref
 Optionally, a final section called _"If you want to learn more (optional)"_ can be added to guide interested students in their independent studies.  
 
 #### 2. Exercises with expected output (Jupyter Notebooks) 
+Exercises are notebooks that cover the material taught in the same learning unit's Teaching Notebooks. They are based on the Coursera idea of providing an expected output and ensuring the student only needs to worry about a highly granular piece of material. 
 
-#### 3. A presentation (optional)  
-Presentations are short, motivating introductions to the topic, which should explain only the trickiest concepts, without going into every detail of what is being taught. The main objective of a presentation is to ensure that the students understand "why" they are learning a topic, rather than teaching the full topic. 
+Most exercises will demand an exact answer (having therefore to control for random seeds, etc), while exercises which more concerned with workflow may have a slightly more open objective, such as exceeding a certain performance metric. Exercises should be done individual, and will be graded by an auto-grader. This auto-grader should test on the general case, as getting the expected output right can be done with brute-force (e.g. returning the expected output). 
+
+Example of exercise with expected output: 
+![Example of exercise with expected output](https://image.ibb.co/chQ7Kn/Screen_Shot_2018_04_01_at_3_03_42_PM.png)
+
+#### 3. Presentation (optional)  
+Presentations only happen in the Small Learning Units, as they are the ones that are taught in person. Presentations are short, motivating introductions to the topic, which should explain only the trickiest concepts, without going into every detail of what is being taught. 
+
+The main objective of a presentation is to ensure that the students understand "why" they are learning a topic, rather than teaching the full topic. 
  
+### Big vs small learning units 
 Learning units must be highly modular, and serve to teach highly related concepts. There are two types of Learning Units: 
 
-1. Small Learning Units (SLU) 
-SLUs are taught during the Bootcamp, and take 1 hour. They are the only Learning Units to contain in-person presentationsbe 
+#### 1. Small Learning Units (SLU) 
+SLUs are taught during the Bootcamp, and take 1 hour. They are the only Learning Units to contain in-person presentations. 
+The expected time split for students is: 
+- 15 minutes of presentation
+- 20 minutes of teaching material
+- 25 minutes of exercise. 
 
+#### 2. Large Learning Units (BLU) 
+BLUs form the backbone of the Academy after the Bootcamp ends. They do not contain presentations, as they will be done exclusively in remote mode. The total time a student is expected to spend on a BLU is 5 hours (this is a minimum requirement, but should be used by instructors as the guideline to avoid excessive content). 
+The time expected time split for students is: 
+- 2 hours of teaching materials 
+- 3 hours of exercise   
 
+A BLU should completely prepare the students for the Hackathon. 
 
-- Curate, expose, then guide 
-- Quick feedback loop 
-- High teacher to student ratio 
-- Communication skills and domain expertise
-- Teach modular concepts, then workflow 
-- Deeply integrated, sequential curriculum 
-- Assume no prior knowledge 
-- Learn remote, motivated in person 
+## Curate, expose, then guide 
+## Quick feedback loop 
+## High teacher to student ratio 
+## Teach modular concepts, then workflow 
+## Deeply integrated, sequential curriculum 
+## Assume no prior knowledge 
+## Learn remote, motivated in person 
