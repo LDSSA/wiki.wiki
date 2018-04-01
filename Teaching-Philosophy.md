@@ -1,9 +1,9 @@
-# Teaching Philosophy 
+# Teaching Philosophy
 The Lisbon Data Science Academy has developed its own teaching philosophy, which is evolving over time. This document attempts to formalize it. 
 
 ## Practical over theoretical 
 - Enough theory to know what they are doing 
-- Assumption that they will learn by doing, and then go deeper 
+- The assumption is that they will learn by doing, and then go deeper 
 
 ## Teaching staff 
 - Industry expertise 
