@@ -85,3 +85,14 @@ Example: [Step by step way to calculate Variance by hand](https://www.wikihow.co
 When making notebooks, it is inevitable that you will need to do a bit of extra code. This might be a few lines of pre-processing to get or make data to show the new concept (e.g. making a new DataFrame, or using `get_dummies`), or some matplotlib code to produce a good intuitive plot. 
 
 It is essential however that students be isolated from concepts that aren't the ones being taught. In other words, that they don't spend time looking at matplotlib code, because they can't tell what's core from what is peripheral. For this reason, it is best practice to use a small `utils.py` file at the top level where you hide all your code. Don't worry about making this clean or understandable, the student's shouldn't be peaking here. Here is an [example utils file](https://github.com/PedroGFonseca/preping_template_learning_unit/blob/master/SLU6_Intermediate_Statistics/utils.py), in this case for intermediate statistics. 
+
+## Suggested execution order
+Naturally this will depend on the instructor, but one good order to do this is
+> 1. Carefully read the [scope of your learning unit](https://docs.google.com/spreadsheets/u/3/d/14XVv6vx0NicWEGeYEE-rhLSxrqeevqTadP_NgbBUF70/edit#gid=0), and think about what the students should be able to do after they have finished  
+> 2. Google around and see how other people teach the concepts. 
+> 3. Write the Learning Notebook structure, with the headers for the concepts you will teach. This helps set the order and story you will be telling 
+> 4. Fill in the concent of the Learning Notebook 
+> 5. Build the Exercise Notebook. Don't worry too much about auto-grader at first, you can do that later. Remember that students will do this very slowly, so if it doesn't seem absurdly easy, it's probably too hard. 
+> 6. Add an optional (in case you've finished early) section to the examples notebook 
+> 7. Have the reviewer go through your content. The reviewer should now build the Examples Notebook ("cheat-sheet")
+> 8. With all materials approved, build the presentation. Keep it short on text, think of how you will be telling the story, and what images can support it. 
