@@ -57,8 +57,20 @@ While not strictly required for the Exercises to work, it is useful for the stud
 Great, now to evaluate that the student's implementation actually works. 
 <img src="https://image.ibb.co/dbGLKx/Screen_Shot_2018_04_08_at_9_17_45_PM.png" width="900" />  
 
-A couple of things to notice here. 
-1. The cell is now `Autograder tests` (this is relatively easy to get wrong and write `Autograder answer`, which will give you painful debugging problems).  
-2. The cell has points. If it raises errors, the student does not get those points. Make your entire Exercise Notebook's points sum 20, so that the grading system is coherent.  
-3. In this case, some tests were hidden, and others won't. There is generally no particular need to hide the tests, but sometimes the answer might be a string, and then it might be too tempting to look it up. Best use common sense here. 
+A few things to notice here:   
+1. The cell is now `Autograder tests` (this is relatively easy to get wrong and write `Autograder answer`, which will give you painful debugging problems).   
+2. The cell has points. If it raises errors, the student does not get those points. Make your entire Exercise Notebook's points sum 20, so that the grading system is coherent.   
+3. In this case, some tests were hidden, and others weren't. There is generally no particular need to hide the tests, but sometimes the answer might be a string, and then it might be too tempting to look it up. Best use common sense here.  
 4. Using `math.isclose` may be better than using `isequal` or `==`. For instance, in that last example, the correct answer was `-15.999999999999996`, so we compared it to `-16`, with a tolerance of `abs_tol=0.001`
+
+### Slightly more open form questions 
+
+Not all questions should be "insert code here". Sometimes we want to test them on their workflow, or ability to explore a dataset. 
+This is an example of how to make an open form answer, which can still be validated by the auto-grader (it will check if the answers in the `analysis` dictionary are correct, and if more than 1 answer is viable, the auto-grader's test can just do an `or` operation.
+ 
+<img src="https://image.ibb.co/bxO36c/Screen_Shot_2018_04_08_at_9_24_20_PM.png" width="900" />  
+
+Another good example of this might an exercise where the student must create a model and call it `model`, and the auto-grader checks that that model can predict a hidden test set and get a `roc_auc > 0.85`. 
+
+ ### Releasing the tests to other teachers and then to students 
+- TBD
