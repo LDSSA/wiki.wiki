@@ -105,7 +105,7 @@ Naturally this will depend on the instructor, but one good order to do this is
 
 #### How should I name my files? 
 The files should be named as follows: 
-> [Learning / Examples / Exercise] Notebook - SLUx - [name of learning unit]
+> **[Learning / Examples / Exercise] Notebook - SLUx - [name of learning unit]**  
 > e.g. Learning Notebook - SLU6 - Intermediate Statistics
 
 #### Any specifics about the presentation? 
@@ -113,9 +113,9 @@ Please use Google Slides, shared in anyone can view mode. Your link should be to
 
 #### But... can't I use [Keynote / Powerpoint / Pdf / RISE]? 
 It would be best if you didn't, so that it's easy for:
-> It to run on other people's computers during the presentations   
-> Students to be able to see it without installing anything  
-> Other people to copy it, change a slide or two, and have their presentation ready  
+- it to run on other people's computers during the presentations   
+- students to be able to see it without installing anything  
+- other people to copy it, change a slide or two, and have their presentation ready  
 
 ## Mind your timeline 
 
