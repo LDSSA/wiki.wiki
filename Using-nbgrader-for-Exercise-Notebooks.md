@@ -74,3 +74,8 @@ Another good example of this might an exercise where the student must create a m
 
  ### Releasing the tests to other teachers and then to students 
 - TBD
+
+### Solution to common problems (please add them here as you find and solve new ones) 
+
+#### `Solution detected in a non-solution cell`
+> Probably means you forgot to label a cell as Autograded answer. Go back to the notebook, `view —> cell toolbar —> create assignment`, and check if the cells are correctly labeled.
