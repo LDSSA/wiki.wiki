@@ -98,8 +98,24 @@ Naturally this will depend on the instructor, but one good order to do this is
 > 8. With all materials approved, build the presentation. Keep it short on text, think of how you will be telling the story, and what images can support it. 
 
 ## Practicalities 
+
+#### Where should I push the work in progress? 
 - The Learning Units are pushed to the [Academy GitHub](https://github.com/LDSSA/), the folder depending on the edition of the Academy. 
 - Be particularly careful with the Exercise Notebook, as you don't want to push the answers. If in doubt, push things to your personal repo when working on them with your reviewer / team, and then push the right versions at the end.
+
+#### How should I name my files? 
+The files should be named as follows: 
+> [Learning / Examples / Exercise] Notebook - SLUx - [name of learning unit]
+> e.g. Learning Notebook - SLU6 - Intermediate Statistics
+
+#### Any specifics about the presentation? 
+Please use Google Slides, shared in anyone can view mode. Your link should be to the presentation itself, not the full screen mode, so that other people can clone it and change it. 
+
+#### But... can't I use [Keynote / Powerpoint / Pdf / RISE]? 
+It would be best if you didn't, so that it's easy for:
+> It to run on other people's computers during the presentations   
+> Students to be able to see it without installing anything  
+> Other people to copy it, change a slide or two, and have their presentation ready  
 
 ## Mind your timeline 
 
