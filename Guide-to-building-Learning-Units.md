@@ -7,13 +7,13 @@ Let's jump in!
 You will produce 3 pieces of material (4 with the presentation, if it is a Small Learning Unit). These are
 
 **A Learning Notebook**
-> The Learning Notebook will explain the materials in high detail. This notebook should be mostly focused on **intuitions**, and provide motivations, visualizations, and explain the new concepts in high granularity. It can and should work with examples to showcase why the students are learning the new concepts. Don't worry too about overlap with the Examples Notebook, that one is mainly about common usage patterns. 
+> The Learning Notebook will explain the materials in high detail. This notebook should be mostly focused on **intuitions**, and provide motivations, visualizations, and explain the new concepts in high granularity. It can and should work with examples to showcase why the students are learning the new concepts. Don't worry too about overlap with the Examples Notebook, as the Examples Notebook is mainly about common usage patterns. 
 
 **Examples Notebook**
 > This will be extremely short, and look a bit like a cheatsheet of "common usage patterns". This notebook should be written by the reviewer. 
 
 **Exercise Notebook**
-> The exercise notebook is a sequence of exercises with auto-grading (see how to use nbgrader for details). This is where the students will try to apply the new concepts. Your exercises should be focused on (1) making sure they interact with the concepts (often by simply copy-pasting some code from the Learning Notebook) and (2) understand how to use the common code patterns (which they will probably find in the Examples Notebook). Don't worry if the exercises seem absurdly easy, this is the first time the students interact with these concepts, so there's no need to make things challenging for its own sake. 
+> The exercise notebook is a sequence of exercises with auto-grading (see how to use nbgrader for details). This is where the students will try to apply the new concepts. Your exercises should be focused on (1) making sure they interact with the concepts (often by simply copy-pasting some code from the Learning Notebook) and (2) understand how to use the common code patterns (which they will probably find in the Examples Notebook). Don't worry if the exercises seem absurdly easy, this is the first time the students interact with these concepts, so there's no need to make things challenging for its own sake. The exercises notebook should contain only exercises, no explanations (it can have a quick bit of context like a formula, as long as it is already in the Learning Notebook). 
 
 **A Presentation (Small Learning Units only).** 
 > The presentation should be **the same content** as the Learning Notebook, displayed in a friendly way. Quite simply, you will be "pre-chewing" the material from the Learning Notebook, and giving it to the students on the day in a friendly way. 
@@ -55,12 +55,26 @@ We are trying to create intuitions that the students can take in and remember. T
 
 This is particularly difficult to us, because as domain experts we like to show how much we know. At this level however, it is much more important that the concepts be intuitive. We can (and should) later come back with a simple _"remember when I said correlation? Well, technically I should have said Pearson correlation, because here's a new concept called Spearman"_, but only when that is relevant to them.
 
-Finally, remember that what we're teaching is all in the public domain, our role is to transform it into intuitive easy-to-digest bits. As an example, compair these two ways to explain Variance: 
+Finally, remember that what we're teaching is all in the public domain, our role is to transform it into intuitive easy-to-digest bits. As an example, compair these two ways to explain covariance: 
+> ###### [Highly precise answer, but useless if you don't already have a strong math background](http://mathworld.wolfram.com/Covariance.html)  
+> ###### [Highly intuitive explanation](https://stats.stackexchange.com/questions/18058/how-would-you-explain-covariance-to-someone-who-understands-only-the-mean?noredirect=1&lq=1)
 
-#### [Highly precise answer, but useless if you don't already have a strong math background](http://mathworld.wolfram.com/Covariance.html)
-#### [Highly intuitive explanation](https://stats.stackexchange.com/questions/18058/how-would-you-explain-covariance-to-someone-who-understands-only-the-mean?noredirect=1&lq=1)
+## Always use real word motivations 
+Always start by _"why this is worth learning"_, by showing a practical case in which a concept can be applied. It is much harder for students to reason about "two random variables, X and Y" than it is to reason about "let's take a bunch of kids, where we know their ages (X) and heights (Y)". By anchoring the solution to a real problem you will help the students to form memories and intuitions, as well as being much more motivating. 
 
-## 
+## How much theory? 
+There is a delicate trade-off between making sure the students know why they are using something, and feeding them theory for theory's sake. Be practical, and think whether a piece of theoretical knowledge has helped you significantly to use a particular concept. 
+
+As an example, having an intuition of Gradient Descent helps understand why a Logistic Regression needs to be normalized, and is therefore worth including. On the other hand being able to derive the Cross Entropy error function is mostly fun-for-nerds, and arguably does not particularly enhance our ability to use it in practice. 
+
+Ensure that everything we teach is there to make them be able to use the concepts, while avoiding over-correcting and only teaching "how to do stuff". Never teach something just because you had to suffer through it yourself, or because you happen to find it cool, as remember that you have years of experience, and a completely different base. Whenver in doubt, ask the head of Curriculum (in our case João Ascensão). 
+
+## Add an optional section at the end 
+At the end of your Learning Notebook, make a section entitled _"To learn more (Optional)"_, where you put links to further sources. Two rules here: 
+> 1. Don't put links to anything you haven't read yourself, and really found useful (no link dumping)
+> 2. Use markdown links, and use the description to say why the link is worth reading 
+
+Example: [Step by step way to calculate Variance by hand](https://www.wikihow.com/Calculate-Variance) 
 
 ## Hide the peripheral code in `utils.py`
 When making notebooks, it is inevitable that you will need to do a bit of extra code. This might be a few lines of pre-processing to get or make data to show the new concept (e.g. making a new DataFrame, or using `get_dummies`), or some matplotlib code to produce a good intuitive plot. 
