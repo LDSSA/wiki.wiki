@@ -4,7 +4,7 @@ Let's jump in!
 
 ## Recapping the structure 
 
-You will produce 3 pieces of material (4 with the presentation, if it is a Small Learning Unit). These are
+You will produce 3 pieces of material (4 with the presentation, if it is a Small Learning Unit).
 
 #### 1. Learning Notebook
 The Learning Notebook will explain the materials in high detail. This notebook should be mostly focused on **intuitions**, and provide motivations, visualizations, and explain the new concepts in high granularity. It can and should work with examples to showcase why the students are learning the new concepts. Don't worry too about overlap with the Examples Notebook, as the Examples Notebook is mainly about common usage patterns. 
