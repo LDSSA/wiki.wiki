@@ -13,5 +13,5 @@ In the Academy, we use nbgrader for the Exercise Notebooks.
 3. Assuming you've already made your Exercises, go to Formgrader, and then Add new assignment 
 ![](https://image.ibb.co/hVj4CH/Screen_Shot_2018_04_08_at_8_20_31_PM.png)
 4. Upload your notebook, and data folder if needed. Open it.  
-5. Go to `view —> cell toolbar —> create assignment``
+5. Go to `view —> cell toolbar —> create assignment`
 6. By now you should have 
