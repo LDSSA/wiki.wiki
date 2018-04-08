@@ -42,7 +42,9 @@ It is **critical** that we stay in scope in our learning units. That means not t
 
 Before getting started, look up the [scope of your learning unit](https://docs.google.com/spreadsheets/u/3/d/14XVv6vx0NicWEGeYEE-rhLSxrqeevqTadP_NgbBUF70/edit#gid=0), and think about how you will teach those very specific new concepts. 
 
-Throughout your work, you will inevitably be tempted to add "interesting by-the-ways". You must resist the temptation. Adding stuff is easy, it's curating and ensuring that everything we teach is critical that is hard. Having said that, if you find that you **really** need to add a concept in order to do your learning unit, reach out on [#Curriculum](https://ldsacademy.slack.com/messages/C6ABR27EJ) on slack to discuss it. 
+Throughout your work, you will inevitably be tempted to add "interesting by-the-ways". You must resist the temptation. Adding stuff is easy, it's curating and ensuring that everything we teach is critical that is hard.
+
+Having said that, if you find that you **really** need to add a concept in order to do your learning unit, reach out on [#Curriculum](https://ldsacademy.slack.com/messages/C6ABR27EJ) on slack to discuss it. 
 
 Always remember the following: 
 > **As instructors, our main responsibility isn't to list, but to curate.**
