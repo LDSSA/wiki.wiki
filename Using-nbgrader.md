@@ -19,3 +19,31 @@ In the Academy, we use nbgrader for the Exercise Notebooks.
 6. By now you should have something like this:
 
 <img src="https://preview.ibb.co/i8nSzx/Screen_Shot_2018_04_08_at_8_38_31_PM.png" width="600" />
+
+# Turning your Exercises Notebook into an auto-graded work of art 
+
+Note: nbgrader is powerful, but it is a heavy piece of tech to use. We'll try to point out the main points here, but you will probably need to see [the documentation](https://nbgrader.readthedocs.io/en/stable/) when you get stuck. 
+
+<img src="https://preview.ibb.co/cbK1Rc/Screen_Shot_2018_04_08_at_8_45_19_PM.png" width="600" />
+
+There are 4 types of cells: 
+1. `Read-only` - use these when you want to make a cell be uneditable. Tests will have a different category.   
+2. `Manually Graded Answer` - Not very useful, as we don't want to do manual grading  
+3. `Autograded Answer` - Where the students will have to fill in code    
+4. `Autograder tests` - The unittests that the student's answer will have to pass  
+
+### Autograded Anwer cells 
+
+To make an auto-graded answer cell, just edit your existing exercises so that the solution is between `### BEGIN SOLUTION` and `### END SOLUTION`. 
+
+In order to give the students stucture, you will probably want to have multiple blocks alternating with some instructions. Ideally the students should be focused only on the new concept they have just learned, not on solving python problems. If the concept is easy you can of course give them a very "bare bones" function to complete, but should there be any level of complexity consider giving them the intermediate steps in the form of comments. 
+
+<img src="https://image.ibb.co/gba5Kx/Screen_Shot_2018_04_08_at_8_57_55_PM.png" width="900" />   
+
+_(note: there is probably a less verbose way to do this, but until [this stackoverflow question](https://stackoverflow.com/questions/49720663/in-nbgrader-how-to-show-an-answer-set-to-none-rather-than-show-empty-rows) gets answered, this is what we've got)_
+
+The students will not see the answers, obviously. To see how the students see it, go to the [Manage Assignments](https://hub.lisbondatascience.org/services/ldssa/formgrader#) section, and click `generate` on your assingment (be careful not to mess with other people's assignments). If it loads without problems, click `preview` (the little magnifying glass), and you can open the notebook from the student's view. 
+
+In our case, this is what the student sees: 
+
+<img src="https://image.ibb.co/fqeeCH/Screen_Shot_2018_04_08_at_9_06_27_PM.png" width="900" />   
