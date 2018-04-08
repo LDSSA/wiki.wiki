@@ -20,10 +20,11 @@ The exercise notebook is a sequence of exercises with auto-grading (see how to u
 Don't worry if the exercises seem absurdly easy, this is the first time the students interact with these concepts, so there's no need to make things challenging for its own sake. The exercises notebook should contain only exercises, no explanations (it can have a quick bit of context like a formula, as long as it is already in the Learning Notebook). 
 
 #### 4. A Presentation (Small Learning Units only).
-The presentation should be **the same content** as the Learning Notebook, displayed in a friendly way. Quite simply, you will be "pre-chewing" the material from the Learning Notebook, and giving it to the students on the day in a friendly way. 
+The presentation should be **the same content** as the Learning Notebook, displayed in a friendly way. Quite simply, you will be "pre-chewing" the material from the Learning Notebook, and giving it to the students live on the day. 
+ 
 This means that during the bootcamp, the students will learn the concepts and intuitions from your presentation, but not need to take notes, as the Learning Notebook already contains all the material in high granularity. Presentations should not contain material which is not in the Learning Unit.   
 
-This also means that your presentation does not need to make sense without a presenter. There's no need to fill the presentation with text, and can just be images to support what you are saying. However, don't get lazy and present the notebook: make it engaging, motivating, and **fun**.   
+This also means that your presentation does not need to make sense without a presenter. There's no need to fill the presentation with text, and can just have images to support what you are saying. Focus on making sure the presentation is intuitive, engaging, motivating, and **fun**.   
 
 ## What will happen in an bootcamp class (SLU)?   
 During the bootcamp, the sequence will be approximately the following: 
