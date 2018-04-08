@@ -89,7 +89,7 @@ At the end of your Learning Notebook, make a section entitled _"To learn more (O
 > 2. Use markdown links, and use the description to say why the link is worth reading
 (e.g. [Step by step way to calculate Variance by hand](https://www.wikihow.com/Calculate-Variance))
 
-## Hide the peripheral code in `utils.py`
+## Hide peripheral support code 
 When making notebooks, it is inevitable that you will need to do a bit of extra code. This might be a few lines of pre-processing to get or make data to show the new concept (e.g. making a new DataFrame, or using `get_dummies`), or some matplotlib code to produce a good intuitive plot. 
 
 It is essential however that students be isolated from concepts that aren't the ones being taught. In other words, that they don't spend time looking at matplotlib code, because they can't tell what's core from what is peripheral. For this reason, it is best practice to use a small `utils.py` file at the top level where you hide all your code. Don't worry about making this clean or understandable, the student's shouldn't be peaking here. Here is an [example utils file](https://github.com/PedroGFonseca/preping_template_learning_unit/blob/master/SLU6_Intermediate_Statistics/utils.py), in this case for intermediate statistics. 
