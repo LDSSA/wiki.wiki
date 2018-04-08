@@ -2,7 +2,7 @@ This is a short guide to building Learning Units. It is not prescriptive, but mo
 
 Let's jump in! 
 
-## Recapping the structure 
+## Structure (deliverables)
 
 You will produce 3 pieces of material (4 with the presentation, if it is a Small Learning Unit).
 
