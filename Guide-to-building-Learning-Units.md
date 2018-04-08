@@ -101,7 +101,7 @@ Naturally this will depend on the instructor, but one good order to do this is
 - The Learning Units are pushed to the [Academy GitHub](https://github.com/LDSSA/), the folder depending on the edition of the Academy. 
 - Be particularly careful with the Exercise Notebook, as you don't want to push the answers. If in doubt, push things to your personal repo when working on them with your reviewer / team, and then push the right versions at the end.
 
-## Mind, your timeline 
+## Mind your timeline 
 
 Building Learning Units **takes time!** You will probably take at least 5 hours to build every 1 hour of learning material, so budget for it, and ensure you have a lot of time for revisions and corrections. 
 
