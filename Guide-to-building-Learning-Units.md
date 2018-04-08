@@ -6,21 +6,26 @@ Let's jump in!
 
 You will produce 3 pieces of material (4 with the presentation, if it is a Small Learning Unit). These are
 
-**A Learning Notebook**
-> The Learning Notebook will explain the materials in high detail. This notebook should be mostly focused on **intuitions**, and provide motivations, visualizations, and explain the new concepts in high granularity. It can and should work with examples to showcase why the students are learning the new concepts. Don't worry too about overlap with the Examples Notebook, as the Examples Notebook is mainly about common usage patterns. 
+#### 1. Learning Notebook
+The Learning Notebook will explain the materials in high detail. This notebook should be mostly focused on **intuitions**, and provide motivations, visualizations, and explain the new concepts in high granularity. It can and should work with examples to showcase why the students are learning the new concepts. Don't worry too about overlap with the Examples Notebook, as the Examples Notebook is mainly about common usage patterns. 
 
-**Examples Notebook**
-> This will be extremely short, and look a bit like a cheatsheet of "common usage patterns". This notebook should be written by the reviewer. 
+#### 2. Examples Notebook
+This will be extremely short, and look a bit like a cheatsheet of "common usage patterns". This notebook should be written by the reviewer. 
 
-**Exercise Notebook**
-> The exercise notebook is a sequence of exercises with auto-grading (see how to use nbgrader for details). This is where the students will try to apply the new concepts. Your exercises should be focused on (1) making sure they interact with the concepts (often by simply copy-pasting some code from the Learning Notebook) and (2) understand how to use the common code patterns (which they will probably find in the Examples Notebook). Don't worry if the exercises seem absurdly easy, this is the first time the students interact with these concepts, so there's no need to make things challenging for its own sake. The exercises notebook should contain only exercises, no explanations (it can have a quick bit of context like a formula, as long as it is already in the Learning Notebook). 
+#### 3. Exercise Notebook
+The exercise notebook is a sequence of exercises with auto-grading (see how to use nbgrader for details). This is where the students will try to apply the new concepts. Your exercises should be focused on 
+> (1) making sure they interact with the concepts (often by simply copy-pasting some code from the Learning Notebook)  
+> (2) understand how to use the common code patterns (which they will probably find in the Examples Notebook). 
 
-**A Presentation (Small Learning Units only).** 
-> The presentation should be **the same content** as the Learning Notebook, displayed in a friendly way. Quite simply, you will be "pre-chewing" the material from the Learning Notebook, and giving it to the students on the day in a friendly way. 
-> This means that during the bootcamp, the students will learn the concepts and intuitions from your presentation, but not need to take notes, as the Learning Notebook already contains all the material in high granularity. Presentations should not contain material which is not in the Learning Unit.   
-> This also means that your presentation does not need to make sense without a presenter. There's no need to fill the presentation with text, and can just be images to support what you are saying. However, don't get lazy and present the notebook: make it engaging, motivating, and **fun**.   
+Don't worry if the exercises seem absurdly easy, this is the first time the students interact with these concepts, so there's no need to make things challenging for its own sake. The exercises notebook should contain only exercises, no explanations (it can have a quick bit of context like a formula, as long as it is already in the Learning Notebook). 
 
-## What will happen in an bootcamp class (SLU)? 
+#### 4. A Presentation (Small Learning Units only).
+The presentation should be **the same content** as the Learning Notebook, displayed in a friendly way. Quite simply, you will be "pre-chewing" the material from the Learning Notebook, and giving it to the students on the day in a friendly way. 
+This means that during the bootcamp, the students will learn the concepts and intuitions from your presentation, but not need to take notes, as the Learning Notebook already contains all the material in high granularity. Presentations should not contain material which is not in the Learning Unit.   
+
+This also means that your presentation does not need to make sense without a presenter. There's no need to fill the presentation with text, and can just be images to support what you are saying. However, don't get lazy and present the notebook: make it engaging, motivating, and **fun**.   
+
+## What will happen in an bootcamp class (SLU)?   
 During the bootcamp, the sequence will be approximately the following: 
 > First 15 minutes: instructor goes through the presentation, and introduces new topics 
 
