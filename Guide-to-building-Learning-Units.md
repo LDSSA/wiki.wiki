@@ -127,6 +127,6 @@ It would be best if you didn't, so that it's easy for:
 
 ## Mind your timeline 
 
-Building Learning Units **takes time!** You will probably take at least 5 hours to build every 1 hour of learning material, so budget for it, and ensure you have a lot of time for revisions and corrections. 
+Building Learning Units **takes time!** You will probably take at least 8 hours to build every 1 hour of high quality learning material, so budget for it, and ensure you have a lot of time for revisions and corrections. 
 
 If you have any questions about Learning Units please [add them as issues](https://github.com/LDSSA/wiki/issues),  or bring them up in the [#Teaching](https://ldsacademy.slack.com/messages/C9VFC0RB6) slack channel! 
