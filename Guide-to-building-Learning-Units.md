@@ -96,3 +96,9 @@ Naturally this will depend on the instructor, but one good order to do this is
 > 6. Add an optional (in case you've finished early) section to the examples notebook 
 > 7. Have the reviewer go through your content. The reviewer should now build the Examples Notebook ("cheat-sheet")
 > 8. With all materials approved, build the presentation. Keep it short on text, think of how you will be telling the story, and what images can support it. 
+
+## Mind your timeline 
+
+Building Learning Units **takes time!** You will probably take at least 5 hours to build every 1 hour of learning material, so budget for it, and ensure you have a lot of time for revisions and corrections. 
+
+If you have any questions about Learning Units please [add them as issues](https://github.com/LDSSA/wiki/issues),  or bring them up in the [#Teaching](https://ldsacademy.slack.com/messages/C9VFC0RB6) slack channel! 
