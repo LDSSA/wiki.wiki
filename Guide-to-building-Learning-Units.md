@@ -26,14 +26,23 @@ During the bootcamp, the sequence will be approximately the following:
 > Minutes 15 to 20: students ask questions, instructor clarifies main points  
 > Last 40 minutes: students solve the exercises, using the Learning Notebook and Examples Notebooks for support. 
 
-As you might have noticed, there is no time dedicated to the students reading the Learning Notebook. That is deliberate, as the same content has just been introduced in a highly structured and (hopefully) entertaining way by the instructor. The student will however need the Learning Notebook and Examples Notebook as support, as (s)he tries to solve the Exercises. 
+As you might have noticed, there is no time dedicated to the students reading the Learning Notebook. That is deliberate, as the same content has just been introduced in a highly structured and (hopefully) entertaining way by the instructor. The student will, however, need the Learning Notebook and Examples Notebook as support, as (s)he tries to solve the Exercises. 
 
-### Start by seeing how other people explain it 
+## Remember the scope! 
 
-Before you write anything, start by doing a review of the topics. In particular, review how to explain it intuitively, as the topic might now be too second nature to you. 
+It is **critical** that we stay in scope in our learning units. That means not teaching concepts that have been taught before (feel free to make links to past LUs), and not teaching any concepts that aren't in your Learning Unit's scope. 
 
-Googling the keywords _“intuitions on ____ “_ and reading a couple of articles to see how other people explain it is a good way to get warmed up. 
+Before getting started, look up the [scope of your learning unit](https://docs.google.com/spreadsheets/u/3/d/14XVv6vx0NicWEGeYEE-rhLSxrqeevqTadP_NgbBUF70/edit#gid=0), and think about how you will teach those very specific new concepts. 
 
-You will often find that the best explanations online are superb not by being highly technical, but by transmitting the concepts in a **highly intuitive manner**. You can, and should, copy some of these explanations, naturally giving attribution to the author. Searching for intuitive explanations will also probably provide you with excellent pictures and ways of representing the problem that you would otherwise take a long time to build from scratch. 
+## Before writing anything, start by seeing how other people explain it
 
-### Start by seeing how other people explain it 
+Start by doing a review of the topics. In particular, review how to explain it intuitively, as the topic might now be too second nature to you. I'd go as far as saying that making time for this step is the more critical the better you know the subject. 
+
+Googling the keywords _“ intuitions on ____ “_ and reading a couple of articles to see how other people explain it is a good way to get warmed up. 
+
+You will often find that the best explanations online are superb not because they are highly technical, but because they transmit the concepts in a **highly intuitive manner**. You can, and should, copy some of these explanations, naturally giving attribution to the author. Searching for intuitive explanations will also probably provide you with excellent pictures and ways of representing the problem that you would otherwise take a long time to build from scratch. 
+
+## Hide the peripheral concepts in `utils.py`
+When making notebooks, it is inevitable that you will need to do a bit of extra code. This might be a few lines of pre-processing to get or make data to show the new concept (e.g. making a new DataFrame, or using `get_dummies`), or some matplotlib code to produce a good intuitive plot. 
+
+It is essential however that students be isolated from concepts that aren't the ones being taught. In other words, that they don't spend time looking at matplotlib code, because they can't tell what's core from what is peripheral. For this reason, it is best practice to use a small `utils.py` file at the top level where you hide all your code. Don't worry about making this clean or understandable, the student's shouldn't be peaking here. Here is an [example utils file](https://github.com/PedroGFonseca/preping_template_learning_unit/blob/master/SLU6_Intermediate_Statistics/utils.py), in this case for intermediate statistics. 
