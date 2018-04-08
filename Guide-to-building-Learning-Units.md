@@ -77,9 +77,8 @@ Ensure that everything we teach is there to make them be able to use the concept
 ## Add an optional section at the end 
 At the end of your Learning Notebook, make a section entitled _"To learn more (Optional)"_, where you put links to further sources. Two rules here: 
 > 1. Don't put links to anything you haven't read yourself, and really found useful (no link dumping)
-> 2. Use markdown links, and use the description to say why the link is worth reading 
-
-Example: [Step by step way to calculate Variance by hand](https://www.wikihow.com/Calculate-Variance) 
+> 2. Use markdown links, and use the description to say why the link is worth reading
+(e.g. [Step by step way to calculate Variance by hand](https://www.wikihow.com/Calculate-Variance))
 
 ## Hide the peripheral code in `utils.py`
 When making notebooks, it is inevitable that you will need to do a bit of extra code. This might be a few lines of pre-processing to get or make data to show the new concept (e.g. making a new DataFrame, or using `get_dummies`), or some matplotlib code to produce a good intuitive plot. 
