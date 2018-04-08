@@ -15,7 +15,7 @@ This will be extremely short, and look a bit like a cheatsheet of "common usage 
 #### 3. Exercise Notebook
 The exercise notebook is a sequence of exercises with auto-grading (see how to use nbgrader for details). This is where the students will try to apply the new concepts. Your exercises should be focused on making sure students
 > (1) interact with the concepts (often by simply copy-pasting some code from the Learning Notebook)  
-> (2) understand how to use the common code patterns (which they will probably find in the Examples Notebook). 
+> (2) understand how to use the common code patterns (which they will should have in the Examples Notebook). 
 
 Don't worry if the exercises seem absurdly easy, this is the first time the students interact with these concepts, so there's no need to make things challenging for its own sake. The exercises notebook should contain only exercises, no explanations (it can have a quick bit of context like a formula, as long as it is already in the Learning Notebook). 
 
