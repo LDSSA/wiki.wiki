@@ -108,7 +108,7 @@ Naturally this will depend on the instructor, but one good order to do this is
 ## Practicalities 
 
 #### Where should I push the work in progress? 
-- The Learning Units are pushed to the [Academy GitHub](https://github.com/LDSSA/), the folder depending on the edition of the Academy. 
+- The Learning Units are pushed to the [Academy GitHub](https://github.com/LDSSA/bootcamp), the folder depending on the edition of the Academy. 
 - Be particularly careful with the Exercise Notebook, as you don't want to push the answers. If in doubt, push things to your personal repo when working on them with your reviewer / team, and then push the right versions at the end.
 
 #### How should I name my files? 
