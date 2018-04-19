@@ -46,6 +46,7 @@ The students will not see the answers, obviously. To see how the students see it
 
 In our case, this is what the student sees: 
 <img src="https://image.ibb.co/fqeeCH/Screen_Shot_2018_04_08_at_9_06_27_PM.png" width="900" />   
+*Note: There is no need to add `YOUR CODE HERE`. nbgrader will replace all of the code in the solutions block and replace it with this string*
 
 ### Expected output (optional) 
 While not strictly required for the Exercises to work, it is useful for the students to have some examples of what the output should be, to help them debug. These can be added as normal cells, and don't actually count for evaluation. You can simply grab some output your expect, and paste it in markdown in a cell.  This allows students to check their logic, without having to submit the notebook or reverse engineer the actual tests (especially as sometimes you might want to hide the tests to prevent sneakiness). 
