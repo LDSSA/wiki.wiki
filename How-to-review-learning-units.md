@@ -11,4 +11,4 @@ By the time you are done with the review, the original author should have a lot 
 
 Open a google doc when you start, and take notes as you go (slack sucks for this kind of thing). You definitely need to allocate time to going slowly through all of the material, and obviously doing every single exercise. If you haven't filled pages of suggestions, you haven't really reviewed it.
 
-Remember: _if we don't catch the problems, *the students will*._  
+Remember: _if we don't catch the problems, **the students will**._  
