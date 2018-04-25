@@ -1,4 +1,3 @@
-# Where is the... 
 This page is a kind of "where is the" FAQ. Every time you need to ask someone where something is, please add it here, so that it only happens once. Does not apply to wiki pages, as they are in the vertical index. 
 
 - [Learning units assignment page](https://docs.google.com/spreadsheets/d/14XVv6vx0NicWEGeYEE-rhLSxrqeevqTadP_NgbBUF70/edit#gid=427798470)
