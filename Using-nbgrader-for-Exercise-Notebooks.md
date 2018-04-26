@@ -63,6 +63,7 @@ A few things to notice here:
 2. The cell has points. If it raises errors, the student does not get those points. Make your entire Exercise Notebook's points sum 20, so that the grading system is coherent.   
 3. In this case, some tests were hidden, and others weren't. There is generally no particular need to hide the tests, but sometimes the answer might be a string, and then it might be too tempting to look it up. Best use common sense here.  
 4. Using `math.isclose` may be better than using `isequal` or `==`. For instance, in that last example, the correct answer was `-15.999999999999996`, so we compared it to `-16`, with a tolerance of `abs_tol=0.001`
+5. If you want to hide some of the tests (because they show the answer for example), you need to write them between `### BEGIN HIDDEN TESTS` and `### END HIDDEN TESTS`.
 
 ### Slightly more open form questions 
 
