@@ -87,7 +87,7 @@ Once you are happy with your notebook you will need to
 
 #### Step 1: Generate the student version
 
-From the hub.lisbondatascience.org interface, select Formgrader button
+From the hub.lisbondatascience.org interface ([link](https://hub.lisbondatascience.org/services/ldssa), select Formgrader button
 <img src="https://i.imgur.com/y0udVl5.png" width="500" />  
 
 This will take you to the nbgrader manage assignments interface:
