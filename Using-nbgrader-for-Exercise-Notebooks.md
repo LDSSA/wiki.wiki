@@ -73,8 +73,70 @@ This is an example of how to make an open form answer, which can still be valida
 
 Another good example of this might an exercise where the student must create a model and call it `model`, and the auto-grader checks that that model can predict a hidden test set and get a `roc_auc > 0.85`. 
 
- ### Releasing the tests to other teachers and then to students 
-- TBD
+### Releasing the tests to other teachers and then to students 
+
+Once you are happy with your notebook you will need to
+
+1. Generate the student version
+1. Download the student version
+1. Place the student version in the GitHub repo that will be released to the students
+1. Check the notebook into the repo
+1. Make sure that it runs and all exercises can be done
+1. Make sure it is reviewd
+
+Step 1: Generate the student version
+
+From the hub.lisbondatascience.org interface, select Formgrader button
+<img src="https://i.imgur.com/y0udVl5.png" width="900" />  
+
+This will take you to the nbgrader manage assignments interface:
+
+<img src="https://i.imgur.com/g5uBLuQ.png" width="900" />  
+
+And click on the little student hat icon next to your notebook to
+generate the student version
+
+<img src="https://i.imgur.com/z4XaR1P.png" width="900" />  
+
+If everything goes okay, you'll see a success message along with some
+log output:
+
+<img src="https://i.imgur.com/B97xXei.png" width="900" />  
+
+Step 2: Download the student version
+
+Navigate to the `release` directory and then to your directory:
+
+<img src="https://i.imgur.com/WMGgsYI.png" width="900" /> 
+
+And then check the exercise notebook and hit download:
+
+<img src="https://i.imgur.com/UQ6AO2l.png" width="900" /> 
+
+Step 3: Place the student version in the GitHub repo that will be released to the students
+
+Now on your learning unit's branch, put the notebook in your learning unit's directory.
+For the bootcamp SLU17 it would go here:
+
+<img src="https://i.imgur.com/3C3qXgm.png" width="900" /> 
+
+Step 4: Check it into the repo
+
+It's very important to do this before you test it!
+
+Step 5: Make sure that it can be run and done
+
+You already know the answers, make sure that they can be filled in and run! You don't want
+it to get to the reviewer and then find out that you forgot the dataset or you forgot
+an import or something
+
+Step 6: Stash the changes
+
+Stop the notebook and stash your changes so you don't check any solutions into the repo
+
+Step 7: Push
+
+At this point, you should have an exercise notebook that is all ready to go! The students should now be able to run these notebooks and get immediate feedback.
 
 ### Solution to common problems (please add them here as you find and solve new ones) 
 
