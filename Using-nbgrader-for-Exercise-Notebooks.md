@@ -80,9 +80,10 @@ Once you are happy with your notebook you will need to
 1. Generate the student version
 1. Download the student version
 1. Place the student version in the GitHub repo that will be released to the students
-1. Check the notebook into the repo
+1. Add and commit the notebook to the repo
 1. Make sure that it runs and all exercises can be done
-1. Make sure it is reviewd
+1. Stash the changes
+1. Push!
 
 #### Step 1: Generate the student version
 
@@ -120,9 +121,10 @@ For the bootcamp SLU17 it would go here:
 
 <img src="https://i.imgur.com/3C3qXgm.png" width="900" /> 
 
-#### Step 4: Check it into the repo
+#### Step 4: Add and commit the notebook to the repo
 
-It's very important to do this before you test it!
+It's very important to do this before you test it so that you don't check in a notebook
+with solutions in it!
 
 #### Step 5: Make sure that it can be run and done
 
