@@ -94,6 +94,18 @@ When making notebooks, it is inevitable that you will need to do a bit of extra 
 
 It is essential however that students be isolated from concepts that aren't the ones being taught. In other words, that they don't spend time looking at matplotlib code, because they can't tell what's core from what is peripheral. For this reason, it is best practice to use a small `utils.py` file at the top level where you hide all your code. Don't worry about making this clean or understandable, the student's shouldn't be peaking here. Here is an [example utils file](https://github.com/PedroGFonseca/preping_template_learning_unit/blob/master/SLU6_Intermediate_Statistics/utils.py), in this case for intermediate statistics. 
 
+## Data, images, and other supporting material
+
+If you include a dataset, be sure that
+
+1. It is small (1mb is ideal, definitely note more than 5mb)
+1. It is stored in a `data` directory
+
+If you need to include images or other media and you want to check them into the repo
+
+1. Again, make sure they are small (<1mb, definitely not more than 5mb)
+1. Put them in a `media` filder
+
 ## Suggested execution order
 Naturally this will depend on the instructor, but one good order to do this is
 > 1. Carefully read the [scope of your learning unit](https://docs.google.com/spreadsheets/u/3/d/14XVv6vx0NicWEGeYEE-rhLSxrqeevqTadP_NgbBUF70/edit#gid=0), and think about what the students should be able to do after they have finished  
