@@ -30,16 +30,23 @@ Please use the [#GeneralDataScience](https://ldssa2.slack.com/messages/CAALLDX1A
 ### How to open an issue 
 To open an issue, click on the Issues tab on the repo where you are working. Remember to check first if the issue already exists! After you have written your issue, label it accordingly (what Learning Unit is it about? Is it a `bug` or a `clarification?`) 
 
+# How to give help 
+Yay! You rock! 
 
+### Make yourself available during the bootcamp
+Remember, students won't reach out to you if you have your head stuck in your computer. Move around, make eye contact. Spontaneously ask students if they need help. 
 
-Github Issues 
-For technical questions, students should be encouraged to use GitHub issues. A student can of course ask things on slack directly, but should the instructor think that the question is good and can help others, (s)he should create an equivalent GitHub issue, and answer there. 
+### Direct students to the right place 
+Remember, it is easier to ask you on slack than to do raise an issue. However there is a reason why we have this system: keeping track of questions, and making sure they only get asked once. If a student asks you a question and it isn't a quick answer, direct them to [the right place](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-ask-for-help). Alternatively if you find that it's easier to answer then and there, [raise the issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue) yourself and answer it. 
 
-The reason is obvious: it creates a knowledge base that will almost certainly help other students. Anyone, from teachers to students, can and should answer GitHub issues. 
+Let's not be naïve: now that you've answered, the student isn't raising it anymore ;) 
 
-As with the slack channels, the GitHub issues should be “policed” for answers to exercises that are in violation of the Code of Conduct. Answers which contain the solution to exercises should be deleted. 
+### Do not give the answer to exercises!
+Remember the [hints not answers](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#hints-not-answers) policy in the code of conduct. Explain the general case, point them towards the place where something is explained, but don't tell them the answer to a Exercise Notebook question.
 
-The issues should be raised on the repository to which they apply. For instance if they are about BLU #8, then they should go in the BLU8 repo (or the Text Classification repo, depending on how we structure them. If we have multiple BLUs per repo, tags should reflect to which Learning Unit they correspond). Setup common questions should go in the Setup repo. 
+### Check issues regularly 
+While the Learning Units are going on, issues will pop-up. If we all contribute by checking them regularly and answering as we can, the response time will be excellent, and the effort shared by all. 
 
-Once solved, issues should also be incorporated into the learning units or readmes (they will prove good diagnosis tools for what students didn’t understand from the materials). 
+### Police the issues and slack channels for answers
+This is not the most fun part of our work, but be on the alert for answers to Exercises (sometimes with the best of intentions). If you find [code that is an answer to a graded Exercise](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#academic-integrity-on-all-assignments-and-exercises), feel free to delete it. Warn the student not to repeat it, and if it is a repeated offender inform the head teacher to take action. 
 
