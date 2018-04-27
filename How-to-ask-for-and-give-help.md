@@ -15,7 +15,7 @@ If the question does not exist yet, [open a new issue](https://github.com/LDSSA/
 
 That way we can answer your question, keep track of what needs improving, and the answer will be findable with the search by other confused students. 
 
-### I'm doing my exercises, and have a question
+### I'm doing my exercises at home, and have a question
 You are learning fast, and it's perfectly natural to have questions. What should you do? 
 1. First thing, check the Learning Notebook and example notebooks, more often than not the answer will be there somewhere. 
 1. Still not clear? Try throwing the question into Google, and seeing what StackOverflow says about it! 
