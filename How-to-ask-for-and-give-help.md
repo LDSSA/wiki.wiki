@@ -28,7 +28,11 @@ If you are blocked on a Python or devops question, do the following:
 Please use the [#GeneralDataScience](https://ldssa2.slack.com/messages/CAALLDX1A) channel on slack. However please remember not to use this for Learning Unit specific questions. This is for geeking out about other stuff. 
 
 ### How to open an issue 
-To open an issue, click on the Issues tab on the repo where you are working. Remember to check first if the issue already exists! After you have written your issue, label it accordingly (what Learning Unit is it about? Is it a `bug` or a `clarification?`) 
+To open an issue, click on the Issues tab on the repo where you are working. Remember to check first if the issue already exists!  
+
+If it doesn't exist, click _New Issue_, and write it in a clear and comprehensive way. Remember to make the title make sense for those who are searching for it (for instance don't use _"Question in LU2"_ as a title).
+  
+After you have written your issue, label it accordingly (what Learning Unit is it about? Is it a `bug` or a `clarification?`). Instructors will get notified, so keep an eye out for answers. Once you have an answer, give feedback as to whether it solved your problem. 
 
 # How to give help 
 Yay! You rock! 
