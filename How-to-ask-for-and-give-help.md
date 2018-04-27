@@ -19,7 +19,7 @@ You are learning fast, and it's perfectly natural to have questions. What should
 1. Stackoverflow [failed you](https://youtu.be/BsBK3gyMFcw?t=12s)? Oh my. Ok, last shot, check the issues, and see if someone might have asked a similar question. Search for the error you are getting, and check the label of the Learning Units you are on. 
 1. No? Ok, fine, time to [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). Remember: do **NOT** post your answer and ask "what's wrong?", as this is a breach of the [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct). 
 
-### I have a Python or devops question, which isn't necessarily about the material I'm studying
+### I have a Python or devops question, which isn't directly about the material I'm studying
 If you are blocked on a Python or devops question, do the following: 
 1. Google the problem! StackOverflow is your friend! 
 1. If that doesn't work, ask it on the [#programming](https://ldssa2.slack.com/messages/CAA6T3C8Y) or the [#devops](https://ldssa2.slack.com/messages/CAA6STR5W) channel on slack. 
