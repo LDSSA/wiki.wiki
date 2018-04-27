@@ -5,7 +5,12 @@ During the Academy, you will have technical questions. You will not understand c
 ### I'm reading a Learning Notebook and something isn't clear
 If something isn't clear to you, it is very likely not to be clear to other people. We use the questions raised to improve the Learning Units iteratively. 
 
-I know the first instinct will be to go to Slack, but (if possible) resist the temptation, and check the issues tab. If the question does not exist yet, open a new issue. 
+I know the first instinct will be to go to Slack, but (if possible) resist the temptation, and search for the issue in the issues tab. 
+![The issues tab of everlasting vengeance](https://image.ibb.co/hX43Oc/Screen_Shot_2018_04_27_at_4_42_09_PM.png)
+
+If the question does not exist yet, [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). 
+
+
 
 That way we can answer your question, keep track of what needs improving, and the answer will be findable with the search by other confused students. 
 
