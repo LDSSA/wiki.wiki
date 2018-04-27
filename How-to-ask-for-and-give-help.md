@@ -4,10 +4,12 @@ During the Academy, you will have technical questions. You will not understand c
 
 ### I'm reading a Learning Notebook and something isn't clear
 If something isn't clear to you, it is very likely not to be clear to other people. We use the questions raised to improve the Learning Units iteratively. 
+
 I know the first instinct will be to go to Slack, but (if possible) resist the temptation, and check the issues tab. If the question does not exist yet, open a new issue. 
+
 That way we can answer your question, keep track of what needs improving, and the answer will be findable with the search by other confused students. 
 
-### Open an issue 
+### How to open an issue 
 To open an issue, click on the Issues tab on the repo where you are working. Remember to check first if the issue already exists! After you have written your issue, label it accordingly (what Learning Unit is it about? Is it a `bug` or a `clarification?`) 
 
 
