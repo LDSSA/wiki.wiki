@@ -1,0 +1,23 @@
+# How to ask for help 
+
+During the Academy, you will have technical questions. You will not understand certain concepts and will get in trouble with your exercises. This is not only ok, it's desirable! But how should you ask for help? 
+
+### I'm reading a Learning Notebook and can't understand a concept 
+If something isn't clear to you, it is very likely not to be clear to other people. We use the questions raised to improve the Learning Units iteratively. I know the first instinct will be to go to Slack, but (if possible) resist the temptation, and check the issues tab. If the question does not exist yet, open a new issue. That way we can answer your question, keep track of what needs improving, and the answer will be findable with the search by other confused students. 
+
+### Open an issue 
+To open an issue, click on the Issues tab on the repo where you are working. Remember to check first if the issue already exists! After you have written your issue, label it accordingly (what Learning Unit is it about? Is it a `bug` or a `clarification?`) 
+
+
+
+Github Issues 
+For technical questions, students should be encouraged to use GitHub issues. A student can of course ask things on slack directly, but should the instructor think that the question is good and can help others, (s)he should create an equivalent GitHub issue, and answer there. 
+
+The reason is obvious: it creates a knowledge base that will almost certainly help other students. Anyone, from teachers to students, can and should answer GitHub issues. 
+
+As with the slack channels, the GitHub issues should be “policed” for answers to exercises that are in violation of the Code of Conduct. Answers which contain the solution to exercises should be deleted. 
+
+The issues should be raised on the repository to which they apply. For instance if they are about BLU #8, then they should go in the BLU8 repo (or the Text Classification repo, depending on how we structure them. If we have multiple BLUs per repo, tags should reflect to which Learning Unit they correspond). Setup common questions should go in the Setup repo. 
+
+Once solved, issues should also be incorporated into the learning units or readmes (they will prove good diagnosis tools for what students didn’t understand from the materials). 
+
