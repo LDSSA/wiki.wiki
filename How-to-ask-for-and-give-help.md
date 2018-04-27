@@ -2,7 +2,10 @@
 
 During the Academy, you will have technical questions. You will not understand certain concepts and will get in trouble with your exercises. This is not only ok, it's desirable! But how should you ask for help? 
 
-### I'm reading a Learning Notebook and something isn't clear
+### I'm at the bootcamp, and there are monitors around 
+Call them! Always! That's what we're there for! 
+
+### I'm reading a Learning Notebook at home and something isn't clear
 If something isn't clear to you, it is very likely not to be clear to other people. We use the questions raised to improve the Learning Units iteratively. 
 
 I know the first instinct will be to go to Slack, but (if possible) resist the temptation, and search for the issue in the issues tab. 
