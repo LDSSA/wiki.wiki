@@ -7,16 +7,20 @@ nbgrader is "A system for assigning and grading notebooks". For anyone who's eve
 In the Academy, we use nbgrader for the Exercise Notebooks. 
 
 # How do I get started? 
+Note: One limitation of nbgrader is that your Exercise Notebook(s) need to be on the root of the project.
 
-1. Build your Exercise Notebook on your own machine, don't worry about nbgrader yet. You can add the asnwers too, nbgrader will hide them for you. 
-2. Go to the [LDSSA nbgrader](https://hub.lisbondatascience.org/services/ldssa), and sign in with your GitHub account. If it doesn't work you might need an account on our side, annoy devops on the [#dev-ops](https://ldsacademy.slack.com/messages/C9YRC295X) channel 
-3. Assuming you've already made your Exercises, go to Formgrader, and then Add new assignment  
-
-<img src="https://image.ibb.co/hVj4CH/Screen_Shot_2018_04_08_at_8_20_31_PM.png" width="600" />
-
-4. Upload your notebook, and data folder if needed. Open it.  
-5. Go to `view —> cell toolbar —> create assignment`
-6. By now you should have something like this:
+1. Build your Exercise Notebook on your own machine, don't worry about nbgrader yet. You can add the asnwers too, nbgrader will hide them for you.
+1. Install nbgrader locally, depending on your setup use your package manager of choice to install the `nbgrader` package.
+1. Activate nbgrader extensions, this is done by running the commands:
+```
+jupyter nbextension install --sys-prefix --py nbgrader --overwrite
+jupyter nbextension enable --sys-prefix --py nbgrader
+jupyter serverextension enable --sys-prefix --py nbgrader
+```
+You might need to reactivate your environment if you're using virtualenvs.
+1. Assuming you've already made your Exercises open your notebook.
+1. Go to `view —> cell toolbar —> create assignment`
+1. By now you should have something like this:
 
 <img src="https://preview.ibb.co/i8nSzx/Screen_Shot_2018_04_08_at_8_38_31_PM.png" width="600" />
 
@@ -77,69 +81,10 @@ Another good example of this might an exercise where the student must create a m
 ### Releasing the tests to other teachers and then to students 
 
 Once you are happy with your notebook you will need to
-
-1. Generate the student version
-1. Download the student version
-1. Place the student version in the GitHub repo that will be released to the students
-1. Add and commit the notebook to the repo
+1. If no Github repositories exist for you learning unit annoy devops on the [#dev-ops](https://ldsacademy.slack.com/messages/C9YRC295X) channel to create them.
+1. Push all changes to the instructors Github repository.
+1. Ask devops to update the students Github repository.
 1. Make sure that it runs and all exercises can be done
-1. Stash the changes
-1. Push!
-
-#### Step 1: Generate the student version
-
-From the hub.lisbondatascience.org interface ([link](https://hub.lisbondatascience.org/services/ldssa)), select Formgrader button
-<img src="https://i.imgur.com/y0udVl5.png" width="500" />  
-
-This will take you to the nbgrader manage assignments interface:
-
-<img src="https://i.imgur.com/g5uBLuQ.png" width="500" />  
-
-And click on the little student hat icon next to your notebook to
-generate the student version
-
-<img src="https://i.imgur.com/z4XaR1P.png" width="500" />  
-
-If everything goes okay, you'll see a success message along with some
-log output:
-
-<img src="https://i.imgur.com/B97xXei.png" width="500" />  
-
-#### Step 2: Download the student version
-
-Navigate to the `release` directory and then to your directory:
-
-<img src="https://i.imgur.com/WMGgsYI.png" width="500" /> 
-
-And then check the exercise notebook and hit download:
-
-<img src="https://i.imgur.com/UQ6AO2l.png" width="500" /> 
-
-#### Step 3: Place the student version in the GitHub repo that will be released to the students
-
-Now on your learning unit's branch, put the notebook in your learning unit's directory.
-For the bootcamp SLU17 it would go here:
-
-<img src="https://i.imgur.com/3C3qXgm.png" width="500" /> 
-
-#### Step 4: Add and commit the notebook to the repo
-
-It's very important to do this before you test it so that you don't check in a notebook
-with solutions in it!
-
-#### Step 5: Make sure that it can be run and done
-
-You already know the answers, make sure that they can be filled in and run! You don't want
-it to get to the reviewer and then find out that you forgot the dataset or you forgot
-an import or something
-
-#### Step 6: Stash the changes
-
-Stop the notebook and stash your changes so you don't check any solutions into the repo
-
-#### Step 7: Push
-
-At this point, you should have an exercise notebook that is all ready to go! The students should now be able to run these notebooks and get immediate feedback.
 
 ### Solution to common problems (please add them here as you find and solve new ones) 
 
