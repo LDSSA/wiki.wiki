@@ -1,3 +1,6 @@
+- [How to ask for help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-ask-for-help)
+- [How to give help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-give-help)
+
 # How to ask for help 
 
 During the Academy, you will have technical questions. You will not understand certain concepts and will get in trouble with your exercises. This is not only ok, it's desirable! But how should you ask for help? 
