@@ -17,5 +17,5 @@ The structure of an office hours session will be
 - Hour 1 - Do the BLU and rack up questions from students
 - Hour 2 and 3 - Answer questions and talk with students
 
-# How to answer questions 
+## How to answer questions 
 Remember to read the [how to give help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-give-help) section of the wiki :) 
