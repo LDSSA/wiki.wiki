@@ -25,5 +25,9 @@ Check if they are making progress on the materials before the hackathon - you ca
 
 Remember: Giving up is a lag indicator of something that was wrong before. Look for those signals.
 
-Report to Ricardo in case someone misses the deliveries regularly and/or the hackathons without a good reason. 
+Report to Ricardo in case someone misses the deliveries regularly and/or the hackathons without a good reason.
+
+## Amount of work for instructors
+
+This is NOT a lot of work for instructors. This is just something where you send a few messages to someone every few weeks to make sure that they are not totally being left behind.
 
