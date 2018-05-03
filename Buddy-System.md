@@ -12,11 +12,18 @@ It consists mostly in having a buddy inside the organization. This is not a tech
 
 ## Buddy tasks
 
-Each buddy will have 5-6 students to follow throughout the entire academy. 
+Each buddy will have 5-6 students to follow throughout the entire academy.
+
+The first thing you should do when assigned as someone's buddy is to send them a message that covers the following points:
+
+- I am your point of contact in case you are feeling frustrated or not seeing a path to success for yourself.
+- Feel free to message me any time, we want to know if you are feeling discouraged so that we can know what to do in order to keep you motivated and inspired.
+- I'll be dropping you messages every once in a while to see how things are going. Not because I'm pressuring you, just because I would like to make sure that you are having fun and feeling like you're making progress.
 
 ## Goals after the bootcamp
 
 ### Main goal
+
 Make sure they don’t feel “alone”, be a friend listening to their difficulties and motivate them to get to each hackathon!
 
 ### Guidelines
