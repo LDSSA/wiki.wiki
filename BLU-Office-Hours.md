@@ -14,5 +14,5 @@ So your 3-hour office hours will be a combo of you learning some really cool stu
 
 The structure of an office hours session will be
 
-- Hour 1 - Do the BLU and rack up questions
+- Hour 1 - Do the BLU and rack up questions from students
 - Hour 2 and 3 - Answer questions and talk with students
