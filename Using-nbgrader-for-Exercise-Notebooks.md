@@ -87,6 +87,8 @@ Once you are happy with your notebook you will need to
 1. Ask devops to update the students Github repository.
 1. Make sure that it runs and all exercises can be done
 
+WARNING: Don't make any changes directly to the exercise notebook in the students repository. This includes renaming the file and moving it's location relative to the data.
+
 ### Solution to common problems (please add them here as you find and solve new ones) 
 
 #### `Solution detected in a non-solution cell`
