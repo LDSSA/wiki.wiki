@@ -6,6 +6,8 @@ As of its second edition (Spring 2018) it consists of approximately 25 Learning 
 
 _It should not be mistaken for the [Lisbon Data Science Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)), which is the organization responsible for running the course._
 
+Here's a [link](https://docs.google.com/drawings/d/1j2idMZfxTU0hQ3cKvfU48l_KeYkbS4wdvFTbKBjjbLY/edit) to hi-res version of the curriculum.
+
 ## Structure 
 The Starters Academy lasts approximately 21 weeks (~ 6 months). Of that time, 8 days are in-person (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. 
 
