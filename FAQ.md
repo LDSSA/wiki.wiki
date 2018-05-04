@@ -55,3 +55,6 @@ A good option would be doing our test. However, for an idea of what will be test
 
 #### How are hackathons prepared? 
 [This is how](https://docs.google.com/document/d/1mijAOeVNCZsrnCvBsA_iDwoo-hrSUvB7OP3YM_Nhgro/edit#heading=h.l2hr16ihu3ae), but this definitely needs improving.
+
+#### How can I find the nbgrader ID of a SLU/BLU in nbgrader in order to insert it in Portal backoffice?
+You don't need to do it. Once you create the graded assignments in nbgrader, the portal backend will notice the changes in nbgrader database.
