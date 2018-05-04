@@ -80,8 +80,9 @@ Another good example of this might an exercise where the student must create a m
 
 ### Releasing the tests to other teachers and then to students 
 
+There will be two repositories. One that contains the exercise notebook you have just created (instructors version) along with its data and another with the learning material and the exercise notebook (students version). If these don't exist ask devops on the [#dev-ops](https://ldsacademy.slack.com/messages/C9YRC295X) channel.
+
 Once you are happy with your notebook you will need to
-1. If no Github repositories exist for you learning unit annoy devops on the [#dev-ops](https://ldsacademy.slack.com/messages/C9YRC295X) channel to create them.
 1. Push all changes to the instructors Github repository.
 1. Ask devops to update the students Github repository.
 1. Make sure that it runs and all exercises can be done
