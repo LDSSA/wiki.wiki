@@ -26,6 +26,8 @@ You might need to reactivate your environment if you're using virtualenvs.
 
 # Turning your Exercises Notebook into an auto-graded work of art 
 
+Start by going [here](https://hub.lisbondatascience.org/services/ldssa/)
+
 Note: nbgrader is powerful, but it is a heavy piece of tech to use. We'll try to point out the main points here, but you will probably need to see [the documentation](https://nbgrader.readthedocs.io/en/stable/) when you get stuck. 
 
 <img src="https://preview.ibb.co/cbK1Rc/Screen_Shot_2018_04_08_at_8_45_19_PM.png" width="600" />
