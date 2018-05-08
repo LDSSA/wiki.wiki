@@ -40,6 +40,7 @@ Once they are cool with starting up, put them in touch for 2 different 10-minute
 1. Sam should add them to Slack
     - The student slack
     - The instructor slack
+    - Invite them to the appropriate channels
 1. Add them to the curriculum developers github group
 
 ### Orientation
