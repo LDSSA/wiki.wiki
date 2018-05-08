@@ -7,7 +7,7 @@ As we are a volunteer organization, we need all the help we can get. However, in
 
 If you are recruiting someone to help you with a specialization, you will be their sponsor! That means that you'll take a bit of extra responsibility in making sure that they feel welcome, understand what the academy is all about, and are on-boarded smoothly. It's not a LOT of extra time on your part, but you should know that since you are their first contact with the academy, you should be ready to take some time here and there to make sure that they are feeling comfortable with everything.
 
-### Communication Expectations
+### Communication of Org Structure and Instructor Expectations
 
 At this point you have either just met the prospective instructor or known each other for a while and spoken a bit about the Academy and they have expressed interest. You should at this point also do an assessment of their skills - just talk nerdy and make sure that they know what they are talking about!
 
