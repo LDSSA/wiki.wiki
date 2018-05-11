@@ -6,8 +6,6 @@ As of its second edition (Spring 2018) it consists of approximately 25 Learning 
 
 _It should not be mistaken for the [Lisbon Data Science Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)), which is the organization responsible for running the course._
 
-Here's a [link](https://docs.google.com/drawings/d/1j2idMZfxTU0hQ3cKvfU48l_KeYkbS4wdvFTbKBjjbLY/edit) to hi-res version of the curriculum.
-
 ## Schedule
 
 The master schedule is [here](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_gjrjsr1q3q7ns42mgg38e7i4f0%40group.calendar.google.com&ctz=Europe%2FLisbon). Bootcamps happen on the last Sunday of every month. Note that some hours may change on some events as the operations team confirms them with our sponsors.
@@ -15,8 +13,7 @@ The master schedule is [here](https://calendar.google.com/calendar/embed?src=lis
 ## Structure 
 The Starters Academy lasts approximately 21 weeks (~ 6 months). Of that time, 8 days are in-person (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. 
 
-The (provisional) curriculum is as follows: 
-![Curriculum](https://trello-attachments.s3.amazonaws.com/5a74bed7bd98f5f4038efd44/5a80df1aaacd95f42e949dc4/31105a557f22e5f8eea9baefb8766c7e/Curriculum_Sprint_2018_(work_in_progress)_(1).png)
+Here's a [link](https://docs.google.com/drawings/d/1j2idMZfxTU0hQ3cKvfU48l_KeYkbS4wdvFTbKBjjbLY/edit) to hi-res version of the curriculum.
 
 ### Bootcamp days 
 The _Bootcamp_ is a 3-day event that kicks off each Academy. Ideally it will coincide with a long weekend, but may sometimes be a weekend + 1 day. 
