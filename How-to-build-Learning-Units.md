@@ -98,7 +98,7 @@ It is essential however that students be isolated from concepts that aren't the 
 
 If you include a dataset, be sure that
 
-1. It is small (1mb is ideal, definitely note more than 5mb)
+1. It is small (1mb is ideal, definitely not more than 5mb)
 1. It is stored in a `data` directory
 
 If you need to include images or other media and you want to check them into the repo
