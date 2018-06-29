@@ -22,6 +22,10 @@ Once it is uploaded you will get a new entry in jupyter hub and you will need to
 
 <img src="https://i.imgur.com/9UPKxfB.png" width="400px">
 
+The generated version will show up in the [`release` directory](https://hub.lisbondatascience.org/services/ldssa/tree/release/) which is [here](https://hub.lisbondatascience.org/services/ldssa/tree/release/BLU07) for BLU07. Select it and hit the download button and you've got the student version of the notebook!
+
+<img width="500px" src="https://i.imgur.com/0MNs9hI.png">
+
 This is the notebook that you'll include in the final delivery to the students so keep this around.
 
 ## Add it to the portal
