@@ -18,6 +18,12 @@ Take from the instructors version of the repo only the necessary files and folde
 
 TODO: Confirm with Hugo Castilho that you need ssh access with sudo and you do everything by scp.
 
+Once it is uploaded you will get a new entry in jupyter hub and you will need to generate the student version of the notebook which you can do by hitting the "generate" student hat button next to your BLU.
+
+<img src="https://i.imgur.com/9UPKxfB.png" width="400px">
+
+This is the notebook that you'll include in the final delivery to the students so keep this around.
+
 ## Add it to the portal
 
 Now that it's in jupyter hub, we need to make the student portal aware of it's existence. 
@@ -70,7 +76,6 @@ After you complete it, you should get an entry that looks like this:
 
 ### Make sure it works
 
-Now everything should be in place! Log in using our test user (ask for the username / pass on the #dev-ops channel) and do a test
+Now everything should be in place! Log in using our test user (ask for the username / pass on the #dev-ops channel) and do a test submission.
 
-hcastilho@lisbondatascience.org
-
+## Now let's tie it all together
