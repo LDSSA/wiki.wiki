@@ -1,3 +1,13 @@
+# The 1,000,000 foot view
+
+The steps for creating your first BLU exercise notebook is the following:
+
+1. Install the dependencies for nbgrader on your local machine
+1. Make the exercise notebook on your local machine and push to the instructors BLU repo
+1. Test the student version of the exercise notebook on your local machine
+1. Get the official reviewer to review it as well and iterate as needed
+1. Drop into the #dev-ops channel and let them know it's ready to go out into the world
+
 # What is nbgrader? 
  
 nbgrader is "A system for assigning and grading notebooks". For anyone who's ever done a Coursera course, it looks  quite similar to their exercises. 
