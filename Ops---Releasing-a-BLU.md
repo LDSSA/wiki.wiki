@@ -14,8 +14,53 @@ Once they drop into the #dev-ops channel and ask for it to be released, do one l
 
 Our running instance of [jupyter hub](https://hub.lisbondatascience.org/services/ldssa) is where the exercise notebook is stored so that the portal can access it.
 
-TODO
+Take from the instructors version of the repo only the necessary files and folders - this means the exercise notebook itself and the data files that are necessary for the exercises. It is very important that you don't include anything else as this is very hard on nbgrader.
+
+TODO: Confirm with Hugo Castilho that you need ssh access with sudo and you do everything by scp.
 
 ## Add it to the portal
 
-Now that it's in jupyter hub, we can add it to the portal to make sure that it is new 
+Now that it's in jupyter hub, we need to make the student portal aware of it's existence. 
+
+### Create your learning unit
+
+Go [here](https://portal.lisbondatascience.org/admin/learning-units) and click the "add new button" and fill in the form. For BLU07, the fields look like the following
+
+- name: Feature Extraction
+- short code: BLU07
+- description: Copied a few paragraphs from the README
+- main instructor: pedro ferreira
+
+Save and you should get an entry in the learning units that looks like this
+
+<img src="https://i.imgur.com/3BXlYYf.png">
+
+### Create the learning event
+
+If this is the first BLU for your specialization, you'll need to create a learning event that will be used for the rest of your specialization. Navigate [here](https://portal.lisbondatascience.org/admin/learning-events) and select "add new" to be taken to a form that for BLU07 that is part of the 4th specialization:
+
+- name: Specialization #4
+- description: NLP
+- start time: 2018-06-29 09:00:00
+- place: TBA
+    - this field is not useful here but it is required
+- google maps url: http
+    - this field is not useful here but it is required
+- batch: 2
+
+Then when it's all done, you should get an entry that looks like this
+
+<img src="https://i.imgur.com/S5IxT3m.png">
+
+### Create the learning event unit
+
+Navigate [here](https://portal.lisbondatascience.org/admin/learning-event-units/create) to create your learning event unit. The most important part of this is getting the nbgrader id from this [table here](https://portal.lisbondatascience.org/admin/learning-units-nbgrader). For BLU07 the form fields will look like this:
+
+- nbgrader assignment id: 915242688bd1460ebf50379717709818
+- start time: 9:00
+  - this field is required so just fill something in
+- end time: 12:00
+  - this field is not required so just fill something in
+- Learning event: Specialization #4
+- Learning units: Feature Extraction
+
