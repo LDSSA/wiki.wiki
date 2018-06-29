@@ -64,3 +64,13 @@ Navigate [here](https://portal.lisbondatascience.org/admin/learning-event-units/
 - Learning event: Specialization #4
 - Learning units: Feature Extraction
 
+After you complete it, you should get an entry that looks like this:
+
+<img src="https://i.imgur.com/QCk9Bqa.png">
+
+### Make sure it works
+
+Now everything should be in place! Log in using our test user (ask for the username / pass on the #dev-ops channel) and do a test
+
+hcastilho@lisbondatascience.org
+
