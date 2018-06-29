@@ -78,4 +78,16 @@ After you complete it, you should get an entry that looks like this:
 
 Now everything should be in place! Log in using our test user (ask for the username / pass on the #dev-ops channel) and do a test submission.
 
+This part is very manual and if everything goes well will take you about 10 or 15 minutes to just copy-paste the answers from the instructor version and
+
+1. Make sure that it runs on your own local machine without failing any asserts
+1. Make sure that you can upload it and get a 100% score
+
 ## Now let's tie it all together
+
+Now it's time to create the final version of the repo and release it!
+
+1. Create a new repo that has the same name but without the `-instructors` at the end of it
+1. Manually copy the contents of the instructors repo into the students repo
+1. Replace the instructor version of the exercise notebook with the one you downloaded
+    - DON'T replace it with the one you used to test - don't want to give away the answers!
