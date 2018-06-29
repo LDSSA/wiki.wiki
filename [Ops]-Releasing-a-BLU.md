@@ -91,7 +91,10 @@ This part is very manual and if everything goes well will take you about 10 or 1
 
 Now it's time to create the final version of the repo and release it!
 
-1. Create a new repo that has the same name but without the `-instructors` at the end of it
+1. Create a new private repo that has the same name but without the `-instructors` at the end of it
 1. Manually copy the contents of the instructors repo into the students repo
 1. Replace the instructor version of the exercise notebook with the one you downloaded
     - DON'T replace it with the one you used to test - don't want to give away the answers!
+1. Add an MIT license to it
+1. Make the repo public
+1. Ask the main instructor to announce it to the students!
