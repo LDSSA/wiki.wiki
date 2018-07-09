@@ -31,7 +31,26 @@ It should not take more than 2 days to get approval to post the job opening and 
 An academy instructor will distribute the job opening to the students by
 
 1. Updating the job openings wiki page with the contents of the job posting as well as the guarantor’s recommendation
-1. If students wish to get put in touch with the guarantor, they may request so with an email to jobs@lisbondatascience.org and they will be introduced via email with the guarantor
+1. If students wish to get put in touch with the guarantor, they may request so with an email to sam@lisbondatascience.org and they will be introduced via email with the guarantor
 1. If the job posting is closed for any reason, it should be removed in a timely fashion
 
+## An example
+
+Zé wants to hire a data scientist for his team and he has a job posting already written up and available on Farfetch's website. Since he is not allowed to be the guarantor because he is the person doing the hiring, he will ask João to be the guarantor. João agrees and so he writes an email to `sam@lisbondatascience.org` with the following text:
+
+```
+Hi Sam,
+
+Firstly I would like to say that you are very good looking. Secondly, my boss Zé is hiring junior data scientists and we would love to be able to advertise [this opening](http://cats.com/) to your students! I'm on the team that the new hire would be a part of and as someone who has been on the team for over a year I can say that it's a great company and a great team to be a part of. I feel very comfortable personally recommending this as a place to work.
+
+Thanks,
+
+João
+```
+
+Sam then reviews the job posting and verifies that João actually exists and hold the position he claims and approves the advertisement.
+
+It is then posted to the student slack and Ana sees it and thinks it is an interesting place to work but she has heard that management can be a demanding and unfair and that the pay is not great so she decides that she wants to talk to the guarantor. She emails sam@lisbondatascience.org and asks to be put in touch with the guarantor. Sam puts them in touch by email and she finds out that although many teams do have the problems she had heard about, they are all in different departments but the data scientists have great management and are generally shielded from the unfairness that the rest of the company has a tendency to experience. So she fills in an application, tells Zé that she is a graduate of the LDSSA and 2 months later she is happily working with Zé and João in a blissful land of candy canes and unicorns. 
+
+And they lived happily ever after.
 
