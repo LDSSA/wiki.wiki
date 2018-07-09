@@ -38,7 +38,8 @@ An academy instructor will distribute the job opening to the students by
 
 Zé wants to hire a data scientist for his team and he has a job posting already written up and available on Farfetch's website. Since he is not allowed to be the guarantor because he is the person doing the hiring, he will ask an existing member of the team named João to be the guarantor. João agrees and so he writes an email to sam@lisbondatascience.org with the following text:
 
-=======================================================================
+=====================================
+
 Hi Sam,
 
 Firstly I would like to say that you are very good looking. Secondly, my boss Zé is 
@@ -51,7 +52,8 @@ a place to work.
 Thanks,
 
 João
-=======================================================================
+
+=====================================
 
 Sam then reviews the job posting and verifies that João actually exists and hold the position he claims and approves the advertisement.
 
