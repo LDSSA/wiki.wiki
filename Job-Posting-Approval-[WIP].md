@@ -41,7 +41,12 @@ Zé wants to hire a data scientist for his team and he has a job posting already
 ```
 Hi Sam,
 
-Firstly I would like to say that you are very good looking. Secondly, my boss Zé is hiring junior data scientists and we would love to be able to advertise [this opening](http://cats.com/) to your students! I'm on the team that the new hire would be a part of and as someone who has been on the team for over a year I can say that it's a great company and a great team to be a part of. I feel very comfortable personally recommending this as a place to work.
+Firstly I would like to say that you are very good looking. Secondly, my boss Zé is 
+hiring junior data scientists and we would love to be able to advertise [this opening](http://cats.com/) 
+to your students! I'm on the team that the new hire would be a part of and as someone 
+who has been on the team for over a year I can say that it's a great company and a 
+great team to be a part of. I feel very comfortable personally recommending this as 
+a place to work.
 
 Thanks,
 
