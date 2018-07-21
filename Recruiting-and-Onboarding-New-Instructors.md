@@ -26,6 +26,7 @@ It is VERY CRITICAL at this stage that they understand the time commitments / ti
 1. The [time commitments](https://docs.google.com/spreadsheets/d/1Al6YPtryBpdQWcc3Ou_IjNG3cTcmaLpy0ZmKVFpIpqU/edit?zx=8wbzxn5chhnn&pli=1#gid=1608717628) and timetables for delivering a specialization. 
     - You will most likely be recruiting them to build a single BLU and offer some student support. This will correspond to one of the `Building BLU<number>` rows in the spreadsheet, picking one of the slots to offer student support, and showing up to the hackathon.
     - Preparation starts 4 weeks before the beginning of the specialization's month.
+1. The instructor [calendar](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_iki3lg6g8ssllc1hjjckjh9tos%40group.calendar.google.com&ctz=Europe%2FLisbon)
 
 The best way to present this would be in person so you can walk them through it. If you want to send them this list and then talk about them async that should work as well.
 
