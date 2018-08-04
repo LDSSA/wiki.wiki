@@ -1,6 +1,6 @@
 # Context 
 
-Having high quality materials is not just a product of creation, but also of maintenance and iterative improvement. The problem is that while creating content is fun and exciting, maintaining and improving is... not as great. 
+Having high quality materials is not just a product of creation, but also of maintenance and iterative improvement. It may not be as exciting as creating new content, but it is arguably just as important. 
 
 That's why it is so crucial that everyone chip in, and look for potential issues, both in the exercise and learning units, and either suggest issues, solve them, or both. 
 
