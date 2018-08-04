@@ -6,7 +6,7 @@ That's why it is so crucial that everyone chip in, and look for potential issues
 
 Before you jump in, please spend 2 minutes reading this guide. It's short, we promise, and the last section is optional. 
 
-## How to improve learning units 
+## How to help improve learning units 
 There are 3 ways to improve learning units: 
 1. [Doing the exercises and/or reading the Learning Notebooks](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-find-issues) and [creating issues](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-open-issues)
 2. [Fixing known issues](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-fix-issues) 
