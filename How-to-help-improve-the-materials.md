@@ -8,8 +8,8 @@ Before you jump in, please spend 2 minutes reading this guide. It's short, we pr
 
 ## How to improve learning units 
 There are 3 ways to improve learning units: 
-1. Doing the exercises and/or reading the Learning Notebooks and [creating issues]()
-2. [Fixing known issues] 
+1. [Doing the exercises and/or reading the Learning Notebooks](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-find-issues) and [creating issues](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-open-issues)
+2. [Fixing known issues](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-fix-issues) 
 3. Both
 
 All the above are valuable and extremely welcome. All development of new material is done on the intructors' versions, which are private repos ([why?](link)) If you need access to contribute, go [here](link). 
@@ -43,13 +43,13 @@ Issues are extremely useful to keep track of what needs fixing, as long as we fo
 
 ## How to fix issues 
 
-1. Before fixing the issue, please [open one](link), so that we can keep track of what issues are being worked on. Also, it allows us to know what issues are closed by each PR. 
+1. Before fixing the issue, please [open one](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-fix-issues), so that we can keep track of what issues are being worked on. Also, it allows us to know what issues are closed by each PR. 
 
 2. Check if the issue is already being fixed by a pull request (it should be mentioned in the PR, if that is the case) 
 
 3. If it isn't yet mentioned in any PR, open a new branch (locally) and fix the issue. Keep your branch specific to the particular issue (or at least to the particular notebook) on which you are making fixes. Name it in a way that is clear to the reader (e.g. _"SLU4 - fixing issue #17 by changing the output to Series"_)
 
-4. Push the issue to the correct branch, and issue a PR. **Under no circumstances should you push to an OS repository**, as the solutions should not be visible to the students. If you have any problems with pushing, do [this](link). 
+4. Push the issue to the correct branch, and issue a PR. **Under no circumstances should you push to an OS repository**, as the solutions should not be visible to the students. If you have any problems with pushing, do [this](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-request-access-to-the-instructors-repos). 
  
 5. Once the PR has been issued, it will most likely be reviewed by the original author, and if everything is correct, accepted. 
 
