@@ -4,7 +4,7 @@ Having high quality materials is not just a product of creation, but also of mai
 
 That's why it is so crucial that everyone chip in, and look for potential issues, both in the exercise and learning units, and either suggest issues, solve them, or both. 
 
-Before you jump in, please spend 2 minutes reading this guide. It's short, we promise. 
+Before you jump in, please spend 2 minutes reading this guide. It's short, we promise, and the last section is optional. 
 
 ## How to improve learning units 
 There are 3 ways to improve learning units: 
