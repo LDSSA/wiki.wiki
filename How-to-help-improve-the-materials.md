@@ -12,7 +12,7 @@ There are 3 ways to improve learning units:
 2. [Fixing known issues](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-fix-issues) 
 3. Both
 
-All the above are valuable and extremely welcome. All development of new material is done on the intructors' versions, which are private repos ([why?](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#why-not-fix-things-directly-in-the-students-repo)) If you need access to contribute, go [here](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-request-access-to-the-instructors-repos). 
+All the above are valuable and extremely welcome. All development of new material is done on the intructors' versions, which are private repos ([why?](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#why-not-fix-things-directly-in-the-students-repo)). If you need access to contribute, go [here](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-request-access-to-the-instructors-repos). 
 
 ## How to find issues 
 The best way to find issues is to pretend to be a student and do the materials. If you wish to contribute it makes sense to use the instructors versions, as there might be some fixed issues there already. 
