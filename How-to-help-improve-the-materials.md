@@ -36,7 +36,7 @@ Issues are extremely useful to keep track of what needs fixing, as long as we fo
 3. Label the issue appropriately. If it relates to an SLU, select the appropriate label, which will make tracking fixes much easier. 
 4. Optionally, propose a solution to the problem as the first comment, but don't mix the solution with the problem 
 > **Good issue:** _"Question 4 in SLU13 does not run on Windows"_ **||** _first comment "Should replace `ls` with `os.listdir`"_  
-> **Less good issue:** _"Question 4 in SLU13 should use os.listdir instead of ls"  
+> **Less good issue:** _"Question 4 in SLU13 should use os.listdir instead of ls"_  
 > **Terrible issue:** _"Use os.listdir() in SLU13"_  
 5. Open issues on the repo where the problem actually occurs. 
 6. Make the title sufficiently descriptive, don't call an issue "problems in SLU3" 
