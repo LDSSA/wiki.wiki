@@ -50,10 +50,12 @@ Issues are extremely useful to keep track of what needs fixing, as long as we fo
 3. If it isn't yet mentioned in any PR, open a new branch (locally) and fix the issue. Keep your branch specific to the particular issue (or at least to the particular notebook) on which you are making fixes. Name it in a way that is clear to the reader (e.g. _"SLU4 - fixing issue #17 by changing the output to Series"_)
 
 4. Push the issue to the correct branch, and issue a PR. **Under no circumstances should you push to an OS repository**, as the solutions should not be visible to the students. If you have any problems with pushing, do [this](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-request-access-to-the-instructors-repos). 
- 
-5. Once the PR has been issued, it will most likely be reviewed by the original author, and if everything is correct, accepted. 
 
-5. You've made the data science world a little better! Give yourself a pat on the back, or join us for a beer :) 
+5. Indicate in the PR description which issues is is supposed to solve. You can use the number of the issue (e.g. #14), and github will intelligently link them.
+ 
+6. Once the PR has been issued, it will most likely be reviewed by the original author, and if everything is correct, accepted. 
+
+7. You've made the data science world a little better! Give yourself a pat on the back, or join us for a beer :) 
 
 ## IAQ 
 _(Infrequently asked questions)_
