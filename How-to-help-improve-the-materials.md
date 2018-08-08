@@ -22,7 +22,7 @@ When doing the exercises, it is imperative that you don't look up the answers in
 Issues may be of different types: 
 1. The exercise or learning notebook is objectively wrong
 2. The instructions are unclear or ambiguous 
-3. A correct answer does not pass the asserts 
+3. A correct answer does not pass the asserts (often due to the assert being wrong)
 4. An incorrect answer passes the asserts 
 5. Something could be explained more clearly in a different way 
 
