@@ -4,7 +4,7 @@ Having high quality materials is not just a product of creation, but also of mai
 
 That's why it is so crucial that everyone chip in, and look for potential issues, both in the exercise and learning units, and either suggest issues, solve them, or both. 
 
-Before you jump in, please spend 2 minutes reading this guide (if you haven't read the [How to Build Learning Units guide](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units), please read that one first).
+Before you jump in, please take the time to read this guide (if you haven't read the [How to Build Learning Units guide](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units), please read that one first).
 
 ## How to help improve learning units 
 There are 3 ways to improve learning units: 
@@ -26,7 +26,7 @@ Issues may be of different types:
 4. An incorrect answer passes the asserts 
 5. Something could be explained more clearly in a different way 
 
-All of these are valuable, and you should [open issues](link) and label them accordingly. 
+All of these are valuable, and you should open issues and label them accordingly. 
 
 ## How to open issues 
 Issues are extremely useful to keep track of what needs fixing, as long as we follow some guidelines. 
@@ -49,7 +49,7 @@ Issues are extremely useful to keep track of what needs fixing, as long as we fo
 
 3. If it isn't yet mentioned in any PR, open a new branch (locally) and fix the issue. Keep your branch specific to the particular issue (or at least to the particular notebook) on which you are making fixes. Name it in a way that is clear to the reader (e.g. _"SLU4 - fixing issue #17 by changing the output to Series"_)
 
-4. Push the issue to the correct branch, and issue a PR. **Under no circumstances should you push to an OS repository**, as the solutions should not be visible to the students. If you have any problems with pushing do [this](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-request-access-to-the-instructors-repos). 
+4. Push the issue to the correct branch, and issue a PR. **Under no circumstances should you push to an open-source repository**, as the solutions should not be visible to the students. If you have any problems with pushing do [this](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials#how-to-request-access-to-the-instructors-repos). 
 
 5. Indicate in the PR description which issues it is supposed to solve. You can use the number of the issue (e.g. #14), and github will intelligently link them.
  
@@ -83,3 +83,6 @@ If you want to propose one of these improvements, it's best to open an issue fir
 
 #### I found a typo or grammar mistake. Should I raise an issue? 
 Yes, please! Most of us are not native English speakers, so we're likely to make some ~~ortografic~~ ~~ortographic~~ orthographic mistakes here and there. 
+
+#### I got in trouble with git / repo stuff
+The [#devops](https://ldsacademy.slack.com/messages/C9YRC295X) channel has people who actually understand how Git works, in a different way from [the way data scientists understand it]( https://xkcd.com/1597/). 
