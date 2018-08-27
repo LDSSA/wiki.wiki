@@ -39,7 +39,17 @@ Hackathons consist of:
 Challenges are sets of _Learning Units_ and _Hackathons_. After the _Bootcamp_, students must complete 5 challenges to graduate. 
 
 ### Capstone  
-The _Capstone_ is the final _Challenge_. Unlike the others, the _Capstone_ must be completed individually, and requires a grade of at least 80% in order for the student to graduate.  
+The _Capstone_ is the final _Challenge_. Unlike the others, the _Capstone_ must be completed individually, and requires a grade of at least 80% in order for the student to graduate.
+
+### Graduation Requirements
+
+In order to graduate the Academy, it is required 
+
+- To get a minimum of 80% on all exercise notebooks
+    - That is, generally, 1 exercise notebook from each BLU, 1 exercise notebook from each SLU
+    - Even for specializations in which you missed the hackathon!
+- Fulfill the capstone completion requirements
+    - Please refer to the capstone Brief for completion requirements
 
 ## Target audience
 - Python programmers 
