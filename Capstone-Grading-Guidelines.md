@@ -4,6 +4,16 @@ For each of the sections / topics available in the [grading criteria](https://do
 
 If a student does not receive a passing grade because they are missing something critical, put your notes into a google doc and link to it in the spreadsheet. Then if we decide we would like to give the students a chance to fix the report and graduate the Academy, this will hold the corrections that they will be expected to make.
 
+## Grading Scale
+
+Since the most important thing that we need to know is whether they have done a passing job on the capstone, we will use a **0-2** scale for each section of each of the reports with the following meanings:
+
+0. Did not address the issue.
+1. Satisfactorily addressed the issue.
+2. Deserves a freakin' award for the poetry.
+
+In order to pass, a student cannot have any 0s on any of the sections. If the student has any 0s for any sections, they will need to amend the report, add it back in, re-submit and have it re-graded at a later date if they are to receive a passing grade.
+
 ## Report 1
 
 ### Section 1 - Abstract
@@ -44,8 +54,3 @@ If a student does not receive a passing grade because they are missing something
 ### Section 7 - Conclusions and Discussion
 
 This is quite subjective. Anything that shows they thought critically about the project
-
-
-
-
-
