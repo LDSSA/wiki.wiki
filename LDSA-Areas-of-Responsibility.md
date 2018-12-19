@@ -92,8 +92,26 @@ Elena Kolevska
 
 #### Primary Responsibilities
 
-- Ensure positive and consistent engagement from the students
-- Ensure that students are interacting with each other
+Why do we need one?
+- Academy’s mission is about building and maintaining a community. We have the teaching and learning part on the right track, what needs to be done now is to work on the community part which is now the #1 priority of the academy.
+- As of yet, we have not developed our community the way that we would like so it is key to improve upon this.
+- Most of us are good at teaching and learning but not that great at anything else, we really need some help. 
+What will you do?
+- Maintain regular engagement with the existing student and instructor base.
+- Create engagement with the data science community at large
+- Managing the internal communication channels
+- Providing adequate gifs
+- Be sufficiently engaged with the community to have an insiders view
+- Tell us anything else that should be on this list
+What are the rewards?
+- Access to the data scientists in Lisbon
+- Sense of smugness
+What are the expectations?
+- Help us define the role
+- We expect you to be a transformational element that makes tangible progress towards achieving the mission
+- We need help discovering the best way to do community management
+Activities
+- The low-level details about what you will be doing we don’t know yet. We will need to and would very much like to work with you to define exactly what needs to be done on a day-to-day basis.
 
 ### Helpdesk
 
