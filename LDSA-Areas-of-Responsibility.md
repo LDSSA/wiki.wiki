@@ -127,7 +127,7 @@ Maria Dominguez
 
 #### Primary Enabler
 
-Sam Hopkins
+Maria Domingues (Chi)
 
 #### Primary Responsibilities
 
