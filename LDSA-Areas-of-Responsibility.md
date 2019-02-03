@@ -2,6 +2,21 @@
 
 ![Areas of Responsibility](https://i.imgur.com/GPmHS5Z.png)
 
+They are
+
+- Ops
+- Marketing
+- Teaching
+- Student Success
+- Community
+- Communications
+- Finance
+- Dev-Ops
+- Organizational Admin
+- Curriculum Development
+- Partnerships
+- Quality Assurance
+
 The purpose of defining Areas of Responsibility is so that when a task needs to get done
 
 1. The task can be unambiguously assigned to someone
@@ -126,7 +141,7 @@ What are the expectations?
 Activities
 - The low-level details about what you will be doing we don’t know yet. We will need to and would very much like to work with you to define exactly what needs to be done on a day-to-day basis.
 
-### Helpdesk
+### Communications
 
 #### Primary Enabler
 
