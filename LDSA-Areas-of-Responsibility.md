@@ -143,7 +143,7 @@ Activities
 
 #### Primary Enabler
 
-Maria Dominguez
+Position needs to be filled
 
 #### Primary Responsibilities
 
@@ -178,7 +178,7 @@ Hugo Castilho
 
 #### Primary Enabler
 
-Ricardo Pereira
+Position needs to be filled
 
 #### Primary Responsibilities
 
