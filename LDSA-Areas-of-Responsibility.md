@@ -210,6 +210,26 @@ Some specific tasks in this are are:
 - Any time that an existing member wants to propose a partnership with an outside organization, you will take over the process or help guide them through it should they prefer to stay as the primary contact.
 - After sponsored events, following up with the sponsor and make sure that their expectations were and continue to be met.
 
+### Quality Assurance
+
+#### Primary Enabler
+
+Position needs to be filled
+
+#### Primary Responsibilities
+
+The core product of the Starters Academy is the educational material. Unexpected issues such as bugs in the code
+or an exercise that is unclear and is likely to cause lots of confusion cause significant problems because of the number of people involved. In past academies, we have lost many man-hours fixing learning units after they have been released to the students.
+
+This area of responsibility is to ensure that no obvious mistakes make it into any learning material that is delivered to students. Less obvious things such as subtle mistakes in spelling or grammar or maybe even a contradiction of an earlier learning unit should be looked for but are not nearly as important to catch as bugs or totally incorrect questions.
+
+Some specific tasks are:
+
+- Making sure that notebooks run before they are released to the students
+- Making sure that a notebook accepts the correct answers
+- Doing one final reading of any material before it is released to find obvious issues
+
+
 ## Final Notes
 
 If you have issues deciding where a task should go, feel free to contact Sam directly! It is
