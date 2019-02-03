@@ -54,13 +54,26 @@ of the kinds of tasks that fall under each one.
 
 #### Primary Enabler
 
-Nuno Reis
+Position needs to be filled
 
 #### Primary Responsibilities
 
-- Ensuring that events run well
-- Communicating with hackathon and bootcamp hosts to ensure delivery of things
-  like food and internet connection are present.
+We hold 6 events per batch in which we need wifi, food, outlets, desks, chairs, and good ambiance coordinated
+for each one of the. The most intensive event is the 3-day bootcamp in which we hold 3 10-hour days that provide
+breakfast and lunch per day. The rest of the events are single-day 10 hour hackathons that have similar
+requirements as the bootcamp but are much easier because they are single-day events.
+
+Typically, each event is sponsored by a particular company. The company may or may not sponsor food / drinks 
+for the event. If they do sponsor it, you will need to coordinate with them and help them as much as possible 
+in order to increase the chances of them sponsoring future events. If they don't sponsor food and drinks,
+you will need to arrange the food and make sure that it is delivered on time. We have a few catering companies
+that we have been working with and have a good relationship with.
+
+In summary, your responsibilities are:
+
+- To ensure that events run well. The requirements for events may change slightly and the vast majority of the
+effort is concentrated at the beginning of the batch with the bootcamp.
+- Communicating with hackathon and bootcamp hosts to ensure delivery of things like food and internet connection are present.
 
 ### Curriculum Development
 
