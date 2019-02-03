@@ -1,8 +1,6 @@
 # Areas of Responsibility
 
-![Areas of Responsibility](https://i.imgur.com/GPmHS5Z.png)
-
-They are
+The comprehensive list is:
 
 - Ops
 - Marketing
