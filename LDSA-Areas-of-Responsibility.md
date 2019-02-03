@@ -194,6 +194,22 @@ Sam Hopkins
 - Ensure that big organization-critical tasks are done
 - This includes writing job descriptions, getting bank account, strategies are written
 
+### Partnerships
+
+#### Primary Enabler
+
+Needs to be filled
+
+#### Primary Responsibilities
+
+The Partnerships team should ensure that any relationship that we have with other companies or organizations stay healthy and are in line with the charter. You must also ensure that expectations for both organizations are in line and that it is a worthwhile experience. 
+
+Some specific tasks in this are are:
+
+- When we are contacted by outside organizations, they receive a polite, warm, and professional greeting.
+- Any time that an existing member wants to propose a partnership with an outside organization, you will take over the process or help guide them through it should they prefer to stay as the primary contact.
+- After sponsored events, following up with the sponsor and make sure that their expectations were and continue to be met.
+
 ## Final Notes
 
 If you have issues deciding where a task should go, feel free to contact Sam directly! It is
