@@ -102,7 +102,7 @@ João Ascencão
 
 #### Primary Enabler
 
-Ricardo Pereira
+TBD
 
 #### Primary Responsibilities
 
