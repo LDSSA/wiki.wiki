@@ -211,7 +211,7 @@ Sam Hopkins
 
 #### Primary Enabler
 
-Needs to be filled
+Ivo Bernardo
 
 #### Primary Responsibilities
 
