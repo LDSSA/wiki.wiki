@@ -4,6 +4,10 @@ Applications to the [**Lisbon Data Science Starters Academy**](https://github.co
 
 The test is quite basic and aims to test whether you will be able to take full advantage of the Academy, without being stuck in technical implementation problems. It is a test for _sufficiency_, meaning we're not aiming to take "the best", just to confirm that your skills are sufficient. 
 
+## Entrance type restrictions
+
+In order to be consistent with our values of diversity, inclusion, and openness, a maximum of 10 company seats are allowed with no more than 3 being allowed to come from any particular company.
+
 ## Entrance test and expectations
 
 The test should take ~2 hours to complete, and you will have an entire weekend to do so, at your leisure. (please read the [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, cheating will not be tolerated).
