@@ -21,7 +21,7 @@ or detect cheating. Instead, we ask that, when applying and taking the test, you
 - I acknowledge that if I am caught cheating or it becomes apparent that I cheated on the entrance exam, I will be expelled from the Academy.
 
 
-## Important dates
+## Important dates for Batch #3 (2019)
 
 The official calendar is [here](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_gjrjsr1q3q7ns42mgg38e7i4f0%40group.calendar.google.com&ctz=Europe%2FLisbon).
 
