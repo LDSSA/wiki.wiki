@@ -8,7 +8,7 @@ _It should not be mistaken for the [Lisbon Data Science Academy](https://github.
 
 ## Schedule
 
-The master schedule is [here](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_gjrjsr1q3q7ns42mgg38e7i4f0%40group.calendar.google.com&ctz=Europe%2FLisbon). Bootcamps happen on the last Sunday of every month. Note that some hours may change on some events as the operations team confirms them with our sponsors.
+The master schedule is [here](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_e1l5v5rdtfp1srvebu0tjb7oco%40group.calendar.google.com&ctz=Europe%2FLisbon). Bootcamps happen on the last Sunday of every month. Note that some hours may change on some events as the operations team confirms them with our sponsors.
 
 ## Structure 
 The Starters Academy lasts approximately 21 weeks of part-time work over the course of 7 months. Of that time, 8 days are in-person (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quite your primary responsibility to take part in this course.*
