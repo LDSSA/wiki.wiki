@@ -102,7 +102,7 @@ João Ascencão
 
 #### Primary Enabler
 
-TBD
+Catarina Freitas
 
 #### Primary Responsibilities
 
