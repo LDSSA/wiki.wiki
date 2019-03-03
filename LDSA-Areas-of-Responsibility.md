@@ -143,11 +143,13 @@ Activities
 
 #### Primary Enabler
 
-Position needs to be filled
+Angie
 
 #### Primary Responsibilities
 
 - Answer or route questions that come in on open channels (info@, fb messenger, etc)
+- Work on communication strategies (need to be defined what this means)
+- Maintain the unbounce page
 
 ### Teaching
 
