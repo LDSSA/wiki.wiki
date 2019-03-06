@@ -2,6 +2,12 @@ For everyone
 - [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
 - [How to ask for and give help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help)
 - [FAQ](https://github.com/LDSSA/wiki/wiki/FAQ)
+- [How to help improve the materials](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials)
+- [Lisbon Data Science Academy (organization)](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization))
+- [Starters Academy (Course)](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course))
+- [Starters Academy curriculum and material reference](https://github.com/LDSSA/wiki/wiki/Starters-Academy-Curriculum-and-Material-Reference)
+- [Starters Academy program, structure and main concepts](https://github.com/LDSSA/wiki/wiki/Starters-Academy-program-structure-overview,-and-main-concepts)
+- [Lisbon Data Science Academy teaching philosophy(https://github.com/LDSSA/wiki/wiki/Teaching-Philosophy)
 
 For applicants 
 - [Application process](https://github.com/LDSSA/wiki/wiki/Application-process)
@@ -17,7 +23,12 @@ For teachers
 - [Finishing the BLUs SLUs](https://github.com/LDSSA/wiki/wiki/Finishing-the-BLUs-SLUs)
 - [Hackathon leaderboard](https://github.com/LDSSA/wiki/wiki/Hackathon-Leaderboard)
 - [How to build learning units](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units)
-
+- [How to review learning units](https://github.com/LDSSA/wiki/wiki/How-to-review-learning-units)
+-[Updating exercise notebooks for SLUs](https://github.com/LDSSA/wiki/wiki/Updating-exercise-notebooks-for-SLUs)
+-[Using NBgrader for exercise notebooks](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks)
 
 Internal ops 
-
+- [Job posting approval (WIP)](https://github.com/LDSSA/wiki/wiki/Job-Posting-Approval-%5BWIP%5D)
+- [Areas of responsibility](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)
+- [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
+- [Where is the...](https://github.com/LDSSA/wiki/wiki/Where-is-the...)
