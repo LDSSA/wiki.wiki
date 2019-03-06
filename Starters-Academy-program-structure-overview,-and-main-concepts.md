@@ -1,5 +1,3 @@
-# Starters Academy program structure overview, and main concepts  
-
 ## Structure
 
 A Starters Academy is made of one Bootcamp, 6 to 7 specialisations, and 1 capstone. 
