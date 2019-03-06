@@ -7,7 +7,7 @@ For everyone
 - [Starters Academy (Course)](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course))
 - [Starters Academy curriculum and material reference](https://github.com/LDSSA/wiki/wiki/Starters-Academy-Curriculum-and-Material-Reference)
 - [Starters Academy program, structure and main concepts](https://github.com/LDSSA/wiki/wiki/Starters-Academy-program-structure-overview,-and-main-concepts)
-- [Lisbon Data Science Academy teaching philosophy(https://github.com/LDSSA/wiki/wiki/Teaching-Philosophy)
+- [Lisbon Data Science Academy teaching philosophy](https://github.com/LDSSA/wiki/wiki/Teaching-Philosophy)
 
 For applicants 
 - [Application process](https://github.com/LDSSA/wiki/wiki/Application-process)
