@@ -1,20 +1,33 @@
-As we are a volunteer organization, we need all the help we can get. However, in order to keep the quality of the learning material high as well as provide a smooth on-boarding experience that is thorough and yet respects everyone's time, we should split the process into two phases
+As we are a volunteer organisation, we need all the help we can get. However, in order to keep the quality of the learning material high as well as provide a smooth on-boarding experience that is thorough and yet respects everyone's time, we should split the process into two phases
 
 1. Recruiting
 1. Onboarding
 
 ## Recruiting
 
-If you are recruiting someone to help you with a specialization, you will be their sponsor! That means that you'll take a bit of extra responsibility in making sure that they feel welcome, understand what the academy is all about, and are on-boarded smoothly. It's not a LOT of extra time on your part, but you should know that since you are their first contact with the academy, you should be ready to take some time here and there to make sure that they are feeling comfortable with everything.
+So far, our team has been growing more or less in an organic way, and mostly through referrals.
+The most common scenario was: I need help with something (a BLU in a specialisation, for instance), I know someone who can help, let's recruit them.
 
-### Communication of Org Structure and Instructor Expectations
+However, for the first time, we have been receiving messages from people who want to help us teaching. But we don't personally know them, and have never worked with them before.
+This is great news, more people helping will make our lives easier. However, we need a recruitment process that considers this scenario, so that the quality of our learning materials respects our standards.
 
-At this point you have either just met the prospective instructor or known each other for a while and spoken a bit about the Academy and they have expressed interest. You should at this point also do an assessment of their skills - just talk nerdy and make sure that they know what they are talking about!
+So, here is our recruitment process. Throughout this, let's call the person who wants to join us, the _candidate_.
 
+### Step 1: Interview 1 - Communication of Org Structure and Instructor Expectations
 
-When describing what the academy is to them, you can feel free to share material with them to help them understand what is expected of instructors.
+The first step in the recruitment process is to tell the candidate how the academy works and what they're expected to do as an instructor.
+This task may be done by:
+a) The instructor who knows the candidate and is recruiting them to join the academy. In this case the interview will most likely be an informal conversation, and that's totally fine!
+b) An instructor who was assigned to interview the candidate, because the candidate is not personally known by anyone in the academy. In this case, the interview should be more like a proper interview.
 
-It is VERY CRITICAL at this stage that they understand the time commitments / timelines / curriculum and are comfortable with it. In order to help with this, you should share with them the following information:
+This interview can happen either in person or in a call, and should cover the following:
+* An assessment of the candidate's skills - just talk nerdy and make sure that they know what they are talking about! You don't need to go too deep on specific things here, just make sure they are comfortable with the more fundamental things about data science.
+* How the starters academy works: bootcamp (SLUs), specialisations (BLUs), hackathons.
+* Our curriculum
+* The time commitment that being an instructor at the academy requires
+* This one is more for the unknown candidates. After explaining in a really detailed way what we're all about, ask about how do they want to participate in the starters academy and in our community: do they just want to teach a specific thing or are they available to help with other tasks? Do they want to belong to the community in the long-term or is this more a temporary thing? In the very unlikely scenario of us having too many people volunteering to teach, we should prefer those who are willing to commit in a longer-term way and help with more tasks than just teaching.
+
+In order to help you with this, you should share with them the following information (this information needs an update! TBD):
 
 1. The [website](http://lisbondatascience.org/)
 1. The [starters academy course wiki page](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course))
@@ -23,17 +36,46 @@ It is VERY CRITICAL at this stage that they understand the time commitments / ti
 1. The [bootcamp repo](https://github.com/LDSSA/bootcamp)
 1. The [example BLU01](https://github.com/LDSSA/batch2-BLU01)
 1. The [learning unit guide](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units)
-1. The [time commitments](https://docs.google.com/spreadsheets/d/1Al6YPtryBpdQWcc3Ou_IjNG3cTcmaLpy0ZmKVFpIpqU/edit?zx=8wbzxn5chhnn&pli=1#gid=1608717628) and timetables for delivering a specialization. 
-    - You will most likely be recruiting them to build a single BLU and offer some student support. This will correspond to one of the `Building BLU<number>` rows in the spreadsheet, picking one of the slots to offer student support, and showing up to the hackathon.
+1. The [time commitments](https://docs.google.com/spreadsheets/d/1Al6YPtryBpdQWcc3Ou_IjNG3cTcmaLpy0ZmKVFpIpqU/edit?zx=8wbzxn5chhnn&pli=1#gid=1608717628) and timetables for delivering a specialisation. 
+    - In case you're recruiting them to help with a specialisation, they'll probably build a single BLU and offer some student support. This will correspond to one of the `Building BLU<number>` rows in the spreadsheet, picking one of the slots to offer student support, and showing up to the hackathon.
     - Preparation starts 4 weeks before the beginning of the specialization's month.
 1. The instructor [calendar](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_iki3lg6g8ssllc1hjjckjh9tos%40group.calendar.google.com&ctz=Europe%2FLisbon)
 1. The [curriculum and material reference page](https://github.com/LDSSA/wiki/wiki/Starters-Academy-Curriculum-and-Material-Reference)
 
-The best way to present this would be in person so you can walk them through it. If you want to send them this list and then talk about them async that should work as well.
+It is very important to communicate in this interview what is the nature of the volunteering work that we need at the academy: **stick to what you've committed to**!
+We're going to trust in what the candidate tells us about the level of commitment that they want to have in the academy. The important part is that they understand that everything one says they're doing and then end up not doing, is going to be done by another person in a tighter time frame. Thus, they should never be dishonest or overpromise in the interviewing, because that will be bad for everybody.
 
-### Quick chat with Sam and Ascencao
+If the outcome of this Step is positive (the candidate is aligned with the academy's values, agrees with the curriculum, is willing to commit enough time to be an instructor, etc.), the instructor who did the interview is now the candidate's _sponsor_.
 
-Once they are cool with starting up, put them in touch for 2 different 10-minute calls with Sam and Ascencao. This is just to confirm that they understand their expectations and for us to tell them "in person" that we are available should they need us. There is a chance that after talking with us we don't move forward but it should be a very small one!
+### Step 2: The candidate may join the team
+
+If the sponsor is comfortable enough about it, the candidate may now join the team.
+This means that they will be added to the "Leaders of LDSA" slack and be introduced to everyone in the #announcements channel. (But let's keep calling them candidate, for simplicity).
+
+This should only happen now if the sponsor knew the candidate from before and if there is a very high probability of the candidate being assigned to a teaching task. Otherwise, the candidate may only join the team later.
+
+### Step 3: The candidate is assigned some teaching work
+
+The candidate can now be assigned some teaching work, like teaching an SLU at the bootcamp, building a BLU for a specialisation or preparing an hackathon.
+
+Depending on where we are at the academy, it can take some time to move to this Step!
+
+Regarding what kind of tasks can be assigned to the candidate.
+If the sponsor of the candidate is someone who has worked with them before, we should be more willing to give them more responsibility. For example, letting them lead on a specialisation.
+If the sponsor has never worked with them before in a professional environment, we should hedge our bets with the amount of work that we give them first. For example, don't give them more than preparing a BLU and doing some office hours.
+
+### Step 4: The final call
+
+This conversation should be with anyone who has been an instructor in the past editions of the academy (if the candidate is being assigned to an SLU) or a Specialisation Lead (if the candidate is being assigned to a specialisation), and we'll call this person, the _interviewer_. Tthe interviewer must not be the same person as the sponsor!
+
+The conversation can be in person or in a call. If the first interview didn't happen in person, this one should, if possible.
+
+The sponsor should communicate to the interviewer how much do they know and trust the candidate, yielding two scenarios.
+a) The sponsor knows the candidate very well, has worked with them before and is very confident that the candidate should join the academy. In this case, this interview can be a short protocol thing, with the predictable outcome that the candidate is now formally part of the team
+b) The sponsor doesn't know the candidate so well, has never worked with them before or might not be 100% confident about the candidate joining the academy. In this case, this interview should be a more serious one, covering the same topics as the first one plus going deeper on the technical side.
+
+If the interviewer is happy, the candidate can now formally join the team. The assignment from Step 3 gets confirmed and they formally become an instructor!
+
 
 ## Onboarding
 
@@ -42,17 +84,17 @@ Once they are cool with starting up, put them in touch for 2 different 10-minute
 1. Sam should add them to Slack
     - The student slack
     - The instructor slack
-        - Make a quick introduction
+        - Make a quick introduction (if this was not done yet)
     - Invite them to the appropriate channels
 1. Add them to the curriculum developers github group
 
 ### Orientation
 
-Awareness of the most important parts should be done by now since they needed to know about it in order to agree to help in the first place. However, now that they are good to go they need to be able to jump in and start working on their BLU right away.
+Awareness of the most important parts should be done by now since they needed to know about it in order to agree to help in the first place. However, now that they are good to go they need to be able to jump in and start working on their tasks right away.
 
-1. Make sure that they know who is making the hackathon this time around. It's important that they are put in touch early on so that the learning materials and the hackathon are in step.
-1. Make sure that they are aware of their BLU responsibilities - in particular creating the learning notebook first and then the exercise notebook after.
+1. Make sure that they are aware of their responsibilities - in particular creating the learning notebook first and then the exercise notebook after.
 1. Give them a demonstration of how nbgrader works and that they are aware of the existence of the [wiki page](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks) for how to use it.
+1. If they're building a BLU, make sure that they know who is making the hackathon this time around. It's important that they are put in touch early on so that the learning materials and the hackathon are in step.
 
-At this point they should understand all the big moving pieces thanks largely to you, their sponsor! They will know what BLU is theirs, who to ask about what should they need help, and know when they should start working on their BLU.
+At this point they should understand all the big moving pieces thanks largely to you, their sponsor! They will know what is their task, who to ask about what if they need help, and know when they should start working on their task.
 
