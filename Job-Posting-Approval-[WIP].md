@@ -16,6 +16,15 @@ We want our students to have access to as many quality job openings as possible.
 - The job description must be a job description
     - A list of technical requirements and a couple of meaningless slogans such as “data science rock star with full stack and DBA experience needed to help us change the world!” are not acceptable
     - The job posting must clearly identify responsibilities, tools to be used, where they will fit into the organization, when they will be expected to start, and the interview process
+- The following questions are answered:
+    - How will the projects I work on align to business goals?
+    - Who will I be working with, and who would I report to?
+    - How is success measured in this role?  
+    - What is the nature of the data I'll be managing?
+    - How does the data science team collaborate with other departments?
+    - How is data collected at your company?
+    - What toolset do you use, and are you open to using new ones?
+    - What kind of tooling do you use to manage and interact with your compute resources? 
 
 ## Approval process
 
