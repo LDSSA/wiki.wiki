@@ -40,3 +40,6 @@ TBD
 
 ### Can you please also confirm if the prep course classes will take place after work hours (18h)?
 The Prep course does not occur at any specific time, except for the live sessions. We only care about you completing all the materials scheduled for that week. Apart from that, you can learn at anywhere and anytime at your own pace.
+
+
+<img src="https://i.imgur.com/emAk71i.png" width="200">
