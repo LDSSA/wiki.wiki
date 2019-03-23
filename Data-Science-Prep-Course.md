@@ -21,7 +21,21 @@ After the 2 previous batches of LDSSA, we see the importance of a preparation co
 
 **Investment**: $29 ([Dataquest's Basic 1-month plan](https://www.dataquest.io/subscribe), which is paid directly to Dataquest)
 
-## Requirement:
+## How will the course work
+
+### Our role
+
+We, the LDSA organization, are playing the role of facilitators much more than teachers for this course. The contents and material that need to be learned here are very commonly taught concepts and can be learned on your own through many of the excellent online-only courses that are currently.
+
+### You and DataQuest
+
+However, since learning by yourself can be difficulty because of the solitude as well as the lack of deadlines, we are here to provide solutions to both of these for you. What this means is that DataQuest is where the vast majority of your learning should take place while we provide some deadlines and the basis for a community of people that are going through the exactly same struggle as you.
+
+### Deadlines and time management
+
+DataQuest is organized into courses. Each of these courses is a self-contained unit that takes about 1.5 hours to complete. We have pre-selected about 20 of them and for each of them assigned a week in which they should be done. Since the schedule is tight, you should do everything that you can in order to meet these deadlines but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track! The ultimate measure of success is whether or not you can pass the exam to get into the Starters Academy.
+
+## Requirements:
 - A laptop, internet connection, and a web browser
 - The ability to pay $29 to Dataquest
 
