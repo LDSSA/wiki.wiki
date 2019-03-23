@@ -3,6 +3,7 @@ For everyone
 - [Lisbon Data Science Academy (organization)](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization))
 - [Starters Academy (Course)](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course))
 - [Starters Academy curriculum and material reference](https://github.com/LDSSA/wiki/wiki/Starters-Academy-Curriculum-and-Material-Reference)
+- [Data Science Prep Course] (https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course)
 - [How to ask for and give help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help)
 - [How to help improve the materials](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials)
 - [Starters Academy program, structure and main concepts](https://github.com/LDSSA/wiki/wiki/Starters-Academy-program-structure-overview,-and-main-concepts)
