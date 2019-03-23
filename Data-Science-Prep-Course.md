@@ -40,3 +40,54 @@ TBD
 
 ### Can you please also confirm if the prep course classes will take place after work hours (18h)?
 The Prep course does not occur at any specific time, except for the live sessions. We only care about you completing all the materials scheduled for that week. Apart from that, you can learn at anywhere and anytime at your own pace.
+
+## Signup and billing
+
+The course runs using Dataquest's courses. As we did not build the material ourselves, you will have to sign up with and pay Dataquest all on your own.
+
+What you have to do:
+* Step 1: Subscribe to Dataquest's Basic Plan on or after April 1st 2019
+* Step 2: Take the most advantage of your subscription. We do not require you to go through all the courses provided with Dataquest's Basic plan. However, if you have extra time, feel free to check them out! 
+* Step 3: Cancel the plan before April 30th in order to be billed for only one month. All Dataquest's subscription renew automatically, so if you forget to do this, you'll be BILLED again!
+
+## Schedule
+**Week 1**: Python for Data Science: Fundamentals (Part I)
+* Programming in Python
+* Variables and Data Types
+* Lists and For Loops
+* Conditional Statements
+* Dictionaries and Frequency Tables
+
+**Week 2**: Python for Data Science: Fundamentals (Part II)
+* Functions: Fundamentals
+* Functions: Intermediate
+* Project: Learn and Install Jupyter Notebook
+* Guided Project: Profitable App Profiles for the App Store and Google Play Markets
+* Exception raising: 
+
+**Week 3**: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals
+
+* Cleaning and Preparing Data in Python
+* Object-Oriented Python
+* Introduction to NumPy
+* Boolean Indexing with NumPy
+
+**Week 4**: Command Line: Beginner & Git and Version Control
+* Command line basics
+* Challenge: Navigating the File System
+* Introduction to Git
+* Git Remotes
+* Project: Git Installation and GitHub Integration
+
+**Week 4.2**
+We have a few days here before the exam that we can use to ask any questions you have that are still bugging you.
+
+
+## How to ask for help
+    - Create a screenshot or copy-paste formatted code
+        - Remember that anyone answering the question (instructor or fellow student) needs enough context to be able to answer it!
+    - Ask in a slack channel, DO NOT DM an instructor. We are all in this together, there is no time to be shy!
+    - If you, as a student, see a question that you know the answer to, do it! Answer it!
+- MINH Schedule Live Sessions
+    - Schedule for polls
+    - Schedule time of actual session if there's enough
