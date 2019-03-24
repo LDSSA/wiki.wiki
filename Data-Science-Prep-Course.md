@@ -33,67 +33,89 @@ However, since learning by yourself can be difficult because of the solitude as 
 
 ### Deadlines and time management
 
-DataQuest is organized into courses. Each of these courses is a self-contained unit that takes about 1.5 hours to complete. We have pre-selected about 20 of them and for each of them assigned a week in which they should be done. Since the schedule is tight, you should do everything that you can in order to meet these deadlines but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track! The ultimate measure of success is whether or not you can pass the exam to get into the Starters Academy.
+DataQuest is organized into courses. Each of these courses is a self-contained unit that takes about 1.5 hours to complete. We have pre-selected 19 of them and for each of them assigned a week in which they should be done. Since the schedule is tight, you should do everything that you can in order to meet these deadlines but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track! The ultimate measure of success is whether or not you can pass the exam to get into the Starters Academy.
 
 ## Requirements:
 - A laptop, internet connection, and a web browser
 - The ability to pay $29 to Dataquest
 
-## Frequently Asked Questions
-### I just want to check that the whole course is 100% remote right?
-Everything is 100% remote and online!
-
-### Are we recording the live calls for those who cannot attend? 
-We will not be recording or distributing any live calls
-
-### Do I need to belong to a specific company?
-No need to belong to any specific company or university
-
-### Time and date of live sessions
-TBD
-
-### Can you please also confirm if the prep course classes will take place after work hours (18h)?
-The Prep course does not occur at any specific time, except for the live sessions. We only care about you completing all the materials scheduled for that week. Apart from that, you can learn at anywhere and anytime at your own pace.
 
 ## Signup and billing
 
 Since we did not build the material ourselves and rely on Dataquest's courses instead, you will have to sign up with and pay Dataquest all on your own. For your subscription plan and the course dates to correspond with each other, you need to follow a few key steps. 
 
-* Step 1: Subscribe to Dataquest's Basic Plan on or after April 1st 2019. We know that the payment date is very exact, this is only for your own goods as we are planning it to keep your investment as low as possible.   
-* Step 2: Take the most advantage of your subscription plan! We pre-selected around 20 courses that are crucial for you to pass the entrance exam and to succeed in the academy. If after having completed those and still having time, you are very much encouraged to go through the rest of the courses that come along with Dataquest's Basic plan!
-* Step 3: Cancel your subscription before April 30th 2019. All Dataquest's subscriptions renew automatically, so if you forget to do this, you will be BILLED AGAIN. Yes you read it correctly. BILLED. AGAIN. So you'd better mark it to your calendar!  
+**Step 1**: Subscribe to Dataquest's Basic Plan on or after April 1st 2019. We know that the payment date is very exact, this is only for your own goods as we are planning it to keep your investment as low as possible.
+
+
+
+<img src="https://imgur.com/SnMfzrZ.png" width=800>
+
+
+   
+**Step 2**: Take the most advantage of your subscription plan! We pre-selected 19 courses that are crucial for you to pass the entrance exam and to succeed in the academy. If after having completed those and still having time, you are very much encouraged to go through the rest of the courses that come along with Dataquest's Basic plan!
+
+**Step 3**: Cancel your subscription before April 30th 2019. All Dataquest's subscriptions renew automatically, so if you forget to do this, you will be BILLED AGAIN. Yes you read it correctly. BILLED. AGAIN. So you'd better mark it to your calendar!  
+
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5b1f1b142c7d3a0fa9a2deae/images/5b63de3f2c7d3a03f89d5211/file-dkzoZ01yJc.png" width=600>
+
+
 
 ## Schedule
 
 As mentioned previously, this is our suggested schedule to help you keep track with your learning. That being said, feel free to skip certain topics you already knew. The other way around, take the time to study the materials that you are not comfortable with.
 
+Below we listed the 19 learning units that you need to complete. We recommend you to give the highest priority to those first, and then if you still have time, feel free to go through the rest of the learning units. 
 **Week 1**: Python for Data Science: Fundamentals (Part I)
-* Programming in Python
-* Variables and Data Types
-* Lists and For Loops
-* Conditional Statements
-* Dictionaries and Frequency Tables
+
+<img src="https://imgur.com/YnluQNZ.png" width=400>
+
+
+1. Programming in Python
+2. Variables and Data Types
+3. Lists and For Loops
+4. Conditional Statements
+5. Dictionaries and Frequency Tables
 
 **Week 2**: Python for Data Science: Fundamentals (Part II)
-* Functions: Fundamentals
-* Functions: Intermediate
-* Project: Learn and Install Jupyter Notebook
-* Guided Project: Profitable App Profiles for the App Store and Google Play Markets
-* Exception raising: 
+
+<img src="https://imgur.com/YnluQNZ.png" width=400>
+
+
+6. Functions: Fundamentals
+7. Functions: Intermediate
+8. Project: Learn and Install Jupyter Notebook
+9. Guided Project: Profitable App Profiles for the App Store and Google Play Markets
+10. Exception raising: 
 
 **Week 3**: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals
 
-* Cleaning and Preparing Data in Python
-* Object-Oriented Python
-* Introduction to NumPy
-* Boolean Indexing with NumPy
+<img src="https://imgur.com/rL8isAW.png" width=400>
+
+
+11. Cleaning and Preparing Data in Python
+12. Object-Oriented Python
+
+
+<img src="https://imgur.com/gwRbWz9.png" width=400>
+
+
+13. Introduction to NumPy
+14. Boolean Indexing with NumPy
 
 **Week 4**: Command Line: Beginner & Git and Version Control
-* Command line basics
-* Challenge: Navigating the File System
-* Introduction to Git
-* Git Remotes
-* Project: Git Installation and GitHub Integration
+
+<img src="https://imgur.com/qKo5Fkn.png" width=400>
+
+
+15. Command line basics
+16. Challenge: Navigating the File System
+
+<img src="https://imgur.com/bVuaGxT.png" width=400>
+
+17. Introduction to Git
+18. Git Remotes
+19. Project: Git Installation and GitHub Integration
 
 **Week 4.2**
 We still have a few days here before the exam so take advantage of it and ask any questions that are still bugging you.
@@ -166,3 +188,20 @@ Live sessions are 1-hour video calls between you, your fellow students and one o
 - Things that are out of scope for live sessions: Why my code for exercise ABC throws an error? Can you explain me Dataquest's solution to exercise XYZ? 
 
 Live sessions will be held during the weekend, and via Zoom. A poll will be opened every Monday and closed every Friday each week for you to select your most suitable times to attend the live sessions. Tick all that apply and we will select the time that the majority of you could make it. 
+
+## Frequently Asked Questions
+### I just want to check that the whole course is 100% remote right?
+Everything is 100% remote and online!
+
+### Are we recording the live calls for those who cannot attend? 
+We will not be recording or distributing any live calls
+
+### Do I need to belong to a specific company?
+No need to belong to any specific company or university
+
+### Time and date of live sessions
+TBD
+
+### Can you please also confirm if the prep course classes will take place after work hours (18h)?
+The Prep course does not occur at any specific time, except for the live sessions. We only care about you completing all the materials scheduled for that week. Apart from that, you can learn at anywhere and anytime at your own pace.
+
