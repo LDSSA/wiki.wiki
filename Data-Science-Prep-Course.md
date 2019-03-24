@@ -131,6 +131,7 @@ There is one slack rule to rule them all: **DON'T BE SHY! ASK QUESTIONS PUBLICLY
 We know and totally understand that it can be intimidating to ask a question in front of a bunch of other people that you don't even know. We've all been there and can empathize. However, the rewards of overcoming this fear and asking a question in a slack channel that everyone can see are too great to ignore. The benefits, among others are:
 
 1. **You will get an answer faster.** If 50 people see your question, you will get an answer faster than if 1 person does.
+1. **You will get a better answer.** If 50 people see your question, you're likely get a better than if 1 person does.
 1. **You may make a friend.** It increases the chances of interacting with an interesting person that you may not have met otherwise. These types of peers can increase your chances of success immensely. 
 
 ### Practicalities
