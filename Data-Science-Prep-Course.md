@@ -126,7 +126,7 @@ We still have a few days here before the exam so take advantage of it and ask an
 
 ### The golden rule
 
-There is one rule to rule them all: ** DON'T BE SHY! ASK QUESTIONS PUBLICLY **
+There is one slack rule to rule them all: **DON'T BE SHY! ASK QUESTIONS PUBLICLY**
 
 We know and totally understand that it can be intimidating to ask a question in front of a bunch of other people that you don't even know. We've all been there and can empathize. However, the rewards of overcoming this fear and asking a question in a slack channel that everyone can see are too great to ignore. The benefits, among others are:
 
