@@ -68,7 +68,7 @@ As mentioned previously, this is our suggested schedule to help you keep track w
 Below we listed the 19 learning units that you need to complete. We recommend you to give the highest priority to those first, and then if you still have time, feel free to go through the rest of the learning units. 
 
 
-**Week 1**: Python for Data Science: Fundamentals (Part I)
+**Week 1: Python for Data Science: Fundamentals (Part I)**
 
 <img src="https://imgur.com/YnluQNZ.png" width=400>
 
@@ -79,7 +79,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 4. Conditional Statements
 5. Dictionaries and Frequency Tables
 
-**Week 2**: Python for Data Science: Fundamentals (Part II)
+**Week 2: Python for Data Science: Fundamentals (Part II)**
 
 <img src="https://imgur.com/YnluQNZ.png" width=400>
 
@@ -90,7 +90,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 9. Guided Project: Profitable App Profiles for the App Store and Google Play Markets
 10. Exception raising: 
 
-**Week 3**: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals
+**Week 3: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals**
 
 <img src="https://imgur.com/rL8isAW.png" width=400>
 
@@ -105,7 +105,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 13. Introduction to NumPy
 14. Boolean Indexing with NumPy
 
-**Week 4**: Command Line: Beginner & Git and Version Control
+**Week 4: Command Line: Beginner & Git and Version Control**
 
 <img src="https://imgur.com/qKo5Fkn.png" width=400>
 
@@ -187,8 +187,8 @@ Again, always ask in a slack channel and DO NOT DM an instructor! For your quest
 
 Live sessions are 1-hour video calls between you, your fellow students and one of our instructors. The purpose of live sessions is not to answer your questions about DataQuest's exercises, which should be posted on the topic's specific Slack channels. Live sessions take place to help you with general technical questions.
 
-- Things that fall into the scope of live sessions: What are the differences between a method and a function? When should I use a class? What happens when the function doesn’t have a return statement?
-- Things that are out of scope for live sessions: Why my code for exercise ABC throws an error? Can you explain me Dataquest's solution to exercise XYZ? 
+- **Things that fall into the scope of live sessions:** What are the differences between a method and a function? When should I use a class? What happens when the function doesn’t have a return statement?
+- **Things that are out of scope for live sessions:** Why my code for exercise ABC throws an error? Can you explain me Dataquest's solution to exercise XYZ? 
 
 Live sessions will be held during the weekend, and via Zoom. A poll will be opened every Monday and closed every Friday each week for you to select your most suitable times to attend the live sessions. Tick all that apply and we will select the time that the majority of you could make it. 
 
