@@ -68,7 +68,7 @@ As mentioned previously, this is our suggested schedule to help you keep track w
 Below we listed the 19 learning units that you need to complete. We recommend you to give the highest priority to those first, and then if you still have time, feel free to go through the rest of the learning units. 
 
 
-**Week 1: Python for Data Science: Fundamentals (Part I)**
+### Week 1: Python for Data Science: Fundamentals (Part I)
 
 <img src="https://imgur.com/YnluQNZ.png" width=400>
 
@@ -79,7 +79,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 4. Conditional Statements
 5. Dictionaries and Frequency Tables
 
-**Week 2: Python for Data Science: Fundamentals (Part II)**
+### Week 2: Python for Data Science: Fundamentals (Part II)
 
 <img src="https://imgur.com/YnluQNZ.png" width=400>
 
@@ -90,7 +90,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 9. Guided Project: Profitable App Profiles for the App Store and Google Play Markets
 10. Exception raising: Materials to be provided
 
-**Week 3: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals**
+### Week 3: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals
 
 <img src="https://imgur.com/rL8isAW.png" width=400>
 
@@ -105,7 +105,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 13. Introduction to NumPy
 14. Boolean Indexing with NumPy
 
-**Week 4: Command Line: Beginner & Git and Version Control**
+### Week 4: Command Line: Beginner & Git and Version Control
 
 <img src="https://imgur.com/qKo5Fkn.png" width=400>
 
@@ -119,7 +119,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 18. Git Remotes
 19. Project: Git Installation and GitHub Integration
 
-**Week 4.2**
+### Week 4.2
 We still have a few days here before the exam so take advantage of it and ask any questions that are still bugging you.
 
 ## Slack Usage
