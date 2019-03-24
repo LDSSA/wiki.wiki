@@ -66,6 +66,8 @@ Since we did not build the material ourselves and rely on Dataquest's courses in
 As mentioned previously, this is our suggested schedule to help you keep track with your learning. That being said, feel free to skip certain topics you already knew. The other way around, take the time to study the materials that you are not comfortable with.
 
 Below we listed the 19 learning units that you need to complete. We recommend you to give the highest priority to those first, and then if you still have time, feel free to go through the rest of the learning units. 
+
+
 **Week 1**: Python for Data Science: Fundamentals (Part I)
 
 <img src="https://imgur.com/YnluQNZ.png" width=400>
