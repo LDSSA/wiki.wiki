@@ -25,11 +25,11 @@ After the 2 previous batches of LDSSA, we see the importance of a preparation co
 
 ### Our role
 
-We, the LDSA organization, are playing the role of facilitators much more than teachers for this course. The contents and material that need to be learned here are very commonly taught concepts and can be learned on your own through many of the excellent online-only courses that are currently.
+We, the LDSA organization, are playing the role of facilitators much more than teachers for this course. The contents and materials that need to be learned here are very commonly taught concepts and can be learned on your own through many of the excellent online-only courses.
 
 ### You and DataQuest
 
-However, since learning by yourself can be difficulty because of the solitude as well as the lack of deadlines, we are here to provide solutions to both of these for you. What this means is that DataQuest is where the vast majority of your learning should take place while we provide some deadlines and the basis for a community of people that are going through the exactly same struggle as you.
+However, since learning by yourself can be difficult because of the solitude as well as the lack of deadlines, we are here to provide solutions to both of these for you. This means that DataQuest is where the vast majority of your learning should take place while we provide some deadlines and the basis for a community of people that are going through the exactly same struggle as you.
 
 ### Deadlines and time management
 
@@ -57,14 +57,16 @@ The Prep course does not occur at any specific time, except for the live session
 
 ## Signup and billing
 
-The course runs using Dataquest's courses. As we did not build the material ourselves, you will have to sign up with and pay Dataquest all on your own.
+Since we did not build the material ourselves and rely on Dataquest's courses instead, you will have to sign up with and pay Dataquest all on your own. For your subscription plan and the course dates to correspond with each other, you need to follow a few key steps. 
 
-What you have to do:
-* Step 1: Subscribe to Dataquest's Basic Plan on or after April 1st 2019
-* Step 2: Take the most advantage of your subscription. We do not require you to go through all the courses provided with Dataquest's Basic plan. However, if you have extra time, feel free to check them out! 
-* Step 3: Cancel the plan before April 30th in order to be billed for only one month. All Dataquest's subscription renew automatically, so if you forget to do this, you'll be BILLED again!
+* Step 1: Subscribe to Dataquest's Basic Plan on or after April 1st 2019. We know that the payment date is very exact, this is only for your own goods as we are planning it to keep your investment as low as possible.   
+* Step 2: Take the most advantage of your subscription plan! We pre-selected around 20 courses that are crucial for you to pass the entrance exam and to succeed in the academy. If after having completed those and still having time, you are very much encouraged to go through the rest of the courses that come along with Dataquest's Basic plan!
+* Step 3: Cancel your subscription before April 30th 2019. All Dataquest's subscriptions renew automatically, so if you forget to do this, you will be BILLED AGAIN. Yes you read it correctly. BILLED. AGAIN. So you'd better mark it to your calendar!  
 
 ## Schedule
+
+As mentioned previously, this is our suggested schedule to help you keep track with your learning. That being said, feel free to skip certain topics you already knew. The other way around, take the time to study the materials that you are not comfortable with.
+
 **Week 1**: Python for Data Science: Fundamentals (Part I)
 * Programming in Python
 * Variables and Data Types
@@ -94,7 +96,7 @@ What you have to do:
 * Project: Git Installation and GitHub Integration
 
 **Week 4.2**
-We have a few days here before the exam that we can use to ask any questions you have that are still bugging you.
+We still have a few days here before the exam so take advantage of it and ask any questions that are still bugging you.
 
 ## Slack Usage
 
@@ -153,10 +155,14 @@ This is where you ask any questions that are specific to the Git and Version Con
 
 
 ## How to ask for help
-    - Create a screenshot or copy-paste formatted code
-        - Remember that anyone answering the question (instructor or fellow student) needs enough context to be able to answer it!
-    - Ask in a slack channel, DO NOT DM an instructor. We are all in this together, there is no time to be shy!
-    - If you, as a student, see a question that you know the answer to, do it! Answer it!
-- MINH Schedule Live Sessions
-    - Schedule for polls
-    - Schedule time of actual session if there's enough
+
+Again, always ask in a slack channel and DO NOT DM an instructor! For your questions to be answered in the shortest possible time, provide us with enough context to be able to answer it. Among others, you can attach a screenshot or copy-paste formatted code together with your questions. If you, as a student, see a question that you know the answer to, do it! Answer it!
+
+## Live Sessions
+
+Live sessions are 1-hour video calls between you, your fellow students and one of our instructors. The purpose of live sessions is not to answer your questions about DataQuest's exercises, which should be posted on the topic's specific Slack channels. Live sessions take place to help you with general technical questions.
+
+- Things that fall into the scope of live sessions: What are the differences between a method and a function? When should I use a class? What happens when the function doesn’t have a return statement?
+- Things that are out of scope for live sessions: Why my code for exercise ABC throws an error? Can you explain me Dataquest's solution to exercise XYZ? 
+
+Live sessions will be held during the weekend, and via Zoom. A poll will be opened every Monday and closed every Friday each week for you to select your most suitable times to attend the live sessions. Tick all that apply and we will select the time that the majority of you could make it. 
