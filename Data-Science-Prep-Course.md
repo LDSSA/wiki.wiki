@@ -88,7 +88,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 7. Functions: Intermediate
 8. Project: Learn and Install Jupyter Notebook
 9. Guided Project: Profitable App Profiles for the App Store and Google Play Markets
-10. Exception raising: 
+10. Exception raising: Materials to be provided
 
 **Week 3: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals**
 
