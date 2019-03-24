@@ -25,8 +25,8 @@ For teachers
 - [Hackathon leaderboard](https://github.com/LDSSA/wiki/wiki/Hackathon-Leaderboard)
 - [How to build learning units](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units)
 - [How to review learning units](https://github.com/LDSSA/wiki/wiki/How-to-review-learning-units)
--[Updating exercise notebooks for SLUs](https://github.com/LDSSA/wiki/wiki/Updating-exercise-notebooks-for-SLUs)
--[Using NBgrader for exercise notebooks](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks)
+- [Updating exercise notebooks for SLUs](https://github.com/LDSSA/wiki/wiki/Updating-exercise-notebooks-for-SLUs)
+- [Using NBgrader for exercise notebooks](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks)
 
 Internal ops 
 - [Job posting approval (WIP)](https://github.com/LDSSA/wiki/wiki/Job-Posting-Approval-%5BWIP%5D)
