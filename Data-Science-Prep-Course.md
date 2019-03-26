@@ -57,7 +57,7 @@ Since we did not build the material ourselves and rely on Dataquest's courses in
 **Step 3**: Cancel your subscription before April 30th 2019. All Dataquest's subscriptions renew automatically, so if you forget to do this, you will be BILLED AGAIN. Yes you read it correctly. BILLED. AGAIN. So you'd better mark it to your calendar!  
 
 
-<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5b1f1b142c7d3a0fa9a2deae/images/5b63de3f2c7d3a03f89d5211/file-dkzoZ01yJc.png" width=600>
+<img src="https://imgur.com/LVDJWi9.png" width=600>
 
 
 
