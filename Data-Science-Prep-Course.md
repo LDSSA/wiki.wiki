@@ -6,7 +6,7 @@ After the 2 previous batches of LDSSA, we see the importance of a preparation co
 
 **What**: A self-directed course covering useful materials for the Academy (e.g. Python, numpy, Git, etc.). Everything is 100% online and remote.
 
-**Scope**: Python Programming, Python Engineering, numpy, command lines, Git Basics, Jupyter
+**Scope**: Python Programming, Python Engineering, numpy, the *nix command line, Git Basics, Jupyter
 
 **Who**: Anyone who wants to start learning Data Science but has no prior knowledge or experience in Python  
 
