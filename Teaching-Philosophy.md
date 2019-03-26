@@ -21,7 +21,7 @@ In order for the mind to absorb a new concept and connect it strongly into memor
 
 The Academy priorities a tight feedback loop, in which students quickly go from learning a new concept to having to execute on it, and receive help quickly should they ever have difficulty understanding a new concept. 
 
-# 4. Modular and digestible 
+## 4. Modular and digestible 
 Concepts should be taught in isolation, allowing students to focus on the new things without having to simultaneously learn multiple concepts. This requires a very high level of modularity and separation of concepts. 
 
 Making material "digestible" also means making it intuitive, by connecting it to real live situations that the students may find familiar, and where necessary providing good analogies. Dumping material is never enough, and teaching involves making the unfamiliar easy to digest.  
@@ -42,3 +42,5 @@ Our minds are excellent at prioritising, and will only focus on such luxuries su
 ## 8. Remote, yet present 
 We believe that students need to learn both in person and at home, but that the Academy’s role in keeping the students motivated and confident is at least as critical as the conveying of information. That means that we must always invest in community management, non-work interactions, and one-on-one support and encouragement. 
 
+## 9. Practical and connected to the real world 
+There are plenty of excellent ways to learn the deep theory, or develop a deep academic background on data science. The LDSA is focused on getting people ready to be useful in the real world, with solid basis, and always focused on modern approaches to data science. 
