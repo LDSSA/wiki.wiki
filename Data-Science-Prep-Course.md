@@ -48,7 +48,7 @@ Since we did not build the material ourselves and rely on Dataquest's courses in
 
 
 
-<img src="https://imgur.com/SnMfzrZ.png" width=800>
+<img src="https://imgur.com/jjXk0zy.png" width=800>
 
 
    
@@ -70,7 +70,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 
 ### Week 1: Python for Data Science: Fundamentals (Part I)
 
-<img src="https://imgur.com/YnluQNZ.png" width=400>
+<img src="https://imgur.com/kUkCvK6.png" width=400>
 
 
 1. Programming in Python
@@ -81,7 +81,7 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 
 ### Week 2: Python for Data Science: Fundamentals (Part II)
 
-<img src="https://imgur.com/YnluQNZ.png" width=400>
+<img src="https://imgur.com/kUkCvK6.png" width=400>
 
 
 6. Functions: Fundamentals
@@ -92,14 +92,14 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 
 ### Week 3: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals
 
-<img src="https://imgur.com/rL8isAW.png" width=400>
+<img src="https://imgur.com/XaIx1uA.png" width=400>
 
 
 11. Cleaning and Preparing Data in Python
 12. Object-Oriented Python
 
 
-<img src="https://imgur.com/gwRbWz9.png" width=400>
+<img src="https://imgur.com/eKsqg84.png" width=400>
 
 
 13. Introduction to NumPy
@@ -107,13 +107,13 @@ Below we listed the 19 learning units that you need to complete. We recommend yo
 
 ### Week 4: Command Line: Beginner & Git and Version Control
 
-<img src="https://imgur.com/qKo5Fkn.png" width=400>
+<img src="https://imgur.com/iBtenTL.png" width=400>
 
 
 15. Command line basics
 16. Challenge: Navigating the File System
 
-<img src="https://imgur.com/bVuaGxT.png" width=400>
+<img src="https://imgur.com/uAjNvBg.png" width=400>
 
 17. Introduction to Git
 18. Git Remotes
