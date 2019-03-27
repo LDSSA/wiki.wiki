@@ -33,7 +33,7 @@ We are working hard to surprise you in this topic. More news will come soon.
 English. _(...and Python)_
 
 ### Will you teach python? 
-Yes, we will be launch a 1-month Prep Course on April 1st 2019. This is the place to be to learn everything you need to know to pass the test and succeed in the Data Science Starters Academy. Further information can be found on Prep Course's [wiki page](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course) and [the enrollment page](http://www.lisbondatascience.org/pythonzerotohero/?fbclid=IwAR2TNdEKToQcVemCT3Gwn7_A3NTSJeti_cRh-hSZa9ZgmlvRbsPi0jwFfbA). 
+Yes, we will be launching a 1-month Prep Course on April 1st 2019. This is the place to be to learn everything you need to know to pass the test and succeed in the Data Science Starters Academy. Further information can be found on Prep Course's [wiki page](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course) and [the enrollment page](http://www.lisbondatascience.org/pythonzerotohero/?fbclid=IwAR2TNdEKToQcVemCT3Gwn7_A3NTSJeti_cRh-hSZa9ZgmlvRbsPi0jwFfbA). 
 
 ### I don’t know any data science, will I be able to make the classes? 
 Yes! The classes are directed at people who are giving their first steps in the data science world. 
@@ -51,7 +51,7 @@ Setup must be done before arrival, we will provide step by step instructions and
 #### - How do I know if my python is good enough?
 A good option would be doing our test. However, for an idea of what will be tested, please read the [pre-requisites](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#pre-requisites).
 
-If you are still unsure about your knowledge, we recommend doing our [1-month Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course).
+If you have no prior experience with Python, we recommend doing our [1-month Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course).
 
 # Infrequently Asked Questions 
 ### (Here there be dragons)
