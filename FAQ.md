@@ -33,7 +33,7 @@ We are working hard to surprise you in this topic. More news will come soon.
 English. _(...and Python)_
 
 ### Will you teach python? 
-No, python is considered a [prerequisite](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#pre-requisites). We will not be teaching it at the academy.
+Yes, we have a 1-month Prep Course where you will learn everything you need to know to pass the test and succeed in the Data Science Starters Academy. Further information can be found on Prep Course's [wiki page](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course) and [the enrollment page](http://www.lisbondatascience.org/pythonzerotohero/?fbclid=IwAR2TNdEKToQcVemCT3Gwn7_A3NTSJeti_cRh-hSZa9ZgmlvRbsPi0jwFfbA). 
 
 ### I don’t know any data science, will I be able to make the classes? 
 Yes! The classes are directed at people who are giving their first steps in the data science world. 
