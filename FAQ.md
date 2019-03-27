@@ -33,7 +33,7 @@ We are working hard to surprise you in this topic. More news will come soon.
 English. _(...and Python)_
 
 ### Will you teach python? 
-Yes, we will be launch a 1-month Prep Course on April 1st 2019. This will provide you with the best knowledge in order to pass the entrance test and succeed in the Academy. Further information can be found on Prep Course's [wiki page](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course) and [the enrollment page](http://www.lisbondatascience.org/pythonzerotohero/?fbclid=IwAR2TNdEKToQcVemCT3Gwn7_A3NTSJeti_cRh-hSZa9ZgmlvRbsPi0jwFfbA). 
+Yes, we will be launch a 1-month Prep Course on April 1st 2019. This is the place to be to learn everything you need to know to pass the test and succeed in the Data Science Starters Academy. Further information can be found on Prep Course's [wiki page](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course) and [the enrollment page](http://www.lisbondatascience.org/pythonzerotohero/?fbclid=IwAR2TNdEKToQcVemCT3Gwn7_A3NTSJeti_cRh-hSZa9ZgmlvRbsPi0jwFfbA). 
 
 ### I don’t know any data science, will I be able to make the classes? 
 Yes! The classes are directed at people who are giving their first steps in the data science world. 
