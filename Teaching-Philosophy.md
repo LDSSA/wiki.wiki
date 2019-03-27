@@ -2,7 +2,7 @@
 
 The Lisbon Data Science Academy has developed its own teaching philosophy, which is evolving over time. It has allowed us to develop a unique form of teaching, which (we hope) is serving students well. 
 
-There are 7 main points to the Lisbon Data Science Academy teaching philosophy: 
+There are 9 main points to the Lisbon Data Science Academy teaching philosophy: 
 
 ## 1. Knowledge is a [graph](https://drive.google.com/open?id=10zYLA7B2Rk8Pgy0ZQ6mnVQdIKo-26Ld8) 
 Any concept we can learn has others that are pre-requisites, and others which are dependencies. This creates a logical structure for teaching new concepts.   
