@@ -48,7 +48,7 @@ No, you must bring your laptop with you
 Setup must be done before arrival, we will provide step by step instructions and remote support. 
 [Here is the setup](https://github.com/LDSSA/setup) that we've required in the past.
 
-#### - How do I know if my python is good enough?
+#### How do I know if my python is good enough?
 A good option would be doing our test. However, for an idea of what will be tested, please read the [pre-requisites](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#pre-requisites).
 
 If you have no prior experience with Python, we recommend doing our [1-month Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course).
