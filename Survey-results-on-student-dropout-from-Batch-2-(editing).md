@@ -50,11 +50,11 @@ A survey was sent to all these students to figure out what caused them to fall b
 | Not happy with the quality of resources made available to students | 1 |
 | Difficulty attending hackathons due to distance | 1 |
 
-In summary:
-* External factors - We can't do directly anything about this, but we can encourage them to stay in the academy
-* Python programming - Hopefully already fixed with Python Prep Course
+To conclude, let's summarise this feedback in some main bullet points and think about preventive actions:
+* External factors - We can't directly do anything about this, but we can use the buddy system to know when this happens and encourage them to stay in the academy
+* Python programming - Hopefully this is fixed with the Python Prep Course
 * Bootcamp and SLUs - 
 * Instructors - 
 * Hackathons - 
-* Rewards - 
-* Time - 
+* Rewards - Having an official certificate publishable on LinkedIn would be good to increase commitment. Better even if there was distinction for the best students.
+* Time - Make sure students are aware of the necessary time commitment to be successful in the academy. Encourage them to 
