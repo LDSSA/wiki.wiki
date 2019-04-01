@@ -1,6 +1,6 @@
 The second batch (2018) of the Academy started with 49 accepted students. About 60% of these students completed all the requirements and graduated. But what happened with the remainder 40%? This corresponds to 20 students that dropped out or failed to graduate. 
 
-The table bellow summarises how far did these 20 students go in the Academy. Each SLU and BLU as well as the Capstone were considered an individual module.
+The table bellow summarises how far did these 20 students actually go in the Academy. Each SLU and BLU and the Capstone were considered as an individual module when calculating the percentages.
 
 | Academy Completed | No. of Students | 
 |:-----------------:|:---------------:|
@@ -11,10 +11,9 @@ The table bellow summarises how far did these 20 students go in the Academy. Eac
 |    [70% - 90%[    |        1        |
 |    90% or more    |        3        |
 
-**Who answered the survey?**  
-9 (45%) of the 20 students from Batch 2 that didn't graduated.
+A survey was sent to all these students to figure out what caused them to fall behind. We got 9 (45%) responses and some clues on how to prevent this on next editions. Here are the results.
 
-**According to these students, how much of the academy did they complete?**
+**1. How much of the academy did they believe having completed?**
 
 |   Percentage  | No. of Students |
 |:-------------:|:---------------:|
@@ -25,7 +24,7 @@ The table bellow summarises how far did these 20 students go in the Academy. Eac
 |   70% - 90%   |        2        |
 | More than 90% |        1        |
 
-**What was their goal when they enrolled on the LDSA?**
+**2. What was their goal when they enrolled on the LDSA?**
 
 |                        Goals                        | No. of Students |
 |:---------------------------------------------------:|:---------------:|
@@ -35,7 +34,7 @@ The table bellow summarises how far did these 20 students go in the Academy. Eac
 | Career progression                                  |        3        |
 | Networking                                          |        2        |
 
-**What were the problems faced by these students?**
+**3. What problems did they face?**
 
 | Problems | No. of Students |
 |---------------------------------------------------------------------------------------------------------------------------------------|:-----:|
@@ -51,5 +50,11 @@ The table bellow summarises how far did these 20 students go in the Academy. Eac
 | Not happy with the quality of resources made available to students | 1 |
 | Difficulty attending hackathons due to distance | 1 |
 
-Conclusion  
-to be edited
+In summary:
+* External factors - We can't do directly anything about this, but we can encourage them to stay in the academy
+* Python programming - Hopefully already fixed with Python Prep Course
+* Bootcamp and SLUs - 
+* Instructors - 
+* Hackathons - 
+* Rewards - 
+* Time - 
