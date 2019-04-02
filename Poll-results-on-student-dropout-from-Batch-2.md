@@ -60,8 +60,8 @@ Let's summarise this feedback in some main areas and think about preventive acti
 
 |Area|Suggestions|
 |:--:|--|
-| **External factors** | We can't directly do anything about this, but we can use the buddy system to know when this happens and encourage them to stay in the academy |
-| **Python programming** | Hopefully this is fixed with the Python Prep Course |
+| **External factors** | We can't directly do anything about this, but we can use the buddy system to know when this happens and encourage them to stay in the academy. |
+| **Python programming** | Hopefully this is fixed with the Python Prep Course. |
 | **Bootcamp and SLUs** | The bootcamp is very intense and for some students is difficult to grasp so much new information in such a short time. Since there is a gap of about a month between closing the list of accepted students and the beginning of the Academy, there could be a recommended reading list (or videos, etc.) to help them prepare the bootcamp. If possible, it would be nice to have more time to do the SLUs during the bootcamp. If not, maybe an extra day of instructor's support (in person/online) could be scheduled before the first hackathon. |
 | **Instructors** | In order to increase personalised feedback, within the buddy system, besides ensuring motivation and that everything's OK, the instructors could also keep track of their students background and performance (e.g. notebook grades and hackathon participation) and give some specific advice/compliments/suggestions periodically. |
 | **Hackathons** | After each hackathon, it would be nice to open the leaderboard to all students individually and encourage them to compete until the following week. Then, maybe the work with best scores could be made available to the rest of the group. Or maybe an advanced solution could be given by the instructors. |
