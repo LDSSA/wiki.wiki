@@ -1,3 +1,5 @@
+## Poll context
+
 The second batch (2018) of the Academy started with 49 accepted students. About 60% of these students completed all the requirements and graduated. But what happened with the remainder 40%? This corresponds to 20 students that dropped out or failed to graduate. 
 
 The table bellow summarises how far did these 20 students actually go in the Academy:
@@ -11,7 +13,7 @@ The table bellow summarises how far did these 20 students actually go in the Aca
 |    70% - 90%    |        1        |
 |    90% or more  |        3        |
 
-A survey was sent to all these students to figure out what caused them to fall behind. We got 9 (45%) responses and some clues on how to prevent this on next editions. Here are the results.
+A poll was sent to all these students to figure out what caused them to fall behind. We got 9 (45%) responses and some clues on how to prevent this on next editions. Here are the results.
 
 ## Poll results
 
