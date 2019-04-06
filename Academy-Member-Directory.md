@@ -13,7 +13,7 @@
 
 | Area of Responsibility | People |
 |-|-|
-|Organization Admin|[Sam Hopkins](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/#sam-hopkins)|
+|Organization Admin|[Sam Hopkins](#sam-hopkins)|
 |Curriculum Development| [João Ascensão](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/#jo%C3%A3o-ascens%C3%A3o)| 
 |Curriculum Development| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
 |Teaching| [Maria Domingues (Chi)](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#maria-domingues-chi) |
