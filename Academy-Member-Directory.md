@@ -1,7 +1,7 @@
 # Academy Member Directory
 
 1. [Staff](#staff)
-   1. [Organizational sctructure](https://github.com/LDSSA/wiki/wiki/#organizational-structure)
+   1. [Organizational sctructure](#organizational-structure)
    3. [All staff](#all-staff)
 2. [Students](#students)
 3. [Alumni](#alumni)
