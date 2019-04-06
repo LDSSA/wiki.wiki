@@ -17,11 +17,11 @@
 |Curriculum Development| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
 |Teaching| [Maria Domingues (Chi)](#maria-domingues-chi) |
 |Operations| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
-|Communications|Angie|
-|Marketing| Carol Martins <br> José Medeiros|
-|Partnerships|Ivo Bernardo|
-|Student Success| Catarina Freitas <br> Francisco Fonseca|
-|Community|Surabhi <br> Pedro Ascensão <br> Catarina Freitas |
+|Communications|[Angie](#angie)|
+|Marketing| [Carol Martins](#carol-martins) <br> [José Medeiros](#jos%C3%A9-medeiros)|
+|Partnerships| [Ivo Bernardo](#ivo-bernardo)|
+|Student Success| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
+|Community| [Surabhi](#surabhi) <br> [Pedro Ascensão](#pedro-ascens%C3%A3o) <br> [Catarina Freitas](#catarina-freitas) |
 |Dev-Ops|Hugo Castilho <br> Nuno Brás <br> Sofia Cardita|
 |Quality Assurance|Gabo|
 |Finance|?|
@@ -33,17 +33,27 @@ Hugo Ferreira
 Simon Esprit
 
 ### All people
+(complete with roles and info)  
 
-##### Sam Hopkins
-Roles & Info  
-##### João Ascensão
-Roles & Info  
-##### Maria Domingues (Chi)
-Roles & Info  
+##### Angie 
 ##### Brett-Morgan Nielsen
-Roles & Info  
-Rest of people
+##### Carol Martins
+##### Catarina Freitas
+##### Francisco Fonseca
+##### Ivo Bernardo
+##### Gabo
+##### Hugo Castilho
+##### João Ascensão
+##### José Medeiros
+##### Maria Domingues (Chi)
+##### Minh
+##### Nuno Brás
+##### Pedro Ascensão
+##### Sam Hopkins
+##### Sofia Cardita
+##### Surabhi
 
+ 
 ## Students
 **Batch 3 (2019)**  
 Student Name 1  
