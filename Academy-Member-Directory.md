@@ -14,10 +14,9 @@
 | Area of Responsibility | People |
 |-|-|
 |Organization Admin|[Sam Hopkins](#sam-hopkins)|
-|Curriculum Development| [João Ascensão](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/#jo%C3%A3o-ascens%C3%A3o)| 
 |Curriculum Development| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
-|Teaching| [Maria Domingues (Chi)](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#maria-domingues-chi) |
-|Operations| [Brett-Morgan Nielsen](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#brett-morgan-nielsen)|
+|Teaching| [Maria Domingues (Chi)](#maria-domingues-chi) |
+|Operations| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
 |Communications|Angie|
 |Marketing| Carol Martins <br> José Medeiros|
 |Partnerships|Ivo Bernardo|
@@ -43,8 +42,8 @@ Simon Esprit
 ## Students
 Batch 3 (2019)
 ## Alumni
-* [Batch 2 (2018)](https://github.com/LDSSA/wiki/wiki/_new#batch-2-2018)
-* [Batch 1 (2017)](https://github.com/LDSSA/wiki/wiki/_new#batch-1-2017)
+* [Batch 2 (2018)](#batch-2-2018)
+* [Batch 1 (2017)](#batch-1-2017)
 
 #### Batch 2 (2018)
 #### Batch 1 (2017)
