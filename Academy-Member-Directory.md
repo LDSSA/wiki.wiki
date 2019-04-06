@@ -1,13 +1,16 @@
 # Academy Member Directory
 
 1. [Staff](#staff)
-   1. [Organizational sctructure](https://github.com/LDSSA/wiki/wiki/#organizational-structure)
-   2. [Instructors](#instructors)
-   3. [All people](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/#all-people)
+   1. Board
+   2. [Organizational sctructure](https://github.com/LDSSA/wiki/wiki/#organizational-structure)
+   3. [Instructors](#instructors)
+   4. [All staff](#all-staff)
 2. [Students](#students)
 3. [Alumni](#alumni)
 
 ## Staff
+
+### Board
 
 ### Organizational structure
 
@@ -32,7 +35,7 @@
 Hugo Ferreira  
 Simon Esprit
 
-### All people
+### All staff
 (complete with roles and info)  
 
 ##### Angie 
