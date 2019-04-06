@@ -1,10 +1,8 @@
 # Academy Member Directory
 
 1. [Staff](#staff)
-   1. Board
-   2. [Organizational sctructure](https://github.com/LDSSA/wiki/wiki/#organizational-structure)
-   3. [Instructors](#instructors)
-   4. [All staff](#all-staff)
+   1. [Organizational sctructure](https://github.com/LDSSA/wiki/wiki/#organizational-structure)
+   3. [All staff](#all-staff)
 2. [Students](#students)
 3. [Alumni](#alumni)
 
@@ -29,11 +27,7 @@
 |Quality Assurance|Gabo|
 |Finance|?|
 |Python Prep Course| Minh|
-
-
-### Instructors
-Hugo Ferreira  
-Simon Esprit
+|Instructurs| Hugo Ferreira <br> Simon Esprit|
 
 ### All staff
 (complete with roles and info, linked link, etc)  
@@ -46,6 +40,7 @@ Simon Esprit
 ##### Ivo Bernardo
 ##### Gabo
 ##### Hugo Castilho
+##### Hugo Ferreira
 ##### João Ascensão
 ##### José Medeiros
 ##### Maria Domingues (Chi)
@@ -53,6 +48,7 @@ Simon Esprit
 ##### Nuno Brás
 ##### Pedro Ascensão
 ##### Sam Hopkins
+##### Simon Esprit
 ##### Sofia Cardita
 ##### Surabhi
 
