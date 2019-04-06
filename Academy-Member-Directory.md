@@ -35,15 +35,28 @@ Simon Esprit
 ### All people
 
 ##### Sam Hopkins
+Roles & Info  
 ##### João Ascensão
+Roles & Info  
 ##### Maria Domingues (Chi)
+Roles & Info  
 ##### Brett-Morgan Nielsen
+Roles & Info  
+Rest of people
 
 ## Students
-Batch 3 (2019)
+**Batch 3 (2019)**  
+Student Name 1  
+Student Name 1  
+
 ## Alumni
 * [Batch 2 (2018)](#batch-2-2018)
 * [Batch 1 (2017)](#batch-1-2017)
 
 #### Batch 2 (2018)
+Jane Doe - Doing Job @ Company  
+John Doe - Doing Job @ Company  
+
 #### Batch 1 (2017)
+Jane Doe - Doing Job @ Company  
+John Doe - Doing Job @ Company  
