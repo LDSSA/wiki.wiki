@@ -1,9 +1,9 @@
 # Academy Member Directory
 
 1. [Staff](#staff)
-   1. [Organizational sctructure](https://github.com/LDSSA/wiki/wiki/_new#organizational-structure)
+   1. [Organizational sctructure](https://github.com/LDSSA/wiki/wiki/#organizational-structure)
    2. [Instructors](#instructors)
-   3. [All people](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#all-people)
+   3. [All people](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/#all-people)
 2. [Students](#students)
 3. [Alumni](#alumni)
 
@@ -13,7 +13,7 @@
 
 | Area of Responsibility | People |
 |-|-|
-|Organization Admin|[Sam Hopkins](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#sam-hopkins)|
+|Organization Admin|[Sam Hopkins](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/#sam-hopkins)|
 |Curriculum Development| [João Ascensão](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#jo%C3%A3o-ascens%C3%A3o)| 
 |Teaching| [Maria Domingues (Chi)](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#maria-domingues-chi) |
 |Operations| [Brett-Morgan Nielsen](https://github.com/LDSSA/wiki/wiki/Academy-Member-Directory/_edit#brett-morgan-nielsen)|
