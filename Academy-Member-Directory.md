@@ -27,7 +27,7 @@
 |Quality Assurance|Gabo|
 |Finance|?|
 |Python Prep Course| Minh|
-|Instructurs| Hugo Ferreira <br> Simon Esprit|
+|Instructors| Hugo Ferreira <br> Simon Esprit|
 
 ### All staff
 (complete with roles and info, linked link, etc)  
