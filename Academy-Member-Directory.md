@@ -36,7 +36,7 @@ Hugo Ferreira
 Simon Esprit
 
 ### All staff
-(complete with roles and info)  
+(complete with roles and info, linked link, etc)  
 
 ##### Angie 
 ##### Brett-Morgan Nielsen
@@ -67,9 +67,9 @@ Student Name 1
 * [Batch 1 (2017)](#batch-1-2017)
 
 #### Batch 2 (2018)
-Jane Doe - Doing Job @ Company  
-John Doe - Doing Job @ Company  
+Jane Doe - Doing Job @ Company - LinkedIn link  
+John Doe - Doing Job @ Company - LinkedIn link   
 
 #### Batch 1 (2017)
-Jane Doe - Doing Job @ Company  
-John Doe - Doing Job @ Company  
+Jane Doe - Doing Job @ Company - LinkedIn link    
+John Doe - Doing Job @ Company - LinkedIn link   
