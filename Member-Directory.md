@@ -92,8 +92,11 @@ Head of Teaching.
 Previously, Data Science Instructor.
 ***
 #### Minh
+President of Data Science Prep Course
 ***
 #### Nuno Brás
+Data Scientist and Data Engineer at DareData Engineering
+Full Stack developer
 ***
 #### Pedro Ascensão
 _Software Engineer @ Mercedes-Benz.io_   
