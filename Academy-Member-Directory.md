@@ -8,8 +8,6 @@
 
 ## Staff
 
-### Board
-
 ### Organizational structure
 
 | Area of Responsibility | People |
