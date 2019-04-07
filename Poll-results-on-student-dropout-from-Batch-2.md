@@ -2,7 +2,7 @@
 
 The second batch (2018) of the Academy started with 49 accepted students. About 60% of these students completed all the requirements and graduated. But what happened with the remainder 40%? This corresponds to 20 students that dropped out or failed to graduate. 
 
-The table bellow summarises how far did these 20 students actually go in the Academy:
+The table bellow summarises how far did these 20 students actually go in the Academy, grouping the students by the percentage of successfully completed units. Each BLU, each SLU and the Capstone were considered as a single unit (32 units in total, 1 unit corresponds to about 3%).
 
 | Academy Completed | No. of Students | 
 |:-----------------:|:---------------:|
