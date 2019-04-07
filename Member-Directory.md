@@ -78,7 +78,8 @@ Alumni from 2018.
 ***
 #### João Ascensão
 _Data Science Manager @Farfetch_  
-Head of Curriculum Development.
+Head of Curriculum Development.  
+Previously, Data Science Instructor & Specialization Lead.
 ***
 #### José Medeiros
 _Head of R&D @ TravelCentral24_   
@@ -88,6 +89,7 @@ Alumni from 2018.
 #### Maria Domingues (Chi)
 _Research Engineer @ Spotify_  
 Head of Teaching.  
+Previously, Data Science Instructor.
 ***
 #### Minh
 ***
