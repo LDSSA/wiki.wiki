@@ -75,7 +75,7 @@ Alumni from 2018.
 ***
 #### João Ascensão
 _Data Science Manager @Farfetch_  
-Primary Enabler of Curriculum Development.
+Head of Curriculum Development.
 ***
 #### José Medeiros
 Part of the Marketing team.  
@@ -83,7 +83,7 @@ Alumni from 2018.
 ***
 #### Maria Domingues (Chi)
 _Research Engineer @ Spotify_  
-Primary Enabler of Teaching.  
+Head of Teaching.  
 ***
 #### Minh
 ***
