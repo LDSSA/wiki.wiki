@@ -37,7 +37,16 @@
 ##### Angie 
 ##### Brett-Morgan Nielsen
 ##### Carol Martins
+
+***
+
 ##### Catarina Freitas
+_Data Scientist @ Marionete_  
+Primary enabler of Student Success and a part of the Community team.  
+Alumni from 2018.  
+[LinkedIn](https://www.linkedin.com/in/catarinacfreitas/)
+***
+
 ##### Francisco Fonseca
 ##### Ivo Bernardo
 ##### Gabo
