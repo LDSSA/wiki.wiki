@@ -33,36 +33,81 @@
 ### All staff
 (complete with roles and info, linked link, etc)  
 
-##### André Pedrosa
-##### Angie 
-##### Brett-Morgan Nielsen
-##### Carol Martins
-
 ***
-
-##### Catarina Freitas
+#### André Pedrosa
+_Data Scientist @ Feedzai_  
+Instructor.  
+Alumni from 2018.  
+***
+#### Angie 
+Primary Enabler of Communications.  
+***
+#### Brett-Morgan Nielsen
+Primary Enabler of Operations.  
+***
+#### Carol Martins
+Primary Enabler of Marketing.  
+***
+#### Catarina Freitas
 _Data Scientist @ Marionete_  
-Primary enabler of Student Success and a part of the Community team.  
+Primary enabler of Student Success and part of the Community team.  
 Alumni from 2018.  
 [LinkedIn](https://www.linkedin.com/in/catarinacfreitas/)
 ***
-
-##### Francisco Fonseca
-##### Ivo Bernardo
-##### Gabo
-##### Hugo Castilho
-##### Hugo Ferreira
-##### João Ascensão
-##### José Medeiros
-##### Maria Domingues (Chi)
-##### Minh
-##### Nuno Brás
-##### Pedro Ascensão
-##### Sam Hopkins
-##### Simon Esprit
-##### Sofia Cardita
-##### Surabhi
-
+#### Francisco Fonseca
+_Data Scientist @ Feedzai_  
+Part of the Student Success team.  
+Alumni from 2018.  
+[LinkedIn](https://www.linkedin.com/in/urbanofonseca/)
+***
+#### Ivo Bernardo
+Primary Enabler of Partnerships.  
+***
+#### Gabo 
+Primary enabler of Quality Assurance.  
+Alumni from 2018.
+***
+#### Hugo Castilho
+Primary Enabler of Dev-Ops.  
+***
+#### Hugo Ferreira
+_Data Scientist @ Feedzai_  
+Instructor.  
+Alumni from 2018.
+***
+#### João Ascensão
+_Data Science Manager @Farfetch_  
+Primary Enabler of Curriculum Development.
+***
+#### José Medeiros
+Part of the Marketing team.  
+Alumni from 2018.
+***
+#### Maria Domingues (Chi)
+_Research Engineer @ Spotify_  
+Primary Enabler of Teaching.  
+***
+#### Minh
+***
+#### Nuno Brás
+***
+#### Pedro Ascensão
+Part of the Community team.  
+Alumni from 2018.
+***
+#### Sam Hopkins
+Primary Enabler of Organization Admin.
+***
+#### Simon Esprit
+Instructor.  
+***
+#### Sofia Cardita
+Part of the Dev-Ops team.  
+Alumni from 2018.
+***
+#### Surabhi
+Primary Enabler of Community.
+***
  
 ## Students
 **Batch 3 (2019)**  
