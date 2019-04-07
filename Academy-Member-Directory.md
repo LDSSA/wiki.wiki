@@ -23,15 +23,17 @@
 |Partnerships| [Ivo Bernardo](#ivo-bernardo)|
 |Student Success| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
 |Community| [Surabhi](#surabhi) <br> [Pedro Ascensão](#pedro-ascens%C3%A3o) <br> [Catarina Freitas](#catarina-freitas) |
-|Dev-Ops|Hugo Castilho <br> Nuno Brás <br> Sofia Cardita|
-|Quality Assurance|Gabo|
+|Dev-Ops|[Hugo Castilho](#hugo-castilho)<br> [Nuno Brás](#nuno-br%C3%A1s) <br>[Sofia Cardita](#sofia-cardita)|
+|Quality Assurance|[Gabo](#gabo)|
 |Finance|?|
-|Python Prep Course| Minh|
-|Instructors| Hugo Ferreira <br> Simon Esprit|
+|Python Prep Course| [Minh](#minh)|
+|Instructors| [André Pedrosa](#andr%C3%A9-pedrosa) <br> [Hugo Ferreira](#hugo-ferreira) <br> [Simon Esprit](#simon-esprit)|
+
 
 ### All staff
 (complete with roles and info, linked link, etc)  
 
+##### André Pedrosa
 ##### Angie 
 ##### Brett-Morgan Nielsen
 ##### Carol Martins
@@ -63,8 +65,35 @@ Student Name 1
 * [Batch 1 (2017)](#batch-1-2017)
 
 #### Batch 2 (2018)
-Jane Doe - Doing Job @ Company - LinkedIn link  
-John Doe - Doing Job @ Company - LinkedIn link   
+Alberto Bucca  
+Ana Filipa Rodrigues  
+Ana Silva  
+André Pedrosa  
+António Leite  
+Bernardo Fernandes  
+Catarina Freitas  
+Daniel de Bortoli  
+Davide Pereira  
+Filipa Valdeira  
+Filipe Marques  
+Francisco Fonseca  
+Gábor Somogyi  
+Hugo Ferreira  
+João Alves  
+João Branco  
+João Campos  
+José Medeiros  
+Manuel Costa Reis  
+Miguel Calado  
+Miguel Vera  
+Miguel Vieira  
+Pedro Adão Adão  
+Pedro Ascensão  
+Pedro Quaresma  
+Ricardo Neves  
+Rui Miguel Figueiredo  
+Simão Cruz  
+Sofia Cardita  
 
 #### Batch 1 (2017)
 Jane Doe - Doing Job @ Company - LinkedIn link    
