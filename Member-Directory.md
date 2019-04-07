@@ -1,4 +1,4 @@
-# Academy Member Directory
+# Member Directory
 
 1. [Staff](#staff)
    1. [Organizational sctructure](#organizational-structure)
