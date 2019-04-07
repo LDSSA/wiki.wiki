@@ -59,13 +59,16 @@ Alumni from 2018.
 [LinkedIn](https://www.linkedin.com/in/urbanofonseca/)
 ***
 #### Ivo Bernardo
+_Customer Analytics Manager @ Jerónimo Martins_  
 Primary Enabler of Partnerships.  
 ***
-#### Gabo 
+#### Gabo
+_Full Stack Developer_
 Primary enabler of Quality Assurance.  
 Alumni from 2018.
 ***
 #### Hugo Castilho
+_Co-Founder & Software Developer @ Probe.ly_   
 Primary Enabler of Dev-Ops.  
 ***
 #### Hugo Ferreira
@@ -78,6 +81,7 @@ _Data Science Manager @Farfetch_
 Head of Curriculum Development.
 ***
 #### José Medeiros
+_Head of R&D @ TravelCentral24_   
 Part of the Marketing team.  
 Alumni from 2018.
 ***
@@ -90,16 +94,20 @@ Head of Teaching.
 #### Nuno Brás
 ***
 #### Pedro Ascensão
+_Software Engineer @ Mercedes-Benz.io_   
 Part of the Community team.  
 Alumni from 2018.
 ***
 #### Sam Hopkins
-Primary Enabler of Organization Admin.
+_Co-founder & Senior Data Scientist @ DareData Engineering_   
+Co-Founder and president of the Academy. Head of Organization Administration.  
 ***
 #### Simon Esprit
+_CTO @ Daltix_
 Instructor.  
 ***
 #### Sofia Cardita
+_Data Engineer @ Bright Pixel SA_   
 Part of the Dev-Ops team.  
 Alumni from 2018.
 ***
