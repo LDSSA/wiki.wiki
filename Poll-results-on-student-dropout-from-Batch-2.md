@@ -6,7 +6,7 @@ The pie chart bellow summarises how far did these 20 students actually go in the
 
 ![image](https://www.dropbox.com/s/fui9zr9d51ds69m/completedacademy.png?raw=1)
 
-The following charts give more insight about which work units were left incomplete. A great majority of 75% (15 students) didn't finish half of the SLUs. Only one person submitted and successfully completed the Capstone.
+The following charts give more insight about which work units were left incomplete. A great majority of 75% (15 students) didn't finish half of the SLUs. Comparatively, the BLUs were more frequently finished. Only one person submitted and successfully completed the Capstone.
 
 ![image](https://www.dropbox.com/s/y35g6t4magkrp9h/completedunits.png?raw=1)
 
