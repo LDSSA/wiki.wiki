@@ -36,15 +36,18 @@
 _Data Scientist @ Feedzai_  
 Instructor.  
 Alumni from 2018.  
+[LinkedIn](https://www.linkedin.com/in/andr%C3%A9-pedrosa-732948126/)
 ***
 #### Angie 
 Primary Enabler of Communications.  
 ***
 #### Brett-Morgan Nielsen
 Primary Enabler of Operations.  
+[LinkedIn](https://www.linkedin.com/in/brettmorgannielsen/)
 ***
 #### Carol Martins
 Primary Enabler of Marketing.  
+[LinkedIn](https://www.linkedin.com/in/carolinaiglesiasmartins/)
 ***
 #### Catarina Freitas
 _Data Scientist @ Marionete_  
@@ -61,38 +64,46 @@ Alumni from 2018.
 #### Ivo Bernardo
 _Customer Analytics Manager @ Jerónimo Martins_  
 Primary Enabler of Partnerships.  
+[LinkedIn](https://www.linkedin.com/in/ivobernardo/)
 ***
-#### Gabo
+#### Gábor Somogyi
 _Full Stack Developer_
 Primary enabler of Quality Assurance.  
 Alumni from 2018.
+[LinkedIn](https://www.linkedin.com/in/gaborsomogyi/)
 ***
 #### Hugo Castilho
 _Co-Founder & Software Developer @ Probe.ly_   
 Primary Enabler of Dev-Ops.  
+[LinkedIn](https://www.linkedin.com/in/hpcastilho/)
 ***
 #### Hugo Ferreira
 _Data Scientist @ Feedzai_  
 Instructor.  
 Alumni from 2018.
+[LinkedIn](https://www.linkedin.com/in/hugo-ferreira8/)
 ***
 #### João Ascensão
 _Data Science Manager @Farfetch_  
 Head of Curriculum Development.  
 Previously, Data Science Instructor & Specialization Lead.
+[LinkedIn](https://www.linkedin.com/in/jtascensao/)
 ***
 #### José Medeiros
 _Head of R&D @ TravelCentral24_   
 Part of the Marketing team.  
 Alumni from 2018.
+[LinkedIn](https://www.linkedin.com/in/joseprsm/)
 ***
 #### Maria Domingues (Chi)
 _Research Engineer @ Spotify_  
 Head of Teaching.  
 Previously, Data Science Instructor.
+[LinkedIn](https://www.linkedin.com/in/maria-cristina-dominguez-3a09ab106/)
 ***
-#### Minh
+#### Minh Hoang
 President of Data Science Prep Course
+[LinkedIn](https://www.linkedin.com/in/minhhoang95/)
 ***
 #### Nuno Brás
 Data Scientist and Data Engineer at DareData Engineering
@@ -102,22 +113,27 @@ Full Stack developer
 _Software Engineer @ Mercedes-Benz.io_   
 Part of the Community team.  
 Alumni from 2018.
+[LinkedIn](https://www.linkedin.com/in/pedroascensao/)
 ***
 #### Sam Hopkins
 _Co-founder & Senior Data Scientist @ DareData Engineering_   
-Co-Founder and president of the Academy. Head of Organization Administration.  
+Co-Founder and president of the Academy. Head of Organization Administration. 
+[LinkedIn](https://www.linkedin.com/in/sam-hopkins-01914364/) 
 ***
 #### Simon Esprit
 _CTO @ Daltix_
 Instructor.  
+[LinkedIn](https://www.linkedin.com/in/simonesprit/)
 ***
 #### Sofia Cardita
 _Data Engineer @ Bright Pixel SA_   
 Part of the Dev-Ops team.  
 Alumni from 2018.
+[LinkedIn](https://www.linkedin.com/in/sofiacardita/)
 ***
 #### Surabhi
 Primary Enabler of Community.
+[LinkedIn](https://www.linkedin.com/in/surabhi-r-03041a24/)
 ***
  
 ## Students
