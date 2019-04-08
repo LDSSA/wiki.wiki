@@ -106,7 +106,7 @@ President of Data Science Prep Course.
 [LinkedIn](https://www.linkedin.com/in/minhhoang95/)
 ***
 #### Nuno Brás
-Data Scientist and Data Engineer at DareData Engineering
+_Data Scientist & Data Engineer @ DareData Engineering_  
 Full Stack developer
 ***
 #### Pedro Ascensão
@@ -121,7 +121,7 @@ Co-Founder and president of the Academy. Head of Organization Administration.
 [LinkedIn](https://www.linkedin.com/in/sam-hopkins-01914364/) 
 ***
 #### Simon Esprit
-_CTO @ Daltix_
+_CTO @ Daltix_  
 Instructor.  
 [LinkedIn](https://www.linkedin.com/in/simonesprit/)
 ***
