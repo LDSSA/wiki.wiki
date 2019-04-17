@@ -135,6 +135,12 @@ Alumni from 2018.
 Primary Enabler of Community.  
 [LinkedIn](https://www.linkedin.com/in/surabhi-r-03041a24/)
 ***
+#### Manuel Garrido
+_Lead Data Scientist @ Daltix_  
+Instructor.  
+[LinkedIn](https://www.linkedin.com/in/manuelgarridopena/)
+***
+
  
 ## Students
 **Batch 3 (2019)**  
