@@ -23,7 +23,7 @@ or detect cheating. Instead, we ask that, when applying and taking the test, you
 
 ## Important dates for Batch #3 (2019)
 
-The official calendar is [here](https://calendar.google.com/calendar/embed?src=lisbondatascience.org_gjrjsr1q3q7ns42mgg38e7i4f0%40group.calendar.google.com&ctz=Europe%2FLisbon).
+The official calendar is [here](https://calendar.google.com/calendar/b/3?cid=bGlzYm9uZGF0YXNjaWVuY2Uub3JnX2UxbDV2NXJkdGZwMXNydmVidTB0amI3b2NvQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20).
 
 The application process is as follows: 
 
