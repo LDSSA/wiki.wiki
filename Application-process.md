@@ -48,7 +48,9 @@ It is quite likely that this first wave will complete all 50 vacancies. Should t
 
 The most important date for the student is the application date. The application date is the date
 that applicants are ordered by when selecting the top 50 that are able to complete the python
-test within the given time. 
+test within the given time. The test can be started at any time as long as it is before the Wave
+application close. So you can take the few minutes to sign up and then wait until you have some hours
+of uninterrupted time before you start the test, that's totally okay!
 
 To be clear: the date that matters is the time in which you *apply*. *Not* when you complete your test or the relative score you get on the test because it is pass-fail. You can either get more than X% on the test or you
 don't. This exact percentage is TBD.
