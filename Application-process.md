@@ -10,7 +10,7 @@ In order to be consistent with our values of diversity, inclusion, and openness,
 
 ## Entrance test and expectations
 
-The test should take ~2 hours to complete, and you will have an entire weekend to do so, at your leisure. (please read the [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, cheating will not be tolerated).
+The test should take less than 3 hours to complete, and you will have an entire week to do so, at your leisure. (please read the [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, cheating will not be tolerated).
 
 We assume integrity in all of our students so we won't expend any resources attempting to disrupt
 or detect cheating. Instead, we ask that, when applying and taking the test, you understand the following:
