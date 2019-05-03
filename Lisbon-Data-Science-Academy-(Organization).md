@@ -8,10 +8,7 @@ The scope of the organization may grow through time. For now, that's all it does
 ## Mission and Vision
 
 ### Mission
-> _**To help people become entry-level data scientists**_
-
-### Vision
-> _**Create the learning community for data science in Lisbon**_
+> _**To create and maintain a community of excellence with the teaching and learning of Data Science at it's core.**_
 
 ## Key principles
 > **Independent**    - the Academy has volunteers from many companies and Academia, and is run only for Education 
@@ -25,16 +22,10 @@ The scope of the organization may grow through time. For now, that's all it does
 The meetup is run by a group of unpaid volunteers.  
 
 The founding members, responsible for setting up the organizing body are:
-* Ricardo Pereira - CEO 
-* Sam Hopkins - Head Teacher 
-* Pedro Fonseca - Curriculum Lead
-
-The confirmed instructors for the Spring Edition of 2018 are: 
-* Maria (Chi) Dominguez 
-* Hugo Lopes 
-* João Rodrigues 
-* João Ascensão 
-<to be completed> 
+* Sam Hopkins - President
+* Chi Dominguez - Head Teacher
+* Pedro Fonseca - Co-Curriculum Lead
+* João Ascencão - Co-Curriculum Lead
 
 ## Main objectives 
 
