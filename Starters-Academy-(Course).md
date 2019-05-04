@@ -25,6 +25,10 @@ The Starters Academy lasts approximately 21 weeks of part-time work over the cou
 
 Here's a [link](https://docs.google.com/drawings/d/1j2idMZfxTU0hQ3cKvfU48l_KeYkbS4wdvFTbKBjjbLY/edit) to hi-res version of the curriculum.
 
+## Time commitment
+
+You should be prepared to spend a recommended *10 hours per week* on the course and an absolute minimum of *5 hours per week* in case you are having a busy week.
+
 ### Bootcamp days 
 
 The _Bootcamp_ is a 3-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 6th (Saturday) and 7th (Sunday) and the last day of the bootcamp, which is the firs hackathon, will be on July 21st (Monday). In past editions we held the event over a long 3-day weekend. However, for this edition we don't have a holiday weekend at the beginning of July and, most importantly, we think it will make for a better learning experience. Last year, despite everyone working very hard, almost nobody was able to finish the bootcamp assignments in the first weekend so this time around we are giving people a week to work on it at home before the first hackathon.
