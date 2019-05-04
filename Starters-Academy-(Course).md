@@ -45,7 +45,9 @@ Hackathons consist of:
 1. A set of instructions 
 2. A submissions platform for students to submit their answers 
 3. A presentations stage, where each team must present their methodology. 
-4. A leaderboard for students to know where they stand in the rankings 
+4. A leaderboard for students to know where they stand in the rankings
+
+There are 6 total hackathons. You are required to be physically present for at least 4 of them, may do 1 of them remote, and may miss 1 (though you still have to make it up later).
 
 ### Specializations 
 
