@@ -10,7 +10,7 @@ In order to be consistent with our values of diversity, inclusion, and openness,
 
 ## Gender Equality Initiative
 
-In response to our historically low rate of female attendance, we are implementing a gender equality initiative this year. You can [read about it here](https://github.com/LDSSA/forum/issues/1) but, trigger warning, there's a quota mechanism in place. **Please take the time to read and understand the whole proposal before sending feedback.**
+In response to our historically low rate of female attendance, we are implementing a gender equality initiative this year. You can [read about it here](https://github.com/LDSSA/forum/issues/1) but, trigger warning, there's a quota mechanism in place. **Please take the time to read and understand the whole program before sending feedback.**
 
 ## Entrance test and expectations
 
