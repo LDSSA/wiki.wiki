@@ -8,6 +8,10 @@ The test is quite basic and aims to test whether you will be able to take full a
 
 In order to be consistent with our values of diversity, inclusion, and openness, a maximum of 10 company seats are allowed with no more than 3 being allowed to come from any particular company.
 
+## Gender Equality Initiative
+
+In response to our historically low rate of female attendance, we are implementing a gender equality initiative this year. You can [read about it here](https://github.com/LDSSA/forum/issues/1) but, trigger warning, there's a quota mechanism in place. *Please take the time to read and understand the whole proposal before sending feedback.*
+
 ## Entrance test and expectations
 
 The test should take less than 3 hours to complete, and you will have several days to do so, at your leisure. (please read the [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy) carefully, cheating will not be tolerated).
