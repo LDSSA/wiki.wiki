@@ -44,7 +44,7 @@ The application process is as follows:
 1. May 20th - May 22nd 11 PM (Wednesday):
     - Payments for the second wave
 
-It is quite likely that this first wave will complete all 50 vacancies. Should there be any free places left (for instance due to a high rejection rate in the Python test), a new wave of applications may be re-open, but this is not guaranteed. 
+It is quite likely that this first wave will complete all 50 vacancies. Should there be any free places left (for instance due to a high rejection rate in the Python test), a new wave of applications may be re-open, but this is not guaranteed. Applicants from the 1st wave who fail to pass the test can apply again in the second wave.
 
 ## Selection Criteria and Process
 
