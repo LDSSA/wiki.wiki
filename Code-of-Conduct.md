@@ -37,3 +37,6 @@ All communication should be appropriate for a professional audience including pe
 Attendees violating these rules may be excluded from the Academy without a refund at the sole discretion of the organizers.
 
 Thank you for helping make this a welcoming, friendly event for all.
+
+### Environmental policy 
+The Academy is, as part of its principles, a zero-plastic and environmentally friendly organisation. That is why you will find senior data scientists serving you expressos to avoid using capsules. As a student you will be expected to follow the same high environmental standards, which are tighter than those demanded by law. That means, among other things, that you will be asked not to bring discardable plastics (e.g. PET bottles) into the Academy lectures, and will be expected to (whenever possible) recycle your waste. Also, if you find ways that we can do better, you are more than encouraged to let us know! 
