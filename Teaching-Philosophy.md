@@ -9,7 +9,7 @@ Any concept we can learn has others that are pre-requisites, and others which ar
 
 We assume that we can only easily learn concepts that are connected to something we already know, and that learning concepts in isolation is necessarily painful and slow. 
 
-## 2. Deductive beats inductive 
+## 2. Inductive beats deductive 
 As a consequence of knowledge being a graph, we recognise that teaching concepts which are close to what the student already know, and then going towards the higher level (more abstract) concepts is better than teaching the abstract concept and expecting students to deduce the specific instances. 
 
 This contradicts what has generally been a bedrock of traditional education. Our belief is that students should be able to infer from concepts that they already have, as humans are evolutionarily better at inducing than deducing. 
