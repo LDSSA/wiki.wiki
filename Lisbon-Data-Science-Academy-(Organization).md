@@ -5,7 +5,7 @@ It was started in June 2017 by a group of [volunteers](#organizing-body) who lov
 
 The scope of the organization may grow through time. For now, that's all it does.  
 
-## Mission and Vision
+## Mission
 
 ### Mission
 > _**To create and maintain a community of excellence with the teaching and learning of Data Science at it's core.**_
