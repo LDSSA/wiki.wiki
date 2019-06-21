@@ -12,6 +12,7 @@ For everyone
 
 For applicants 
 - [Application process](https://github.com/LDSSA/wiki/wiki/Application-process)
+- [Target audience and pre requisites for the Starters Academy](https://github.com/LDSSA/wiki/wiki/Target-audience-and-Pre-requisites-for-the-Starters-Academy)
 
 For students 
 - [BLU office hours](https://github.com/LDSSA/wiki/wiki/BLU-Office-Hours)
