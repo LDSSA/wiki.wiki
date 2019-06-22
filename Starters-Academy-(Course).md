@@ -2,7 +2,7 @@
 
 The Data Science Starters Academy is a series of events dedicated to helping people become entry-level data scientists, by teaching introductory material. 
 
-As of its third edition (2019) it consists of approximately 25 Learning Units, 6 Hackathons and 1 capstone project. 
+As of its third edition (2019) it consists of approximately 25 Learning Units, 5 Hackathons and 1 capstone project. 
 
 _It should not be mistaken for the [Lisbon Data Science Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)), which is the organization responsible for running the course._
 
@@ -52,7 +52,7 @@ Hackathons consist of:
 3. A presentations stage, where each team must present their methodology 
 4. A leaderboard for students to know where they stand in the rankings
 
-There are 6 total hackathons. You are required to be physically present for at least 4 of them, may do 1 of them remote, and may miss 1 (though you still have to make it up later).
+There are 5 total hackathons. You are required to be physically present for at least 4 of them, may do 1 of them remote, and may miss 1 (though you still have to make it up later).
 
 ### Specializations 
 
