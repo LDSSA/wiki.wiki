@@ -31,14 +31,15 @@ You should be prepared to spend a recommended *10 hours per week* on the course 
 
 ### Bootcamp days 
 
-The _Bootcamp_ is a 3-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 6th (Saturday) and 7th (Sunday) and the last day of the bootcamp, which is the firs hackathon, will be on July 21st (Sunday). In past editions we held the event over a long 3-day weekend. However, for this edition we don't have a holiday weekend at the beginning of July and, most importantly, we think it will make for a better learning experience. Last year, despite everyone working very hard, almost nobody was able to finish the bootcamp assignments in the first weekend so this time around we are giving people a week to work on it at home before the first hackathon.
+The _Bootcamp_ is a 3-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 6th (Saturday) and 7th (Sunday) and the last day of the bootcamp, which is the firs hackathon, will be on July 21st (Sunday). In past editions we held the event over a long 3-day weekend. However, for this edition we don't have a holiday weekend at the beginning of July and, most importantly, we think it will make for a better learning experience. Last year, despite everyone working very hard, almost nobody was able to finish the bootcamp assignments in the first weekend so this time around we are giving people about two weeks to work on it at home before the first hackathon.
 
-During the _Bootcamp_ the students and teachers will be in the same building for 10 hours per day, and the students will go through their first 20 _Learning Units_. The _Bootcamp_ ends with the first _Hackathon_. 
+During the _Bootcamp_ the students and teachers will be in the same building for 10 hours per day, and the students will go through their first 19 _Learning Units_. The _Bootcamp_ ends with the first _Hackathon_. 
 
 ### Learning Units 
 _Learning Units_ are the backbone of the Academy coursework. They consist of 
 1. A guide or presentation
-2. An example notebook, which explains the concepts and shows how to solve the problems
+2. A learning notebook, which explains the concepts in detail and shows how to solve the problems
+2. An example notebook, which summarises the concepts so that it can be accessed quickly in the future
 3. An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises.
 
 ### Hackathons 
@@ -48,7 +49,7 @@ _Hackathons_ are longer and less structured exercises, always done in teams, in 
 Hackathons consist of: 
 1. A set of instructions 
 2. A submissions platform for students to submit their answers 
-3. A presentations stage, where each team must present their methodology. 
+3. A presentations stage, where each team must present their methodology 
 4. A leaderboard for students to know where they stand in the rankings
 
 There are 6 total hackathons. You are required to be physically present for at least 4 of them, may do 1 of them remote, and may miss 1 (though you still have to make it up later).
