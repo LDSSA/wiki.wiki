@@ -141,6 +141,24 @@ Instructor.
 [LinkedIn](https://www.linkedin.com/in/manuelgarridopena/)
 ***
 
+## Instructors
+
+Frederico Nunes
+Rui Figueiredo
+Telmo Felgueira
+Luis Andrade
+Nuno Carneiro
+Filipa Rodrigues
+Sofia Jerónimo
+André Espírito Santo Pedrosa
+Pedro Ascensão
+Francisco Fonseca
+Manuel Garrido
+Hugo Ferreira
+Catarina Cruz Silva
+Christine Maroti
+Rodrigo Verissimo
+Hugo Lopes
  
 ## Students
 **Batch 3 (2019)**  
