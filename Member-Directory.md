@@ -16,14 +16,14 @@
 |Curriculum Development| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
 |Teaching| [Maria Domingues (Chi)](#maria-domingues-chi) |
 |Operations| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
-|Communications|[Angie](#angie)|
+|Communications|Position Unfilled ATM|
 |Marketing| [Carol Martins](#carol-martins) <br> [José Medeiros](#jos%C3%A9-medeiros)|
 |Partnerships| [Ivo Bernardo](#ivo-bernardo)|
 |Student Success| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
 |Community| [Surabhi](#surabhi) <br> [Pedro Ascensão](#pedro-ascens%C3%A3o) <br> [Catarina Freitas](#catarina-freitas) |
 |Dev-Ops|[Hugo Castilho](#hugo-castilho)<br> [Nuno Brás](#nuno-br%C3%A1s) <br>[Sofia Cardita](#sofia-cardita)|
 |Quality Assurance|[Gabo](#gabo)|
-|Finance|?|
+|Finance|Manuel Costa Reis|
 |Python Prep Course| [Minh](#minh)|
 |Instructors| [André Pedrosa](#andr%C3%A9-pedrosa) <br> [Hugo Ferreira](#hugo-ferreira) <br> [Simon Esprit](#simon-esprit)|
 
@@ -38,8 +38,8 @@ Instructor.
 Alumni from 2018.  
 [LinkedIn](https://www.linkedin.com/in/andr%C3%A9-pedrosa-732948126/)
 ***
-#### Angie 
-Primary Enabler of Communications.  
+#### Angelica Verhulst 
+Primary Enabler of Operations.  
 ***
 #### Brett-Morgan Nielsen
 Primary Enabler of Operations.  
