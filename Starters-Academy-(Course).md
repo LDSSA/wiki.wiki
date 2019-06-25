@@ -23,7 +23,7 @@ The high level schedule is as follows:
 ## Structure 
 The Starters Academy lasts approximately 21 weeks of part-time work over the course of 7 months. Of that time, 8 days are in-person (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quite your primary responsibility to take part in this course.*
 
-Here's a [link](https://docs.google.com/drawings/d/1j2idMZfxTU0hQ3cKvfU48l_KeYkbS4wdvFTbKBjjbLY/edit) to hi-res version of the curriculum.
+The curriculum can be referenced via the [curriculum-development repo](https://github.com/LDSSA/curriculum-development).
 
 ## Time commitment
 
