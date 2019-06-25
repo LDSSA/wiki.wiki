@@ -22,8 +22,8 @@ There are some things that you need to do / be aware before the start of the fir
 
 ### Important stuff to do
 
+1. Fill in the [bootcamp form](https://forms.gle/dUH8vTXP7xXYTBgz7) so that we can make sure to get you the correct swag!
 1. Join the slack workspace (check your email inbox for an invite link).
 1. Before the first day of the bootcamp, EVERY SINGLE PERSON is required to show up with their laptop set up and ready to go. Please note that there is no time to complete the setup at the bootcamp itself! Follow the instructions on the [batch3-students](https://github.com/LDSSA/batch3-students) repo and you can consider yourself all ready to start down your road to data science success!
-
 
 
