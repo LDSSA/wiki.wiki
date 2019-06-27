@@ -88,13 +88,6 @@ If the interviewer is happy, the candidate can now formally join the team. The a
     - Invite them to the appropriate channels
 1. Add them to the curriculum developers github group
 
-### Orientation
+### Send them to the onboarding wiki page
 
-Awareness of the most important parts should be done by now since they needed to know about it in order to agree to help in the first place. However, now that they are good to go they need to be able to jump in and start working on their tasks right away.
-
-1. Make sure that they are aware of their responsibilities - in particular creating the learning notebook first and then the exercise notebook after.
-1. Give them a demonstration of how nbgrader works and that they are aware of the existence of the [wiki page](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks) for how to use it.
-1. If they're building a BLU, make sure that they know who is making the hackathon this time around. It's important that they are put in touch early on so that the learning materials and the hackathon are in step.
-
-At this point they should understand all the big moving pieces thanks largely to you, their sponsor! They will know what is their task, who to ask about what if they need help, and know when they should start working on their task.
-
+Search the sidebar for it, it's there!
