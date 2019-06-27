@@ -27,7 +27,7 @@ There are three main ways to find things on this wiki:
 Members that have more administrative duties will have an @lisbondatascience
 gsuite account. In that account is a folder that is shared with everyone
 called "Index". This is not the most organized drive folder but there is an
-ongoing attempt to keep things organized by their [AOR](TODO: link).
+ongoing attempt to keep things organized by their [AOR](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility).
 
 Things that should be stored in the google drive are for when a specific need
 arises and a wiki cannot support it. Examples are needing spreadsheets or
@@ -48,12 +48,12 @@ such as new topics or comments being left on topics. If you're wondering
 how a particular critical decision was made at any point, these are great
 places to look. Some examples of these are:
 
-1. [General forum](TODO) - This is a generall catch-all forum for all kinds of
+1. [General forum](https://github.com/LDSSA/forum/issues) - This is a generall catch-all forum for all kinds of
    things. We should probably break this down a bit more to be more focused
    but in the meantime feel free to use this as a dumping ground for questions
    as long as they are well-thought-out. It is hooked up to the slack `#forum`
    channel where all notifications are sent.
-1. [Curriculum Development](TODO) - This is where discussions around curriculum
+1. [Curriculum Development](https://github.com/LDSSA/curriculum-development) - This is where discussions around curriculum
    specific things are held.
 
 ## Communication
@@ -89,14 +89,14 @@ So now that you know how to search for stuff and where things are generally
 stored, here is a list of important things that you should definitely read
 and be familiar with regardless of your role in the organization.
 
-1. [The mission and values](TODO) - Who are we?
-1. [The code of conduct](TODO) - If you've been accepted you will have already
+1. [The mission and values](https://docs.google.com/document/d/1EDQF8lFZA0DYKhru57rxLI4d7s3ReiN90BFdjTHtP-Q/edit?usp=sharing) - Who are we?
+1. [The code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct) - If you've been accepted you will have already
    seen this and agreed to it but you really should know it.
-1. [The Academy](TODO) - Learn about the difference between the LDSA and the
+1. [The Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)) - Learn about the difference between the LDSA and the
    LDSSA. 
-1. [The Starters Academy](TODO) - Main reference for the format and what will
+1. [The Starters Academy](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)) - Main reference for the format and what will
    be covered in the Starters Academy.
-1. [The academy AORs](TODO)- We divide responsibilities via things called
+1. [The academy AORs](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)- We divide responsibilities via things called
    Areas of Responsibility.
 
 ### Instructors
@@ -104,16 +104,16 @@ and be familiar with regardless of your role in the organization.
 If you are coming on as an instructor, there's some additional technical
 documentation that you'll need to be aware of as well.
 
-1. [The curriculum development repo](TODO) - This is the source of truth for the
+1. [The curriculum development repo](https://github.com/LDSSA/curriculum-development) - This is the source of truth for the
    curriculum that is being taught during the current batch. When you accept
    development of an LU, this dictates the topics that you must cover.
-1. [The past curriculum](TODO) - A reference of the material that was taught
+1. [The past curriculum](https://github.com/LDSSA/wiki/wiki/Batch2-Starters-Academy-Curriculum-and-Material-Reference) - A reference of the material that was taught
    in the past. Please note that the curriculum for the current batch may have
    changed.
-1. [batch3-instructors](TODO) - This is the single source of truth for the
+1. [batch3-instructors](https://github.com/LDSSA/batch3-instructors) - This is the single source of truth for the
    learning material that will be deployed to students. You push to this repo,
    open PRs to start the QA process, and then via some CD will be sent to the
    students.
-1. [batch3-students](TODO) - This is is the single source of truth for the
+1. [batch3-students](https://github.com/LDSSA/batch3-students) - This is is the single source of truth for the
    learning material from the perspective of the students. They are not
    aware of the existence of the instructors repo.
