@@ -1,0 +1,119 @@
+
+# Volunteer Onboarding
+
+Welcome to the official Volunteer Oboarding page which is meant to be your main
+reference point for documents and locations of things for the LDSA.
+
+## Finding stuff
+
+We have three main places where important reference material is stored. In no
+way every should slack be a place where you go to find important stuff.
+
+### This wiki
+
+On this wiki is where we write and keep simple things that need to be distributed
+as a web page and easily viewable in a browser without the need to login or authenticate
+anywhere. Examples of this would be this onboarding document, the Starters
+Academy course description.
+
+There are three main ways to find things on this wiki:
+
+1. Go here and use the sidebar at the top left of the page as a regular search.
+1. Browser the sidebar and visually scan for what you need
+1. Use CTRL-f in your browser and look at the results on the sidebar
+
+### Our Google Drive
+
+Members that have more administrative duties will have an @lisbondatascience
+gsuite account. In that account is a folder that is shared with everyone
+called "Index". This is not the most organized drive folder but there is an
+ongoing attempt to keep things organized by their [AOR](TODO: link).
+
+Things that should be stored in the google drive are for when a specific need
+arises and a wiki cannot support it. Examples are needing spreadsheets or
+needing to iterate on an early-stage idea using comments and assigned TODOs.
+
+There are two main ways that you can find stuff in the google drive Index folder:
+
+1. Use the regular google drive search bar
+1. Browse the folder structure looking inside of folders according to their AOR
+
+### GitHub Forums
+
+There are several GitHub repos in which we ignore the repo portion of it and
+only use the issue board as a way to track discussion and decisions for
+important things. These forums will always be under the LDSSA github
+organization and should always have notifications configured to send updates
+such as new topics or comments being left on topics. If you're wondering
+how a particular critical decision was made at any point, these are great
+places to look. Some examples of these are:
+
+1. [General forum](TODO) - This is a generall catch-all forum for all kinds of
+   things. We should probably break this down a bit more to be more focused
+   but in the meantime feel free to use this as a dumping ground for questions
+   as long as they are well-thought-out. It is hooked up to the slack `#forum`
+   channel where all notifications are sent.
+1. [Curriculum Development](TODO) - This is where discussions around curriculum
+   specific things are held.
+
+## Communication
+
+If you are having a difficult time getting an answer for something, send
+Sam a slack message or, even better, ping him on a public channel so that
+multiple people can see the answer.
+
+### Communication tools
+
+1. Use slack for notifications and quick conversations that don't need to last
+   for more than 48 hours. Any information that is on Slack and is older than
+   48 hours should be considered unreliable. If it is important enough, it needs
+   to be recorded somewhere else.
+1. Use the forums for traceable discussions. If you need to make a big decision
+   that everyone needs to be aware of and will span multiple days or weeks,
+   it needs to exist as a forum discussion.
+
+### Communication methods
+
+In order to avoid duplicating work and making sure that everyone is on board
+with how things need to be done, there are a few rules you should try to follow.
+
+1. Ask publicly if possible. More people will see the question and you have a
+   better chance of getting a good answer. Slack for quick things, a forum
+   post for bigger things
+1. When choosing how and where to ask, try to guess what AOR is most likely
+   to have an answer and ask in that slack channel or forum.
+   
+## Important documents and links
+
+So now that you know how to search for stuff and where things are generally
+stored, here is a list of important things that you should definitely read
+and be familiar with regardless of your role in the organization.
+
+1. [The mission and values](TODO) - Who are we?
+1. [The code of conduct](TODO) - If you've been accepted you will have already
+   seen this and agreed to it but you really should know it.
+1. [The Academy](TODO) - Learn about the difference between the LDSA and the
+   LDSSA. 
+1. [The Starters Academy](TODO) - Main reference for the format and what will
+   be covered in the Starters Academy.
+1. [The academy AORs](TODO)- We divide responsibilities via things called
+   Areas of Responsibility.
+
+### Instructors
+
+If you are coming on as an instructor, there's some additional technical
+documentation that you'll need to be aware of as well.
+
+1. [The curriculum development repo](TODO) - This is the source of truth for the
+   curriculum that is being taught during the current batch. When you accept
+   development of an LU, this dictates the topics that you must cover.
+1. [The past curriculum](TODO) - A reference of the material that was taught
+   in the past. Please note that the curriculum for the current batch may have
+   changed.
+1. [batch3-instructors](TODO) - This is the single source of truth for the
+   learning material that will be deployed to students. You push to this repo,
+   open PRs to start the QA process, and then via some CD will be sent to the
+   students.
+1. [batch3-students](TODO) - This is is the single source of truth for the
+   learning material from the perspective of the students. They are not
+   aware of the existence of the instructors repo.
