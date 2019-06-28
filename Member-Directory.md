@@ -16,7 +16,7 @@
 |Curriculum Development| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
 |Teaching| [Maria Domingues (Chi)](#maria-domingues-chi) |
 |Operations| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
-|Communications|Position Unfilled ATM|
+|Communications|[Sam Hopkins](#sam-hopkins)|
 |Marketing| [Carol Martins](#carol-martins) <br> [José Medeiros](#jos%C3%A9-medeiros)|
 |Partnerships| [Ivo Bernardo](#ivo-bernardo)|
 |Student Success| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
