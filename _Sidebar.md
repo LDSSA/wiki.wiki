@@ -34,4 +34,5 @@ Internal ops
 - [Job posting approval (WIP)](https://github.com/LDSSA/wiki/wiki/Job-Posting-Approval-%5BWIP%5D)
 - [Areas of responsibility](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)
 - [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
+- [Volunteer Onboarding](https://github.com/LDSSA/wiki/wiki/Volunteer-Onboarding)
 - [Where is the...](https://github.com/LDSSA/wiki/wiki/Where-is-the...)
