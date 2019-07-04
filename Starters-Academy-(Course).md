@@ -58,7 +58,7 @@ Note that all of the days are full 8 hour days every day so make sure to get a g
 - 15h45 - Coffee break
 - 16h00 - SLU16 - Data Sufficiency and Selection
 - 17h00 - SLU17 - Ethics and Fairness
-- 19h00 - Closing Remarks
+- 19h00 - Closing Remarks with Pedro Martinho
 - 20h00 - Change Venue for Networking and Beers
 
 #### Sunday (July 21st)
