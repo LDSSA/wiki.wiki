@@ -74,7 +74,7 @@ Note that all of the days are full 8 hour days every day so make sure to get a g
 - 17h00 - Stop Hacking!
 - 17h30 - Team Presentations
 - 18h30 - Winners Announced
-- 18h45 - Beers and Networking
+- 18h45 - Closing Remarks by Pedro Martinho
 - 20h00 - Building Closed / Move Party Elsewhere
 
 
