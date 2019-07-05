@@ -1,7 +1,7 @@
 
 # Volunteer Onboarding
 
-Welcome to the official Volunteer Oboarding page which is meant to be your main
+Welcome to the official Volunteer Onboarding page which is meant to be your main
 reference point for documents and locations of things for the LDSA.
 
 ## Finding stuff
