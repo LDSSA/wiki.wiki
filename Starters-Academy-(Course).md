@@ -24,7 +24,7 @@ The high level schedule is as follows:
 
 The bootcamp will be held at [Feedzai's Lisbon Office](https://goo.gl/maps/bhkiw2Lxx2A2vvER8) located at `R. Camilo Castelo Branco 44 Piso 8, 1050-045 Lisboa`. Your names have been given to the security guard and you'll need to find yourself on the list when you enter so please arrive 15 minutes early in order to give yourself time to check in!
 
-Note that all of the days are full 8 hour days every day so make sure to get a good amount of rest!
+Note that all of the days are full 12 hour days every day so make sure to get a good amount of rest!
 
 #### Saturday (July 6th)
 
