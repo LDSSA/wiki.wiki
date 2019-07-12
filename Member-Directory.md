@@ -162,57 +162,57 @@ Instructor.
  
 ## Students
 **Batch 3 (2019)**  
-Akinyemi Sadeeq AKINTOLA
-Alba Aparicio Duran
-Alena Rouslanovna Shkel
-Almut Pohl
-Ana Rita Gonçalves Sousa
-Anastasia Wolter
-André Manuel Inácio dos Santos
-António Fonseca Coelho
-Beatriz Xavier
-Bernardo Pinto Machado Portugal Sequeira
-Bruno Alexandre Zeverino António
-Carlos Bernardo Bento Costa
-Catarina Cota
-David Miguel Gregório Afonso
-Diogo Agostinho Xavier
-Diogo Filipe Ceia Veloso
-Francisco Miguel Gomes Pereira Lemos Caldas
-Francisco Miguel Rodrigues Bota
-Gonçalo Martins Quinta
-Inês Margarida Simões Pessoa
-Inês Sampaio dos Reis Almeida
-João Francisco Ferreira Morais Pereira
-João Manuel Caixinha Casal da Veiga
-João Nuno Silva Picão Oliveira
-João Rui Alves Andrade Afonso
-João Tiago Neves Penedo
-João Tiago Sayanda Gafeira
-Juliana Sousa Rodrigues
-Luís Filipe Silva Camacho
-Mafalda Trindade Rodrigues Gomes do Paço
-Mariana Meco Mano de Oliveira
-Marina Fridman
-Mayra Monsalve
-Miguel Cavaleiro Real Monteiro Dias
-Miguel Oliveira dos Reis Barroso
-Minh Hoang
-Nara Barros
-Nuno Heli Dantas de Beires Pereira da Costa
-Nuno Joao Machado Loureiro
-Paulo Ricardo Fernandes Araújo Pedro de Almeida
-Paulo Sérgio Perames Paraíso
-Piero Cidale
-Ricardo Custódio
-Ricardo José Neves Alberto
-Rui Braga
-Sara Rodrigues Mendes
-Sebastião Fachada Fonseca
-Simao G F Novais Goncalves
-Tiago Alexandre Reis Ramalho Moutinho Freire
-Valentyna Koshelnyk
-Wilson David Ferreira Ramos
+Akinyemi Sadeeq AKINTOLA  
+Alba Aparicio Duran  
+Alena Rouslanovna Shkel  
+Almut Pohl  
+Ana Rita Gonçalves Sousa  
+Anastasia Wolter  
+André Manuel Inácio dos Santos  
+António Fonseca Coelho  
+Beatriz Xavier  
+Bernardo Pinto Machado Portugal Sequeira  
+Bruno Alexandre Zeverino António  
+Carlos Bernardo Bento Costa  
+Catarina Cota  
+David Miguel Gregório Afonso  
+Diogo Agostinho Xavier  
+Diogo Filipe Ceia Veloso  
+Francisco Miguel Gomes Pereira Lemos Caldas  
+Francisco Miguel Rodrigues Bota  
+Gonçalo Martins Quinta  
+Inês Margarida Simões Pessoa  
+Inês Sampaio dos Reis Almeida  
+João Francisco Ferreira Morais Pereira  
+João Manuel Caixinha Casal da Veiga  
+João Nuno Silva Picão Oliveira  
+João Rui Alves Andrade Afonso  
+João Tiago Neves Penedo  
+João Tiago Sayanda Gafeira  
+Juliana Sousa Rodrigues  
+Luís Filipe Silva Camacho  
+Mafalda Trindade Rodrigues Gomes do Paço  
+Mariana Meco Mano de Oliveira  
+Marina Fridman  
+Mayra Monsalve  
+Miguel Cavaleiro Real Monteiro Dias  
+Miguel Oliveira dos Reis Barroso  
+Minh Hoang  
+Nara Barros  
+Nuno Heli Dantas de Beires Pereira da Costa  
+Nuno Joao Machado Loureiro  
+Paulo Ricardo Fernandes Araújo Pedro de Almeida  
+Paulo Sérgio Perames Paraíso  
+Piero Cidale  
+Ricardo Custódio  
+Ricardo José Neves Alberto  
+Rui Braga  
+Sara Rodrigues Mendes  
+Sebastião Fachada Fonseca  
+Simao G F Novais Goncalves  
+Tiago Alexandre Reis Ramalho Moutinho Freire  
+Valentyna Koshelnyk  
+Wilson David Ferreira Ramos  
 
 ## Alumni
 
