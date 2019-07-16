@@ -32,7 +32,7 @@ Still nothing? Ok, cool, time to [open a new issue](https://github.com/LDSSA/wik
 If you are shy and would rather talk to an instructor, we can of course talk on slack. We'd always rather you get your questions solved than optimize on the process. However if you follow this process you'll be helping others and making the Academy better for the next generation too!
 
 
-# I have a Python or devops question, which isn't directly about the material I'm studying
+## I have a Python or devops question, which isn't directly about the material I'm studying
 If you are blocked on a Python or devops question, do the following: 
 1. Google the problem! StackOverflow is your friend! 
 1. If that doesn't work, ask it on the [#programming](https://ldssa2.slack.com/messages/CAA6T3C8Y) or the [#dev-ops](https://ldssa-batch-3.slack.com/messages/CKEBL096C) channel on slack. 
