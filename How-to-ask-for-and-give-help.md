@@ -19,7 +19,7 @@ First thing, check the Learning Notebook and example notebooks, more often than 
 #### Step 2: StackoverGoogle
 If still unclear, try throwing the question into Google (especially if it is a python question!), or seeing what [StackOverflow](https://stackoverflow.com/) says about it.
 
-###### Step 3: Houston, we have an issue.
+#### Step 3: Houston, we have an issue.
 Stackoverflow [failed you](https://youtu.be/BsBK3gyMFcw?t=12s)? Oh my. Ok, time to [check the issues](https://github.com/LDSSA/batch3-students/issues?utf8=%E2%9C%93&q=is%3Aissue+), and see if someone might have asked a similar question. Search for the error you are getting, and check the label of the Learning Units you are on.
 
 Remember to check the closed issues, as the default screen will only show the "still unclosed" ones.  
