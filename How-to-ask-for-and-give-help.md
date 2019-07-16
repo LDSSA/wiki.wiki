@@ -29,18 +29,18 @@ Remember to check the closed issues, as the default screen will only show the "s
 Still nothing? Ok, cool, time to [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). Remember: do **NOT** post your answer and ask "what's wrong?", as this is a breach of the [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct). Except for that, there are *no wrong questions!* You are smart and yet you are confused, so we want to help!  
 
 #### Step 5: If you need to, you can ignore all of this and talk to us. 
-_Caveat: if you are shy and would rather talk to an instructor, we can of course talk on slack. We'd always rather you get your questions solved than optimize on the process. However if you follow this process you'll be helping others and making the Academy better for the next generation too!_
+If you are shy and would rather talk to an instructor, we can of course talk on slack. We'd always rather you get your questions solved than optimize on the process. However if you follow this process you'll be helping others and making the Academy better for the next generation too!
 
 
-### I have a Python or devops question, which isn't directly about the material I'm studying
+# I have a Python or devops question, which isn't directly about the material I'm studying
 If you are blocked on a Python or devops question, do the following: 
 1. Google the problem! StackOverflow is your friend! 
 1. If that doesn't work, ask it on the [#programming](https://ldssa2.slack.com/messages/CAA6T3C8Y) or the [#dev-ops](https://ldssa-batch-3.slack.com/messages/CKEBL096C) channel on slack. 
 
-### I have a data science question, but it's not specifically about any Learning Unit 
+## I have a data science question, but it's not specifically about any Learning Unit 
 Please use the [#questions-data-science](https://ldssa-batch-3.slack.com/messages/CKEAVSLER) channel on slack. However please remember not to use this for Learning Unit specific questions. This is for geeking out about other stuff. 
 
-### How to open an issue 
+## How to open an issue 
 To open an issue, click on the [Issues tab on the Github repo](https://github.com/LDSSA/batch3-students/issues?utf8=%E2%9C%93&q=is%3Aissue+) where you are working. Remember to check first if the issue already exists!  
 
 If it doesn't exist, click _New Issue_, and write it in a clear and comprehensive way. Remember to make the title make sense for those who are searching for it (for instance, don't use _"Question in LU2"_ as a title).
