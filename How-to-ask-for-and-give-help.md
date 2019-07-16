@@ -1,5 +1,5 @@
 - [How to ask for help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-ask-for-help)
-  - [About Learning Units](#im-reading-a-learning-notebook-at-home-and-something-isnt-clear) 
+  - [About Learning Units](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#im-doing-my-learning-units-at-home-and-have-a-question) 
   - [About Python or Devops](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#i-have-a-python-or-devops-question-which-isnt-directly-about-the-material-im-studying) 
   - [About Data Science in general](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#i-have-a-data-science-question-but-its-not-specifically-about-any-learning-unit) (not a particular LU)
 - [How to give help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-give-help)
