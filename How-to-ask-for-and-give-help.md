@@ -5,40 +5,43 @@
 
 During the Academy, you will have technical questions. You will not understand certain concepts and will get in trouble with your exercises. This is not only ok, it's desirable! But how should you ask for help? 
 
-### I'm at the bootcamp, and there are monitors around 
+## I'm at the bootcamp, and there are monitors around 
 Call them! Always! That's what we're there for! 
 
-### I'm doing my Learning Units at home, and have a question
+## I'm doing my Learning Units at home, and have a question
 
 If something isn't clear to you, it is very likely not to be clear to other people. We use the questions raised to improve the Learning Units iteratively. 
 
 I know the first instinct will be to go to Slack, but (if possible) resist the temptation and follow these steps first:
 
-1. First thing, check the Learning Notebook and example notebooks, more often than not the answer will be there somewhere. 
-1. If still unclear, try throwing the question into Google (especially if it is a python question!), and seeing what StackOverflow says about it
-1. Stackoverflow [failed you](https://youtu.be/BsBK3gyMFcw?t=12s)? Oh my. Ok, time to check the issues, and see if someone might have asked a similar question. Search for the error you are getting, and check the label of the Learning Units you are on.
+#### Step 1: mmmmayyybee it's in the Notebooks?
+First thing, check the Learning Notebook and example notebooks, more often than not the answer will be there somewhere. 
+#### Step 2: StackoverGoogle
+If still unclear, try throwing the question into Google (especially if it is a python question!), or seeing what [StackOverflow](https://stackoverflow.com/) says about it.
 
-![The issues tab of everlasting vengeance](https://image.ibb.co/hX43Oc/Screen_Shot_2018_04_27_at_4_42_09_PM.png)
+###### Step 3: Houston, we have an issue.
+Stackoverflow [failed you](https://youtu.be/BsBK3gyMFcw?t=12s)? Oh my. Ok, time to [check the issues](https://github.com/LDSSA/batch3-students/issues?utf8=%E2%9C%93&q=is%3Aissue+), and see if someone might have asked a similar question. Search for the error you are getting, and check the label of the Learning Units you are on.
 
 Remember to check the closed issues, as the default screen will only show the "still unclosed" ones.  
-
 ![the closed ones](https://i.ibb.co/Nmz1Hn8/issues.png)
  
-4. Still nothing? Ok, fine, time to [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). Remember: do **NOT** post your answer and ask "what's wrong?", as this is a breach of the [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct). 
+#### Step 4: Uuuh, a new issue! Exciting! 
+Still nothing? Ok, cool, time to [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). Remember: do **NOT** post your answer and ask "what's wrong?", as this is a breach of the [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct). Except for that, there are *no wrong questions!* You are smart and yet you are confused, so we want to help!  
 
+#### Step 5: If you need to, you can ignore all of this and talk to us. 
 _Caveat: if you are shy and would rather talk to an instructor, we can of course talk on slack. We'd always rather you get your questions solved than optimize on the process. However if you follow this process you'll be helping others and making the Academy better for the next generation too!_
 
 
 ### I have a Python or devops question, which isn't directly about the material I'm studying
 If you are blocked on a Python or devops question, do the following: 
 1. Google the problem! StackOverflow is your friend! 
-1. If that doesn't work, ask it on the [#programming](https://ldssa2.slack.com/messages/CAA6T3C8Y) or the [#devops](https://ldssa2.slack.com/messages/CAA6STR5W) channel on slack. 
+1. If that doesn't work, ask it on the [#programming](https://ldssa2.slack.com/messages/CAA6T3C8Y) or the [#dev-ops](https://ldssa-batch-3.slack.com/messages/CKEBL096C) channel on slack. 
 
 ### I have a data science question, but it's not specifically about any Learning Unit 
-Please use the [#GeneralDataScience](https://ldssa2.slack.com/messages/CAALLDX1A) channel on slack. However please remember not to use this for Learning Unit specific questions. This is for geeking out about other stuff. 
+Please use the [#questions-data-science](https://ldssa-batch-3.slack.com/messages/CKEAVSLER) channel on slack. However please remember not to use this for Learning Unit specific questions. This is for geeking out about other stuff. 
 
 ### How to open an issue 
-To open an issue, click on the Issues tab on the Github repo where you are working. Remember to check first if the issue already exists!  
+To open an issue, click on the [Issues tab on the Github repo](https://github.com/LDSSA/batch3-students/issues?utf8=%E2%9C%93&q=is%3Aissue+) where you are working. Remember to check first if the issue already exists!  
 
 If it doesn't exist, click _New Issue_, and write it in a clear and comprehensive way. Remember to make the title make sense for those who are searching for it (for instance, don't use _"Question in LU2"_ as a title).
   
