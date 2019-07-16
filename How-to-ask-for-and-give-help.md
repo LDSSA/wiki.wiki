@@ -8,22 +8,26 @@ During the Academy, you will have technical questions. You will not understand c
 ### I'm at the bootcamp, and there are monitors around 
 Call them! Always! That's what we're there for! 
 
-### I'm reading a Learning Notebook at home and something isn't clear
+### I'm doing my Learning Units at home, and have a question
+
 If something isn't clear to you, it is very likely not to be clear to other people. We use the questions raised to improve the Learning Units iteratively. 
 
-I know the first instinct will be to go to Slack, but (if possible) resist the temptation, and search for the issue in the issues tab. 
+I know the first instinct will be to go to Slack, but (if possible) resist the temptation and follow these steps first:
+
+1. First thing, check the Learning Notebook and example notebooks, more often than not the answer will be there somewhere. 
+1. If still unclear, try throwing the question into Google (especially if it is a python question!), and seeing what StackOverflow says about it
+1. Stackoverflow [failed you](https://youtu.be/BsBK3gyMFcw?t=12s)? Oh my. Ok, time to check the issues, and see if someone might have asked a similar question. Search for the error you are getting, and check the label of the Learning Units you are on.
+
 ![The issues tab of everlasting vengeance](https://image.ibb.co/hX43Oc/Screen_Shot_2018_04_27_at_4_42_09_PM.png)
 
-If the question does not exist yet, [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). Remember to ask the question in a complete way, that can be findable in search, and helpful to others. 
+Remember to check the closed issues, as the default screen will only show the "still unclosed" ones.  
 
-That way we can answer your question, keep track of what needs improving, and the answer will be findable with the search by other confused students. 
+![the closed ones](https://i.ibb.co/Nmz1Hn8/issues.png)
+ 
+4. Still nothing? Ok, fine, time to [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). Remember: do **NOT** post your answer and ask "what's wrong?", as this is a breach of the [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct). 
 
-### I'm doing my exercises at home, and have a question
-You are learning fast, and it's perfectly natural to have questions. What should you do? 
-1. First thing, check the Learning Notebook and example notebooks, more often than not the answer will be there somewhere. 
-1. Still not clear? Try throwing the question into Google, and seeing what StackOverflow says about it! 
-1. Stackoverflow [failed you](https://youtu.be/BsBK3gyMFcw?t=12s)? Oh my. Ok, last shot, check the issues, and see if someone might have asked a similar question. Search for the error you are getting, and check the label of the Learning Units you are on. 
-1. No? Ok, fine, time to [open a new issue](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help#how-to-open-an-issue). Remember: do **NOT** post your answer and ask "what's wrong?", as this is a breach of the [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct). 
+_Caveat: if you are shy and would rather talk to an instructor, we can of course talk on slack. We'd always rather you get your questions solved than optimize on the process. However if you follow this process you'll be helping others and making the Academy better for the next generation too!_
+
 
 ### I have a Python or devops question, which isn't directly about the material I'm studying
 If you are blocked on a Python or devops question, do the following: 
