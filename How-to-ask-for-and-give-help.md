@@ -38,7 +38,7 @@ If you are shy and would rather talk to an instructor, we can of course talk on 
 ## I have a Python or devops question, which isn't directly about the material I'm studying
 If you are blocked on a Python or devops question, do the following: 
 1. Google the problem! StackOverflow is your friend! 
-1. If that doesn't work, ask it on the [#programming](https://ldssa2.slack.com/messages/CAA6T3C8Y) or the [#dev-ops](https://ldssa-batch-3.slack.com/messages/CKEBL096C) channel on slack. 
+1. If that doesn't work, ask it on the [#question-python](https://app.slack.com/client/TKEAVRREH/CKEB80J21) or the [#dev-ops](https://ldssa-batch-3.slack.com/messages/CKEBL096C) channel on slack. 
 
 ## I have a data science question, but it's not specifically about any Learning Unit 
 Please use the [#questions-data-science](https://ldssa-batch-3.slack.com/messages/CKEAVSLER) channel on slack. However please remember not to use this for Learning Unit specific questions. This is for geeking out about other stuff. 
