@@ -82,7 +82,7 @@ Note that all of the days are full 12 hour days every day so make sure to get a 
 
 
 ## Structure 
-The Starters Academy lasts approximately 21 weeks of part-time work over the course of 7 months. Of that time, 8 days are in-person (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quite your primary responsibility to take part in this course.*
+The Starters Academy lasts approximately 21 weeks of part-time work over the course of 7 months. Of that time, 8 days are in-person (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quit your primary responsibility to take part in this course.*
 
 The curriculum can be referenced via the [curriculum-development repo](https://github.com/LDSSA/curriculum-development).
 
