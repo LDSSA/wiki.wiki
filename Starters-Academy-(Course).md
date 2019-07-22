@@ -100,8 +100,12 @@ During the _Bootcamp_ the students and teachers will be in the same building for
 _Learning Units_ are the backbone of the Academy coursework. They consist of 
 1. A guide or presentation
 2. A learning notebook, which explains the concepts in detail and shows how to solve the problems
-2. An example notebook, which summarises the concepts so that it can be accessed quickly in the future
+2. An example notebook, which summarizes the concepts so that it can be accessed quickly in the future
 3. An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises.
+
+#### LU Types and Due Dates
+
+There are two different types of Learning Units (LUs). The first are the Small Learning Units (SLUs) and the second are Big Learning Units (BLUs). All of the SLUs are due before Hackathon #1 and all of the BLUs are due before their respective Hackathon. For example, if there is a Data Wrangling hackathon is on August 25th, it means that all of the BLUs are due at 23h59 on August 24th.
 
 ### Hackathons 
 
