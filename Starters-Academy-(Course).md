@@ -107,6 +107,12 @@ _Learning Units_ are the backbone of the Academy coursework. They consist of
 
 There are two different types of Learning Units (LUs). The first are the Small Learning Units (SLUs) and the second are Big Learning Units (BLUs). All of the SLUs are due before Hackathon #1 and all of the BLUs are due before their respective Hackathon. For example, if there is a Data Wrangling hackathon is on August 25th, it means that all of the BLUs are due at 23h59 on August 24th.
 
+#### Late Policy
+
+There are no extensions for SLUs as they are considered part of the initial part of the course that must be completed on time in order to have a path to success for the remainder of the course.
+
+One specialization you may skip but are required to complete it before the end of the following month. For example, if you miss the August specialization, you must turn all BLUs in and complete the hackathon on your own before October 1st. 
+
 ### Hackathons 
 
 _Hackathons_ are longer and less structured exercises, always done in teams, in which the students must complete a relatively advanced project. Hackathons require the students to make use of the skills they learned in the _Learning Units_, but also to excel at teamwork and communication. Hackathons are graded both on the technical performance of the teams and on their presentation / communication. 
