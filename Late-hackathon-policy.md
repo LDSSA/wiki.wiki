@@ -1,0 +1,34 @@
+We’re almost at the end of the academy, and we’ve noticed that there was a communication problem around what students need to do when they miss an hackathon. Just for clarity: you’ve missed an hackathon if you didn’t participate in it either in person or remotely.
+
+In the bootcamp and through in the [wiki](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#late-policy), we’ve communicated that when a student misses an hackathon, they have until the end of the month after the specialisation to deliver all the specialisation’s BLUs **and the hackathon**.
+
+However, we were not clear about how students were supposed to deliver a missed hackathon. And we didn’t do any communications / reminders about it.
+The proof for this is that **nobody who has missed an hackathon, has done any submissions for the hackathon they’ve missed**.
+
+Now, we could disregard this missed hackathon situation, but we think that that’s problematic for two reasons:
+* this would be unfair for people who did all the hackathons;
+* this would lower the bar on the Academy’s standards, because people would be graduating with less experience in one of the Academy’s specializations. We want everyone who graduates to have some experience in all the specializations that the academy covered, and doing all the hackathons is key for this.
+
+For these reasons, **people who have missed one hackathon, still have to deliver it in order to graduate the Academy**. If you didn't deliver the BLUs for that specialization, you can still graduate.
+
+This diagram sums up the situation:
+
+![diagram](https://drive.google.com/file/d/1QyEarckOLoFA8wZlI9Kisf5mErdQ8F_r/view?usp=sharing)
+
+[This list](https://docs.google.com/spreadsheets/d/1TYAZ1c9WDji117gcyVKuI99a4YybpcKqvg2tfn_w-No/edit?usp=sharing) shows the status on missed hackathons. Please check it, and confirm that you know what your status is. If think your status is not correct, please let us know ASAP!
+
+What needs to be done if you have to deliver one hackathon:
+- Pass all the BLUs for the specialisation (at least 16/20, as always)
+- Make an individual submission on the leaderboard for the hackathon:
+    - The score has to be better than the one on the sample submission (we’ll share here which is the minimum score for each hackathon)
+    - Only the first 5 submissions are considered
+- Send us your code to solve the hackathon
+- Deliver the hackathon presentation, in one of the following formats:
+    - Sending us a recording of you doing the presentation; we just need voice over the slides, and you can find the guidelines for the presentation on the hackathon doc
+    - We’ll schedule time slots with instructors for you to present via video call (let us know ASAP if you want to present this way)
+- The code and presentation should be sent by email to: `maria@lisbondatascience.org`.
+
+The deadline for late hackathon submissions is **January 29th at 23:59**. If you’re doing the presentation via video call, it should be scheduled to a date before this day.
+
+Any questions about this, please let us know!
+
