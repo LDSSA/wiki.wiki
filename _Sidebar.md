@@ -17,6 +17,7 @@ For applicants
 For students 
 - [BLU office hours](https://github.com/LDSSA/wiki/wiki/BLU-Office-Hours)
 - [Data Science Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course)
+- [Late Hackathon Policy](https://github.com/LDSSA/wiki/wiki/Late-hackathon-policy)
 
 For teachers 
 - [Releasing a BLU](https://github.com/LDSSA/wiki/wiki/%5BOps%5D-Releasing-a-BLU)
