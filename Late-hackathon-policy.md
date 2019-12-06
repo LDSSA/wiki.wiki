@@ -13,7 +13,7 @@ For these reasons, **people who have missed one hackathon, still have to deliver
 
 This diagram sums up the situation:
 
-![diagram](https://drive.google.com/file/d/1QyEarckOLoFA8wZlI9Kisf5mErdQ8F_r/view?usp=sharing)
+![Late hackathon policy diagram](https://user-images.githubusercontent.com/16541888/70320225-12b19400-181c-11ea-80ae-059d6e5e9910.jpg)
 
 [This list](https://docs.google.com/spreadsheets/d/1TYAZ1c9WDji117gcyVKuI99a4YybpcKqvg2tfn_w-No/edit?usp=sharing) shows the status on missed hackathons. Please check it, and confirm that you know what your status is. If think your status is not correct, please let us know ASAP!
 
