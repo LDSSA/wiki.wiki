@@ -35,14 +35,20 @@ Any questions about this, please let us know!
 ## FAQs
 
 **Question**
+
 I won't have enough time to work on the missing hackathon until the deadline. What can I do?
 
 **Answer**
+
 We set the deadline for the missing hackathon for the 29th January, so that we could keep the graduation date the same. If you're really on time and would prefer having some more time to work on the hackathon, come talk to us about this and we can schedule a new date. However, if you're delivering the missing hackathon later, your graduation date will also be later.
 
 ***
 
 **Question**
+
 Students who participated on the hackathons in person, didn't have a minimum score requirement. Why is there a requirement for a minimum score now?
 
 **Answer**
+
+We just want to avoid having students submitting the _sample_sumbission_ file and not actually working on the hackathon.
+The minimum submission score that we'll require will be the score of the sample submission (which was generated randomly), so if you're actually doing the hackathon, your score should always be better than the required score, and you shouldn't worry too much about it!
