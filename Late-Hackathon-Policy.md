@@ -32,3 +32,17 @@ The deadline for late hackathon submissions is **January 29th at 23:59**. If you
 
 Any questions about this, please let us know!
 
+## FAQs
+
+**Question**
+I won't have enough time to work on the missing hackathon until the deadline. What can I do?
+
+**Answer**
+We set the deadline for the missing hackathon for the 29th January, so that we could keep the graduation date the same. If you're really on time and would prefer having some more time to work on the hackathon, come talk to us about this and we can schedule a new date. However, if you're delivering the missing hackathon later, your graduation date will also be later.
+
+***
+
+**Question**
+Students who participated on the hackathons in person, didn't have a minimum score requirement. Why is there a requirement for a minimum score now?
+
+**Answer**
