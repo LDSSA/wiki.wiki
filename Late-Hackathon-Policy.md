@@ -40,7 +40,7 @@ I won't have enough time to work on the missing hackathon until the deadline. Wh
 
 **Answer**
 
-We set the deadline for the missing hackathon for the 29th January, so that we could keep the graduation date the same. If you're really on time and would prefer having some more time to work on the hackathon, come talk to us about this and we can schedule a new date. However, if you're delivering the missing hackathon later, your graduation date will also be later.
+We set the deadline for the missing hackathon for the 29th January, so that we could keep the graduation date the same. If you're really tight on time and need some more time to work on the hackathon, come talk to us about this and we can schedule a new due date. But keep in mind that, if you're delivering the missing hackathon later, your graduation date will also be later.
 
 ***
 
