@@ -11,30 +11,44 @@ select the item descriptively called "Capstone".
 You will be taken to a web page to input your application url (e.g. 
 `https://my-awsome-heroku-model.herokuapp.com`).
 
-By January 11th (if you are able to) you should have your application 
-registered and online. We will be sending some observations and predictions 
-throughout the day. This will give us all a chance to fix any last minute 
-bugs both in your applications and the simulator responsible for sending the data.
-> TODO give some fixed times? 15h, 17h, 19h and randomly as required?
+On Sunday, January 12th, (if you are able to) you should have your application 
+registered and online. 
+During the afternoon starting at 14:00 we will do at least one dry run.
+This will give us all a chance to fix any last minute bugs both in your 
+applications and the simulator responsible for sending the data.
 
-Even if you're not able to be there as it is happening it's a good idea to
-give your application logs a look and check there's nothing unexpected.
+Even if you're not able to be there while we're sending data it's a good idea 
+to give your application logs a look and check there's nothing unexpected.
 
-At the end of the day we will reset the simulator and you will reset you 
-database see [tips](#tips).
+After the dry run and before starting the simulation we will reset 
+the simulator and you will reset you database (see [tips](#tips)).
 Everything will then be set to start receiving the data, which will start
-Saturday 12th.
-Some dates to keep in mind:
-* Observations start 2020-01-12 09:00:00 and finish 2020-01-18 09:00:00
-* Updates start 2020-01-13 09:00:00 and finish 2020-01-16 09:00:00
+at 22:00.
 
-You can retrain you model at any time. (TODO improve this section)
+During the simulation you start by receiving new observations followed a day 
+later by updates for the observations you have received.
+You will receive updates for the first half of the total observation data
+and you can choose to retrain/redeploy you model at any time.
 
-*TL;DR*
+*Milestones*
 * By 2020-01-11 deploy and register application
-* After 2020-01-11 22:00 and before 2020-01-12 09:00 reset database
-* From 2020-01-12 09:00:00 to 2020-01-18 09:00:00 receive observations
-* From 2020-01-13 09:00:00 to 2020-01-16 09:00:00 receive updates
+* 2020-01-12 14:00 dry run starts
+* After the dry run and before 2020-01-12 22:00 reset application database
+* From 2020-01-12 22:00 to 2020-01-17 22:00 receive observations
+* From 2020-01-13 22:00 to 2020-01-16 22:00 receive updates
+
+## Capstone: Extension
+For those that want to make use of the extension the workflow is very similar
+with two exceptions:
+* Register the application in the capstone named: *Capstone Extension*
+* All dates are shifted one week
+
+*Milestones*
+* By 2020-01-19 deploy and register application
+* 2020-01-19 14:00 dry run starts
+* After the dry run and before 2020-01-19 22:00 reset application database
+* From 2020-01-19 22:00 to 2020-01-24 22:00 receive observations
+* From 2020-01-20 22:00 to 2020-01-23 22:00 receive updates
 
 ## Tips
 * Resetting your database: Open the _Heroku Postgres_ addon and under 
