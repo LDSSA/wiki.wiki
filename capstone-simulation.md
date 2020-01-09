@@ -11,10 +11,10 @@ select the item descriptively called "Capstone".
 You will be taken to a web page to input your application url (e.g. 
 `https://my-awsome-heroku-model.herokuapp.com`).
 
-By January 11th you should have your application registered and online.
-We will be sending some observations and predictions throughout the day.
-This will give us all a chance to fix any last minute bugs both in your 
-applications and the simulator responsible for sending the data.
+By January 11th (if you are able to) you should have your application 
+registered and online. We will be sending some observations and predictions 
+throughout the day. This will give us all a chance to fix any last minute 
+bugs both in your applications and the simulator responsible for sending the data.
 > TODO give some fixed times? 15h, 17h, 19h and randomly as required?
 
 Even if you're not able to be there as it is happening it's a good idea to
