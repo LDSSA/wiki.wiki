@@ -52,7 +52,8 @@ with two exceptions:
 
 ## Tips
 * Resetting your database: Open the _Heroku Postgres_ addon and under 
-_Settings_ there is the option to reset the database
+_Settings_ there is the option to reset the database. You will need to 
+restart the app after resetting the database with `heroku restart`.
 * Downloading database: Heroku provides a simple way of retrieving any data 
 you might need [here](https://devcenter.heroku.com/articles/dataclips).
 
