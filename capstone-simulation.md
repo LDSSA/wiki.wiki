@@ -1,6 +1,6 @@
 ## PSA
 
-The return format from the simulator is.
+The return format from the simulator is:
 
 ```py
 {"ContrabandIndicator": True}
