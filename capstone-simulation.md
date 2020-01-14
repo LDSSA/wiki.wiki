@@ -6,13 +6,13 @@ be done by simply copying the files over to the new repo. You should
 then add the github users `PedroGFonseca` and `hershaw` to your repo and 
 we'll take care of distributing it for grading.
 
+We will check the commit times of the files to ensure that the reports were 
+submitted before the deadline.
+
 ## For Honors Consideration
 
 - Report #1: Due on Sunday January 15th by midnight
 - Report #2: Due on Sunday January 26th by midnight
-
-We will check the commit times of the files to ensure that the reports were 
-submitted before the deadline.
 
 Notice that report 1 due date is on January 15th. If you have
 a working deployed model and submit the report by this
