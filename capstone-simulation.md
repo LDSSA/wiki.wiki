@@ -1,3 +1,11 @@
+## PSA
+
+The return format from the simulator is.
+
+```py
+{"ContrabandIndicator": True}
+```
+
 # Report Due Dates and submissions
 
 You should check the code and report into your `batch3-students` repo that
