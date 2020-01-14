@@ -6,8 +6,8 @@ be done by simply copying the files over to the new repo. You should
 then add the github users `PedroGFonseca` and `hershaw` to your repo and 
 we'll take care of distributing it for grading.
 
-Report #1: Due on Sunday January 15th by midnight
-Report #2: Due on Sunday January 19th by midnight
+- Report #1: Due on Sunday January 15th by midnight
+- Report #2: Due on Sunday January 19th by midnight
 
 We will check the commit times of the files to ensure that the reports were 
 submitted before the deadline.
