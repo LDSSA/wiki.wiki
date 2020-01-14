@@ -19,7 +19,7 @@ submitted before the deadline.
 
 ## For Honors Consideration
 
-- Report #1: Due on Sunday January 15th by midnight
+- Report #1: Due on Wednesday January 15th by midnight
 - Report #2: Due on Sunday January 26th by midnight
 
 Notice that report 1 due date is on January 15th. If you have
