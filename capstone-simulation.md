@@ -8,7 +8,7 @@ The return format from the simulator is:
 
 # Report Due Dates and submissions
 
-You should check the code and report into your `batch3-students` repo that
+You should check the code and report into your `batch3-workspace` repo that
 also contains the rest of the work you've done at the academy. This can
 be done by simply copying the files over to the new repo. You should
 then add the github users `PedroGFonseca` and `hershaw` to your repo and 
