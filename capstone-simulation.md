@@ -6,6 +6,18 @@ The return format from the simulator is:
 {"ContrabandIndicator": True}
 ```
 
+## PSA2 - Report feedback
+
+Since the capstone is pass-fail (you must pass all sections of both reports in order to pass the course)
+we are going to allow for one round of fixes after our feedback ONLY in the case where we feel you put in
+an honest effort and missed / forgot something.
+
+The feedback and requests for changes will be submitted via comments in your google doc so it is your responsibility to keep an eye on those! You will receive feedback during the next few weeks on both of your reports as we will be continuously grading them throughout.
+
+The deadline for fixing anything requested by the instructors will be February 15th. After February 15th, we 
+will spend a week going through all of the comments that we made and seeing if the changes are good enough 
+to consider the previously failed section a pass.
+
 # Report Due Dates and submissions
 
 You should check the code and report into your `batch3-workspace` repo that
@@ -30,7 +42,7 @@ date being this past weekend.
 ## For Regular Graduation
 
 - Report #1: Due on Sunday January 19th by midnight
-- Report #2: Due on Sunday Saturday February 1st by midnight
+- Report #2: Due on Sunday February 1st by midnight
 
 # Capstone Simulation: What to expect
 
