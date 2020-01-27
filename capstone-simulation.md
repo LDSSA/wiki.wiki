@@ -42,7 +42,7 @@ date being this past weekend.
 ## For Regular Graduation
 
 - Report #1: Due on Sunday January 19th by midnight
-- Report #2: Due on Sunday February 1st by midnight
+- Report #2: Due on Sunday February 2nd by midnight
 
 # Capstone Simulation: What to expect
 
