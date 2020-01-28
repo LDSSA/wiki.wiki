@@ -10,13 +10,16 @@ The return format from the simulator is:
 
 Since the capstone is pass-fail (you must pass all sections of both reports in order to pass the course)
 we are going to allow for one round of fixes after our feedback ONLY in the case where we feel you put in
-an honest effort and missed / forgot something.
+an honest effort and missed / forgot something. 
 
-The feedback and requests for changes will be submitted via comments in your google doc so it is your responsibility to keep an eye on those! You will receive feedback during the next few weeks on both of your reports as we will be continuously grading them throughout.
+The feedback and requests for changes will be submitted via comments in your google doc so it is your responsibility to keep an eye on those! You will receive feedback during the next few weeks on both of your reports as we will be continuously grading them throughout. 
+
+When you get feedback, fix it on the document, and reply on the comment to confirm you've changed it. Do not answer in the comment, nor resolve it. You may of course ask clarifying questions if you don't understand the feedback. 
 
 The deadline for fixing anything requested by the instructors will be February 15th. After February 15th, we 
 will spend a week going through all of the comments that we made and seeing if the changes are good enough 
 to consider the previously failed section a pass.
+
 
 # Report Due Dates and submissions
 
