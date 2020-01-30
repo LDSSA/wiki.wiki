@@ -27,7 +27,11 @@ This diagram sums up the situation:
 **Individual late hackathon submission**
 
 - Make an individual submission on the leaderboard for the hackathon:
-    - The score has to be better than the one on the sample submission (we’ll share here which is the minimum score for each hackathon)
+    - The score has to be better than the one on the sample submission
+        - HCKT02: must be **> 0.5042**
+        - HCKT03: must be **< 204.5**
+        - HCKT04: must be **> 0.1829**
+        - HCKT05: must be **> 0.3188**
     - Only the first 5 submissions are considered
 - Send us your code to solve the hackathon
 - Deliver the hackathon presentation, in one of the following formats:
