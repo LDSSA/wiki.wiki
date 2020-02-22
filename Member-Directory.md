@@ -5,6 +5,7 @@
    3. [All staff](#all-staff)
 2. [Students](#students)
 3. [Alumni](#alumni)
+4. [Graduates](#graduates)
 
 ## Staff
 
@@ -262,32 +263,32 @@ Sofia Cardita
 
 #### Batch 3 (2019)
 
-Alba Aparicio Duran
-Almut Pohl
-Ana Rita Gonçalves Sousa
-António Fonseca Coelho
-Beatriz Xavier
-Bruno Alexandre Zeverino António
-Francisco Miguel Rodrigues Bota
-Gonçalo Martins Quinta
-Inês Margarida Simões Pessoa
-Inês Sampaio dos Reis Almeida
-João Nuno Silva Picão Oliveira
-João Tiago Neves Penedo
-Joao Tiago Sayanda Gafeira
-Marina Fridman
-Nuno Heli Dantas de Beires Pereira da Costa
-Paulo Ricardo Fernandes Araújo Pedro de Almeida
-Paulo Sérgio Perames Paraíso
-Ricardo Custódio 
-Ricardo José Neves Alberto
-Rui Braga
-Sara Rodrigues Mendes
-Sebastião Fachada Fonseca
-Tiago Alexandre Reis Ramalho Moutinho Freire
-Valentyna Koshelnyk
-Wilson David Ferreira Ramos
-Juliana Sousa Rodrigues
-João Rui Alves Andrade Afonso
-Carlos Bernardo Bento Costa
-Minh Hoang
+Alba Aparicio Duran  
+Almut Pohl  
+Ana Rita Gonçalves Sousa  
+António Fonseca Coelho  
+Beatriz Xavier  
+Bruno Alexandre Zeverino António  
+Francisco Miguel Rodrigues Bota  
+Gonçalo Martins Quinta  
+Inês Margarida Simões Pessoa  
+Inês Sampaio dos Reis Almeida  
+João Nuno Silva Picão Oliveira  
+João Tiago Neves Penedo  
+Joao Tiago Sayanda Gafeira  
+Marina Fridman  
+Nuno Heli Dantas de Beires Pereira da Costa  
+Paulo Ricardo Fernandes Araújo Pedro de Almeida  
+Paulo Sérgio Perames Paraíso  
+Ricardo Custódio   
+Ricardo José Neves Alberto  
+Rui Braga  
+Sara Rodrigues Mendes  
+Sebastião Fachada Fonseca  
+Tiago Alexandre Reis Ramalho Moutinho Freire  
+Valentyna Koshelnyk  
+Wilson David Ferreira Ramos  
+Juliana Sousa Rodrigues  
+João Rui Alves Andrade Afonso  
+Carlos Bernardo Bento Costa  
+Minh Hoang  
