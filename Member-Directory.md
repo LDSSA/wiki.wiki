@@ -14,7 +14,7 @@
 |-|-|
 |Organization Admin|[Sam Hopkins](#sam-hopkins)|
 |Curriculum Development| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
-|Teaching| [Maria Domingues (Chi)](#maria-domingues-chi) |
+|Teaching| [Maria Dominguez (Chi)](#maria-domingues-chi) |
 |Operations| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
 |Communications|[Sam Hopkins](#sam-hopkins)|
 |Marketing| [Carol Martins](#carol-martins) <br> [José Medeiros](#jos%C3%A9-medeiros)|
