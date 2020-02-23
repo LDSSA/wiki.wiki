@@ -19,6 +19,9 @@ For students
 - [Data Science Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course)
 - [Late Hackathon Policy](https://github.com/LDSSA/wiki/wiki/Late-hackathon-policy)
 
+Org
+- [Areas of responsibility](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)
+
 For teachers 
 - [Releasing a BLU](https://github.com/LDSSA/wiki/wiki/%5BOps%5D-Releasing-a-BLU)
 - [Buddy system](https://github.com/LDSSA/wiki/wiki/Buddy-System)
