@@ -1,7 +1,7 @@
 # Lisbon Data Science Academy Code of Conduct 
 _(closely based on the [Coursera honour code](https://learner.coursera.help/hc/en-us/articles/209818863-Coursera-Honor-Code) and the [Pydata code of conduct](https://pydata.org/code-of-conduct.html))_
 
-Students, Monitors, Teachers and Staff are expected to follow the LDSA Honor Code, in letter and in spirit. 
+Students, Monitors, Teachers and Staff are expected to follow the LDSA Code of Conduct, in letter and in spirit. 
 
 ### Application to the Academy 
 Your application to the Academy must consist entirely of your own work, done without assistance from more experienced programmers. Cheating on any stage of the Academy is a grave infringement of the Code of Conduct. It is especially serious on the application tests, as cheating means excluding another student who would want to participate. 
