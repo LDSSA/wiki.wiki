@@ -55,3 +55,4 @@ The academy is a community of professionals and every single member is expected 
 
 - *Be constructive.* It's incredibly easy to find problems. It's much more difficult to suggest solutions but this is where progress comes from. Saying something like "I think that there's an issue with `X` and there's a potential solution in `Y` - what does everything think?" rather than "`X` is stupid". 
 
+Repeated violations of these guidelines are grounds for dismissal from the academy without refund. More important than any amount of technical ability is being respectful and professional toward your fellow human beings.
