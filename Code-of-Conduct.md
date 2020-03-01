@@ -9,9 +9,9 @@ Your application to the Academy must consist entirely of your own work, done wit
 Students found (even retroactively) to have cheated on the application tests will be expelled, with no right to refund or redress. The test exists to make sure you have the skills to fully enjoy the Academy, so cheating is counter-productive for everyone. 
 
 ### Academic integrity on all assignments and exercises  
-Your answers to homework, quizzes, and exams must be your own work (except for assignments that explicitly permit collaboration).
+Your answers to assignments must be your own work (except for assignments that explicitly permit collaboration).
 
-You may not share your solutions to homework, quizzes, or exams with anyone else unless explicitly permitted by the instructor. This includes anything written by you, as well as any official solutions provided by the course staff.
+You may not share your assignment solutions with anyone else unless explicitly permitted by the instructor. This includes anything written by you, as well as any official solutions provided by the course staff.
 
 You may not engage in any other activities that will dishonestly improve your results or dishonestly improve or damage the results of others. Plagiarism may result in permanent exclusion from the Academy. 
 
@@ -53,6 +53,6 @@ The academy is a community of professionals and every single member is expected 
 
 - *Be respectulf.* Personal insults or emotion-driven accusations do nothing to help resolve conflicts. It's amazing how much of a difference it makes to say something like "I'm not sure if this is being done the best way possible, can we talk about it?" rather than "This is so stupid and messed up!".
 
-- *Be constructive.* It's incredibly easy to find problems. It's much more difficult to suggest solutions but this is where progress comes from. Saying something like "I think that there's an issue with `X` and there's a potential solution in `Y` - what does everything think?" rather than "`X` is stupid". 
+- *Be constructive.* It's incredibly easy to find problems. It's much more difficult to suggest solutions but this is where progress comes from. Saying something like "I think that there's an issue with `X` and there's a potential solution in `Y` - what does everyone think?" rather than "`X` is stupid". 
 
 Repeated violations of these guidelines are grounds for dismissal from the academy without refund. More important than any amount of technical ability is being respectful and professional toward your fellow human beings.
