@@ -19,7 +19,8 @@ The scope of the organization may grow through time. For now, that's all it does
 > **Geeky**          - we're all geeks, and happy about it   
 
 ## Organizing body
-The meetup is run by a group of unpaid volunteers.  
+
+The Academy is run by a group of unpaid volunteers.  
 
 The founding members, responsible for setting up the organizing body are:
 * Sam Hopkins - President
