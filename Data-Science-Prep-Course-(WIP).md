@@ -10,16 +10,14 @@ After the 2 previous batches of LDSSA, we see the importance of a preparation co
 
 **Who**: Anyone who wants to start learning Data Science but has no prior knowledge or experience in Python  
 
-**When**: April 1st 2019 to April 30th 2019
+**When**: 
 
 **How**:
-* Learning materials: We will be using study materials provided by Dataquest, which teaches new concepts using interactive coding challenges
+* Learning materials: 
 
 * Slack Q&A: We create a Slack workspace to answer specific questions related to Dataquest's challenges via Slack, and also to encourage collaboration between students.
 
-* 1-hour live session per week: We will hold a live session to answer more generic questions, e.g. When should we use classes, etc. This way you'll integrate knowledge from different topics and develop a bigger picture apart from only knowing to solve coding challenges.
-
-**Investment**: $29 ([Dataquest's Basic 1-month plan](https://www.dataquest.io/subscribe), which is paid directly to Dataquest)
+**Fees**: $0
 
 ## How will the course work
 
@@ -40,27 +38,6 @@ DataQuest is organized into courses. Each of these courses is a self-contained u
 - The ability to pay $29 to Dataquest
 
 
-## Signup and billing
-
-Since we did not build the material ourselves and rely on Dataquest's courses instead, you will have to sign up with and pay Dataquest all on your own. For your subscription plan and the course dates to correspond with each other, you need to follow a few key steps. 
-
-**Step 1**: Subscribe to Dataquest's Basic Plan on or after April 1st 2019. We know that the payment date is very exact, this is only for your own goods as we are planning it to keep your investment as low as possible.
-
-
-
-<img src="https://imgur.com/jjXk0zy.png" width=800>
-
-
-   
-**Step 2**: Take the most advantage of your subscription plan! We pre-selected 19 courses that are crucial for you to pass the entrance exam and to succeed in the academy. If after having completed those and still having time, you are very much encouraged to go through the rest of the courses that come along with Dataquest's Basic plan!
-
-**Step 3**: Cancel your subscription before April 30th 2019. All Dataquest's subscriptions renew automatically, so if you forget to do this, you will be BILLED AGAIN. Yes you read it correctly. BILLED. AGAIN. So you'd better mark it to your calendar!  
-
-
-<img src="https://imgur.com/LVDJWi9.png" width=600>
-
-
-
 ## Schedule
 
 As mentioned previously, this is our suggested schedule to help you keep track with your learning. That being said, feel free to skip certain topics you already knew. The other way around, take the time to study the materials that you are not comfortable with.
@@ -68,59 +45,13 @@ As mentioned previously, this is our suggested schedule to help you keep track w
 Below we listed the 19 learning units that you need to complete. We recommend you to give the highest priority to those first, and then if you still have time, feel free to go through the rest of the learning units. 
 
 
-### Week 1: Python for Data Science: Fundamentals (Part I)
+### Week 1: 
 
-<img src="https://imgur.com/kUkCvK6.png" width=400>
+### Week 2: 
 
+### Week 3: 
 
-1. Programming in Python
-2. Variables and Data Types
-3. Lists and For Loops
-4. Conditional Statements
-5. Dictionaries and Frequency Tables
-
-### Week 2: Python for Data Science: Fundamentals (Part II)
-
-<img src="https://imgur.com/kUkCvK6.png" width=400>
-
-
-6. Functions: Fundamentals
-7. Functions: Intermediate
-8. Project: Learn and Install Jupyter Notebook
-9. Guided Project: Profitable App Profiles for the App Store and Google Play Markets
-10. Exception raising: Materials to be provided
-
-### Week 3: Python for Data Science: Intermediate & Pandas and NumPy Fundamentals
-
-<img src="https://imgur.com/XaIx1uA.png" width=400>
-
-
-11. Cleaning and Preparing Data in Python
-12. Object-Oriented Python
-
-
-<img src="https://imgur.com/eKsqg84.png" width=400>
-
-
-13. Introduction to NumPy
-14. Boolean Indexing with NumPy
-
-### Week 4: Command Line: Beginner & Git and Version Control
-
-<img src="https://imgur.com/iBtenTL.png" width=400>
-
-
-15. Command line basics
-16. Challenge: Navigating the File System
-
-<img src="https://imgur.com/uAjNvBg.png" width=400>
-
-17. Introduction to Git
-18. Git Remotes
-19. Project: Git Installation and GitHub Integration
-
-### Week 4.2
-We still have a few days here before the exam so take advantage of it and ask any questions that are still bugging you.
+### Week 4: 
 
 ## Slack Usage
 
@@ -138,59 +69,22 @@ We know and totally understand that it can be intimidating to ask a question in 
 
 Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. While it may seem annoying at the moment to have to remember where to post a question, the future you will GREATLY appreciate it when you are looking for where that one clever answer to that one question is. Furthermore, you'll be very grateful not to have a question about a completely unrelated subject right next to your brilliant one. Trust us, the extra effort is worth it!
 
-#### #dataquest-missions
+#### #week-1
 
 If you have general questions about how dataquest works this is where you would ask them. For example: how do I track my progress in DataQuest? A question that you would not ask here is something very specific about one of the exercises.
 
-#### #python-fundamentals
+#### #week-2
 
 This is where you ask any questions that are specific to the Python for Data Science: Fundamentals course
 
 <img src="https://i.imgur.com/eIJFbFf.png" width=400>
 
-#### #python-intermediate
-
-This is where you ask any questions that are specific to the Python for Data Science: Intermediate course
-
-<img src="https://i.imgur.com/mSGoQUa.png" width=400>
-
-#### #pandas-numpy-fundies
-
-This is where you ask any questions that are specific to the Pandas and Numpy Fundamentals Course
-
-<img src="https://i.imgur.com/jC1ICch.png" width=400>
-
-#### #command-line-beginner
-
-This is where you ask any questions that are specific to the Command Line: Beginner Course
-
-<img src="https://i.imgur.com/MMHvO8m.png" width=400>
-
-#### #command-line-intermed
-
-This is where you ask any questions that are specific to the Command Line: Intermediate Course
-
-<img src="https://i.imgur.com/k6X3eZc.png" width=400>
-
-#### #git-and-vc
-
-This is where you ask any questions that are specific to the Git and Version Control Course
-
-<img src="https://i.imgur.com/1qm4YAU.png" width=400>
+#### #week-3
 
 
 ## How to ask for help
 
 Again, always ask in a slack channel and DO NOT DM an instructor! For your questions to be answered in the shortest possible time, provide us with enough context to be able to answer it. Among others, you can attach a screenshot or copy-paste formatted code together with your questions. If you, as a student, see a question that you know the answer to, do it! Answer it!
-
-## Live Sessions
-
-Live sessions are 1-hour video calls between you, your fellow students and one of our instructors. The purpose of live sessions is not to answer your questions about DataQuest's exercises, which should be posted on the topic's specific Slack channels. Live sessions take place to help you with general technical questions.
-
-- **Things that fall into the scope of live sessions:** What are the differences between a method and a function? When should I use a class? What happens when the function doesn’t have a return statement?
-- **Things that are out of scope for live sessions:** Why my code for exercise ABC throws an error? Can you explain me Dataquest's solution to exercise XYZ? 
-
-Live sessions will be held during the weekend, and via Zoom. A poll will be opened every Monday and closed every Friday each week for you to select your most suitable times to attend the live sessions. Tick all that apply and we will select the time that the majority of you could make it. 
 
 ## Frequently Asked Questions
 ### I just want to check that the whole course is 100% remote right?
