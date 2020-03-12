@@ -1,4 +1,4 @@
-# LDSSA Data Science Prep Course
+# LDSSA Data Science Prep Course (WIP)
 
 After the 2 previous batches of LDSSA, we see the importance of a preparation course (Prep course) for the Academy, and therefore decided to launch it in the third batch (2019). The Prep course aims to equip students with the required knowledge for the exam and for the Academy itself.
 
