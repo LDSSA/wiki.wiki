@@ -8,7 +8,7 @@ The scope of the organization may grow through time. For now, that's all it does
 ## Mission
 
 ### Mission
-> _**To create and maintain a community of excellence with the teaching and learning of Data Science at it's core.**_
+> _**To create and maintain a community of excellence with the teaching and learning of Data Science at its core.**_
 
 ## Key principles
 > **Independent**    - the Academy has volunteers from many companies and Academia, and is run only for Education 
