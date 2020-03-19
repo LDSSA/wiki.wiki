@@ -1,42 +1,32 @@
-# LDSSA Data Science Prep Course (WIP)
+# LDSSA Data Science Prep Course
 
-After the 2 previous batches of LDSSA, we see the importance of a preparation course (Prep course) for the Academy, and therefore decided to launch it in the third batch (2019). The Prep course aims to equip students with the required knowledge for the exam and for the Academy itself.
+The Data Science Prep Course (Prep Course) is a preparation course designed to equip people with prerequisite knowledge in order to enter the Lisbon Data Science Starters Academy. Having said that, the Prep Course would still be useful for anyone interested in learning Data Science, whether or not it is through Lisbon Data Science Academy; or simply looking to gain foundational knowledge on Python programming. 
 
-## Solution:
+It is important to keep in mind that we cannot guarantee that by taking the Prep Course, you will (1) enter Lisbon Data Science Academy or/and (2) secure a job in Tech. 
 
-**What**: A self-directed course covering useful materials for the Academy (e.g. Python, numpy, Git, etc.). Everything is 100% online and remote.
+## What will be covered
+Python Programming, Python Engineering, numpy, Linear Algebra, the *nix command line, Git Basics, Jupyter. You can see the curriculum in more details in this [document](https://docs.google.com/spreadsheets/d/165U7Y9ll0v5oKykIileYOTb7GcMPyQkkl18E-5-h_8k/edit#gid=2018895387).
 
-**Scope**: Python Programming, Python Engineering, numpy, the *nix command line, Git Basics, Jupyter
+## How much does it cost
+The Prep Course is free of charge
 
-**Who**: Anyone who wants to start learning Data Science but has no prior knowledge or experience in Python  
+## How does it work
 
-**When**: 
+### Learning materials
+This is a 100% online and 100% remote course, where you can take it anywhere in your spare time. 
+Learning materials will be shared with you every Monday, and you are expected to go through them and complete all exercises by the end of the week. When and where you do that is totally up to you! 
 
-**How**:
-* Learning materials: 
+### What support will I receive during the course
+You have at your availability a group of dedicated instructors, who would be available to answer any of your questions. In addition, you will be surrounded by fellow students that can also help you out.
 
-* Slack Q&A: We create a Slack workspace to answer specific questions related to Dataquest's challenges via Slack, and also to encourage collaboration between students.
+### Time requirements
+If you have no prior knowledge of any of the subjects, you should be prepared to spend an absolute minimum of 10 hours per week on the course. We understand this might sound like a lot. However, this course was not designed to give you some brief ideas on Python programming. Instead, we expect that you will fully grasp all fundamental concepts and practice enough to instinctively solve programming problems. If you already have a certain degree of knowledge of some topics, we expect the time requirements will be less. Finally, keep in mind that this recommendation does not include the preparation time for the admission test for the Starters Academy.
 
-**Fees**: $0
-
-## How will the course work
-
-### Our role
-
-We, the LDSA organization, are playing the role of facilitators much more than teachers for this course. The contents and materials that need to be learned here are very commonly taught concepts and can be learned on your own through many of the excellent online-only courses.
-
-### You and DataQuest
-
-However, since learning by yourself can be difficult because of the solitude as well as the lack of deadlines, we are here to provide solutions to both of these for you. This means that DataQuest is where the vast majority of your learning should take place while we provide some deadlines and the basis for a community of people that are going through the exactly same struggle as you.
-
-### Deadlines and time management
+### Deadlines
+You might be wondering, what happens if you miss the deadline for any exercises?
+Well, nothing! 
 
 DataQuest is organized into courses. Each of these courses is a self-contained unit that takes about 1.5 hours to complete. We have pre-selected 19 of them and for each of them assigned a week in which they should be done. Since the schedule is tight, you should do everything that you can in order to meet these deadlines but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track! The ultimate measure of success is whether or not you can pass the exam to get into the Starters Academy.
-
-## Requirements:
-- A laptop, internet connection, and a web browser
-- The ability to pay $29 to Dataquest
-
 
 ## Schedule
 
