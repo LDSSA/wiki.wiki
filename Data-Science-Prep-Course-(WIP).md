@@ -23,27 +23,33 @@ You have at your availability a group of dedicated instructors, who would be ava
 If you have no prior knowledge of any of the subjects, you should be prepared to spend an absolute minimum of 10 hours per week on the course. We understand this might sound like a lot. However, this course was not designed to give you some brief ideas on Python programming. Instead, we expect that you will fully grasp all fundamental concepts and practice enough to instinctively solve programming problems. If you already have a certain degree of knowledge of some topics, we expect the time requirements will be less. Finally, keep in mind that this recommendation does not include the preparation time for the admission test for the Starters Academy.
 
 ### Deadlines
-You might be wondering, what happens if you miss the deadline for any exercises?
-Well, nothing! 
-
-DataQuest is organized into courses. Each of these courses is a self-contained unit that takes about 1.5 hours to complete. We have pre-selected 19 of them and for each of them assigned a week in which they should be done. Since the schedule is tight, you should do everything that you can in order to meet these deadlines but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track! The ultimate measure of success is whether or not you can pass the exam to get into the Starters Academy.
+Since the schedule is tight, you should do everything that you can in order to complete all exercises by the end of the week, but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track! If you feel somewhat lost, or have difficulty catching up, tell us ASAP and we'll help you out. The ultimate measure of success is whether or not you can pass the exam to get into the Starters Academy.
 
 ## Schedule
 
-As mentioned previously, this is our suggested schedule to help you keep track with your learning. That being said, feel free to skip certain topics you already knew. The other way around, take the time to study the materials that you are not comfortable with.
+As mentioned previously, this is our suggested schedule to help you keep track of your learning. That being said, feel free to skip certain topics you already knew. The other way around, take the time to study the materials that you are not comfortable with.
 
-Below we listed the 19 learning units that you need to complete. We recommend you to give the highest priority to those first, and then if you still have time, feel free to go through the rest of the learning units. 
+Below we listed the 15 learning units that you need to complete, and when you should finish the excerises.
 
 
-### Week 1: 
+### Week 1: 30/03/2020 - 05/04/2020
 
-### Week 2: 
+### Week 2: 06/04/2020 - 12/04/2020
 
-### Week 3: 
+### Week 3: 13/04/2020 - 19/04/2020
 
-### Week 4: 
+### Week 4: 20/04/2020 - 26/04/2020
 
-## Slack Usage
+### Week 5: 27/04/2020 - 03/05/2020
+
+### Week 6: 04/05/2020 - 10/05/2020
+
+### Week 7: 11/04/2020 - 17/05/2020
+
+### Week 8: 18/04/2020 - 24/05/2020
+
+### Week 9: 25/04/2020 - 29/05/2020
+
 
 ### The golden rule
 
@@ -58,19 +64,6 @@ We know and totally understand that it can be intimidating to ask a question in 
 ### Practicalities
 
 Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. While it may seem annoying at the moment to have to remember where to post a question, the future you will GREATLY appreciate it when you are looking for where that one clever answer to that one question is. Furthermore, you'll be very grateful not to have a question about a completely unrelated subject right next to your brilliant one. Trust us, the extra effort is worth it!
-
-#### #week-1
-
-If you have general questions about how dataquest works this is where you would ask them. For example: how do I track my progress in DataQuest? A question that you would not ask here is something very specific about one of the exercises.
-
-#### #week-2
-
-This is where you ask any questions that are specific to the Python for Data Science: Fundamentals course
-
-<img src="https://i.imgur.com/eIJFbFf.png" width=400>
-
-#### #week-3
-
 
 ## How to ask for help
 
