@@ -32,24 +32,38 @@ As mentioned previously, this is our suggested schedule to help you keep track o
 Below we listed the 15 learning units that you need to complete, and when you should finish the excerises.
 
 
-### Week 1: 30/03/2020 - 05/04/2020
+#### Week 1: 30/03/2020 - 05/04/2020
+- SLU01 - Programming Basics
+- SLU02 - Data Structures
 
-### Week 2: 06/04/2020 - 12/04/2020
+#### Week 2: 06/04/2020 - 12/04/2020
+- SLU03 - Flow Control
+- SLU04 - Functions Fundamentals
 
-### Week 3: 13/04/2020 - 19/04/2020
+#### Week 3: 13/04/2020 - 19/04/2020
+- SLUO5 - Functions Intermediate
+- SLU06 - String & File Handing
 
-### Week 4: 20/04/2020 - 26/04/2020
+#### Week 4: 20/04/2020 - 26/04/2020
+- SLU07 - Object Oriented Programming Basics
 
-### Week 5: 27/04/2020 - 03/05/2020
+#### Week 5: 27/04/2020 - 03/05/2020
+- SLU08 - Object Oriented Programming Inheritance
 
-### Week 6: 04/05/2020 - 10/05/2020
+#### Week 6: 04/05/2020 - 10/05/2020
+- SLU09 - Numpy & Linear Algebra Basics
+- SLU010 - Numpy & Linear Algebra Intermediate
 
-### Week 7: 11/04/2020 - 17/05/2020
+#### Week 7: 11/04/2020 - 17/05/2020
+- SLU11 - Command Lines
+- SLU12 - Git Basics
 
-### Week 8: 18/04/2020 - 24/05/2020
+#### Week 8: 18/04/2020 - 24/05/2020
+- SLU13 - Git Intermediate
+- SLU14 - Modules & Packages
 
-### Week 9: 25/04/2020 - 29/05/2020
-
+#### Week 9: 25/04/2020 - 29/05/2020
+- SLU14 - Final projects
 
 ### The golden rule
 
@@ -58,7 +72,7 @@ There is one slack rule to rule them all: **DON'T BE SHY! ASK QUESTIONS PUBLICLY
 We know and totally understand that it can be intimidating to ask a question in front of a bunch of other people that you don't even know. We've all been there and can empathize. However, the rewards of overcoming this fear and asking a question in a slack channel that everyone can see are too great to ignore. The benefits, among others are:
 
 1. **You will get an answer faster.** If 50 people see your question, you will get an answer faster than if 1 person does.
-1. **You will get a better answer.** If 50 people see your question, you're likely get a better than if 1 person does.
+1. **You will get a better answer.** If 50 people see your question, you're likely get a better answer than if 1 person does.
 1. **You may make a friend.** It increases the chances of interacting with an interesting person that you may not have met otherwise. These types of peers can increase your chances of success immensely. 
 
 ### Practicalities
@@ -73,15 +87,10 @@ Again, always ask in a slack channel and DO NOT DM an instructor! For your quest
 ### I just want to check that the whole course is 100% remote right?
 Everything is 100% remote and online!
 
-### Are we recording the live calls for those who cannot attend? 
-We will not be recording or distributing any live calls
-
 ### Do I need to belong to a specific company?
 No need to belong to any specific company or university
 
-### Time and date of live sessions
-TBD
 
 ### Can you please also confirm if the prep course classes will take place after work hours (18h)?
-The Prep course does not occur at any specific time, except for the live sessions. We only care about you completing all the materials scheduled for that week. Apart from that, you can learn at anywhere and anytime at your own pace.
+The Prep course does not occur at any specific time. We only care about you completing all the materials scheduled for that week. Apart from that, you can learn at anywhere and anytime at your own pace.
 
