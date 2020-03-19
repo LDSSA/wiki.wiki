@@ -65,7 +65,7 @@ Below we listed the 15 learning units that you need to complete, and when you sh
 #### Week 9: 25/04/2020 - 29/05/2020
 - SLU14 - Final projects
 
-### The golden rule
+## The golden rule
 
 There is one slack rule to rule them all: **DON'T BE SHY! ASK QUESTIONS PUBLICLY**
 
