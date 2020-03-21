@@ -4,10 +4,10 @@ The Data Science Prep Course (Prep Course) is a preparation course designed to e
 
 It is important to keep in mind that we cannot guarantee that by taking the Prep Course, you will (1) enter Lisbon Data Science Academy or/and (2) secure a job in Tech. 
 
-### What
+### What will be covered
 Python Programming, Python Engineering, numpy, Linear Algebra, the *nix command line, Git Basics, Jupyter. You can see the curriculum in more details in this [document](https://docs.google.com/spreadsheets/d/165U7Y9ll0v5oKykIileYOTb7GcMPyQkkl18E-5-h_8k/edit#gid=2018895387).
 
-### When
+### When is the Prep Course
 The Prep Course starts from the 30th of March 2020 until the 29th May 2020
 
 ### Fees
