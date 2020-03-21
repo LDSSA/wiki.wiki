@@ -68,8 +68,18 @@ Below we listed the 15 learning units that you need to complete, and when you sh
 #### Week 9: 25/04/2020 - 29/05/2020
 - SLU14 - Final projects
 
-## The golden rule
+## Practicalities
+Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #week-1, #week-2, #week-3. Questions should be posted to the right channels, e.g. You have a question about Week 2- SLU04 - Functions Fundamentals, so you should go to #week-2 channel and post your questions there.
 
+![](https://imgur.com/rF06usq)
+
+While it may seem annoying at the moment to have to remember where to post a question, the future you will GREATLY appreciate it when you are looking for where that one clever answer to that one question is. Furthermore, you'll be very grateful not to have a question about a completely unrelated subject right next to your brilliant one. Trust us, the extra effort is worth it!
+
+
+## Late policy
+If something happens and you could not follow the deadline, you can still ask questions about previous week's SLU. Just remember to post it in the right Slack channel!
+
+## How to ask for help
 There is one slack rule to rule them all: **DON'T BE SHY! ASK QUESTIONS PUBLICLY**
 
 We know and totally understand that it can be intimidating to ask a question in front of a bunch of other people that you don't even know. We've all been there and can empathize. However, the rewards of overcoming this fear and asking a question in a slack channel that everyone can see are too great to ignore. The benefits, among others are:
@@ -78,16 +88,10 @@ We know and totally understand that it can be intimidating to ask a question in 
 1. **You will get a better answer.** If 50 people see your question, you're likely get a better answer than if 1 person does.
 1. **You may make a friend.** It increases the chances of interacting with an interesting person that you may not have met otherwise. These types of peers can increase your chances of success immensely. 
 
-## Practicalities
-Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #week-1, #week-2, #week-3. Questions should be posted to the right channels, e.g. You have a question about Week 2- SLU04 - Functions Fundamentals, so you should go to #week-2 channel and post your questions there.
-![](https://imgur.com/rF06usq)
-
-While it may seem annoying at the moment to have to remember where to post a question, the future you will GREATLY appreciate it when you are looking for where that one clever answer to that one question is. Furthermore, you'll be very grateful not to have a question about a completely unrelated subject right next to your brilliant one. Trust us, the extra effort is worth it!
-
+On top of that, for your questions to be answered in the shortest possible time, provide us with enough context to be able to answer it. Among others, you can attach a screenshot or copy-paste formatted code together with your questions. If you, as a student, see a question that you know the answer to, do it! Answer it!
 
 ## How to ask for help
 
-Again, always ask in a slack channel and DO NOT DM an instructor! For your questions to be answered in the shortest possible time, provide us with enough context to be able to answer it. Among others, you can attach a screenshot or copy-paste formatted code together with your questions. If you, as a student, see a question that you know the answer to, do it! Answer it!
 
 ## Frequently Asked Questions
 ### I just want to check that the whole course is 100% remote right?
@@ -100,3 +104,8 @@ No need to belong to any specific company or university
 ### Can you please also confirm if the prep course classes will take place after work hours (18h)?
 The Prep course does not occur at any specific time. We only care about you completing all the materials scheduled for that week. Apart from that, you can learn at anywhere and anytime at your own pace.
 
+### What is the recommended time commitment?
+If you have no prior knowledge of any of the subjects, you should be prepared to spend an absolute minimum of 10 hours per week on the course. We understand this might sound like a lot. However, this course was not designed to give you some brief ideas on Python programming. Instead, we expect that you will fully grasp all fundamental concepts and practice enough to instinctively solve programming problems. If you already have a certain degree of knowledge of some topics, we expect the time requirement will be less. Finally, keep in mind that this recommendation does not include the preparation time for the admission test for the Starters Academy.
+
+### The course's schedule is too intensive for me, can I follow the materials at my own pace instead?
+The Prep course's materials are 100% available on Github, and you can always go through it by yourself at any time. However, when the course is already finished, our instructor team will not be available to assist you with every question you might have. So, try your best to follow the Prep course' schedule and make the most out of it even though we know it might be hard sometimes! 
