@@ -59,15 +59,15 @@ Below we listed the 15 learning units that you need to complete, and when you sh
 - SLU09 - Numpy & Linear Algebra Basics
 - SLU010 - Numpy & Linear Algebra Intermediate
 
-#### Week 7: 11/04/2020 - 17/05/2020
+#### Week 7: 11/05/2020 - 17/05/2020
 - SLU11 - Command Lines
 - SLU12 - Git Basics
 
-#### Week 8: 18/04/2020 - 24/05/2020
+#### Week 8: 18/05/2020 - 24/05/2020
 - SLU13 - Git Intermediate
 - SLU14 - Modules & Packages
 
-#### Week 9: 25/04/2020 - 29/05/2020
+#### Week 9: 25/05/2020 - 29/05/2020
 - SLU14 - Final projects
 
 ## Practicalities
