@@ -70,7 +70,7 @@ Below we listed the 15 learning units that you need to complete, and when you sh
 ## Practicalities
 Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #week-1, #week-2, #week-3. Questions should be posted to the right channels, e.g. You have a question about Week 2- SLU04 - Functions Fundamentals, so you should go to #week-2 channel and post your questions there.
 
-![](https://imgur.com/rF06usq)
+![](https://i.imgur.com/rF06usq.png)
 
 While it may seem annoying at the moment to have to remember where to post a question, the future you will GREATLY appreciate it when you are looking for where that one clever answer to that one question is. Furthermore, you'll be very grateful not to have a question about a completely unrelated subject right next to your brilliant one. Trust us, the extra effort is worth it!
 
