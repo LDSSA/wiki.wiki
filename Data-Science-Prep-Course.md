@@ -1,6 +1,6 @@
 # LDSSA Data Science Prep Course
 
-The Data Science Prep Course (Prep Course) is a preparation course designed to equip people with prerequisite knowledge in order to enter the Lisbon Data Science Starters Academy. Having said that, the Prep Course would still be useful for anyone interested in learning Data Science, whether or not it is through Lisbon Data Science Academy; or simply looking to gain foundational knowledge on Python programming. 
+The Data Science Prep Course (Prep Course) is a preparation course designed to equip you with prerequisite knowledge in order to enter the Lisbon Data Science Starters Academy. Having said that, the Prep Course would still be useful for anyone interested in learning Data Science, whether or not it is through Lisbon Data Science Academy; or simply looking to gain foundational knowledge on Python programming. 
 
 It is important to keep in mind that we cannot guarantee that by taking the Prep Course, you will (1) enter Lisbon Data Science Academy or/and (2) secure a job in Tech. 
 
