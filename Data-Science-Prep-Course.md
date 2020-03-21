@@ -7,6 +7,9 @@ It is important to keep in mind that we cannot guarantee that by taking the Prep
 ## What will be covered
 Python Programming, Python Engineering, numpy, Linear Algebra, the *nix command line, Git Basics, Jupyter. You can see the curriculum in more details in this [document](https://docs.google.com/spreadsheets/d/165U7Y9ll0v5oKykIileYOTb7GcMPyQkkl18E-5-h_8k/edit#gid=2018895387).
 
+## How long will it las
+The Prep Course starts from the 30th of March 2020 to the 29th May 2020
+
 ## How much does it cost
 The Prep Course is free of charge
 
@@ -75,9 +78,12 @@ We know and totally understand that it can be intimidating to ask a question in 
 1. **You will get a better answer.** If 50 people see your question, you're likely get a better answer than if 1 person does.
 1. **You may make a friend.** It increases the chances of interacting with an interesting person that you may not have met otherwise. These types of peers can increase your chances of success immensely. 
 
-### Practicalities
+## Practicalities
+Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #week-1, #week-2, #week-3. Questions should be posted to the right channels, e.g. You have a question about Week 2- SLU04 - Functions Fundamentals, so you should go to #week-2 channel and post your questions there.
+![](https://imgur.com/rF06usq)
 
-Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. While it may seem annoying at the moment to have to remember where to post a question, the future you will GREATLY appreciate it when you are looking for where that one clever answer to that one question is. Furthermore, you'll be very grateful not to have a question about a completely unrelated subject right next to your brilliant one. Trust us, the extra effort is worth it!
+While it may seem annoying at the moment to have to remember where to post a question, the future you will GREATLY appreciate it when you are looking for where that one clever answer to that one question is. Furthermore, you'll be very grateful not to have a question about a completely unrelated subject right next to your brilliant one. Trust us, the extra effort is worth it!
+
 
 ## How to ask for help
 
