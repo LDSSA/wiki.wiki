@@ -33,6 +33,9 @@ As mentioned previously, this is our suggested schedule to help you keep track o
 
 Below we listed the 15 learning units that you need to complete, and when you should finish all the materials and exercises.
 
+#### Week 0: 23/03/2020 - 29/04/2020
+- Setting up (Follow the instructions from ds-prep-course README.md)
+- SLU000 - Jupyter Notebook 
 
 #### Week 1: 30/03/2020 - 05/04/2020
 - SLU01 - Programming Basics
@@ -68,7 +71,7 @@ Below we listed the 15 learning units that you need to complete, and when you sh
 - SLU14 - Final projects
 
 ## Practicalities
-Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #week-1, #week-2, #week-3. Questions should be posted to the right channels, e.g. You have a question about Week 2- SLU04 - Functions Fundamentals, so you should go to #week-2 channel and post your questions there.
+Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #setup, #week-1, #week-2, #week-3. Questions should be posted to the right channels, e.g. You have a question about Week 2- SLU04 - Functions Fundamentals, so you should go to #week-2 channel and post your questions there.
 
 ![](https://i.imgur.com/rF06usq.png)
 
