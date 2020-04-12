@@ -81,6 +81,24 @@ A few things to notice here:
 4. Using `math.isclose` may be better than using `isequal` or `==`. For instance, in that last example, the correct answer was `-15.999999999999996`, so we compared it to `-16`, with a tolerance of `abs_tol=0.001`
 5. If you want to hide some of the tests (because they show the answer for example), you need to write them between `### BEGIN HIDDEN TESTS` and `### END HIDDEN TESTS`.
 
+#### Using the `inspect` module for better asserts 
+There are a few common patterns that students make, such as forgetting to return, or using globals accidentally. We can use the `inspect` module to check the function as if it were text! 
+
+Here is an example of a messed up student answer 
+```
+n = 2                             # a global hanging around! 
+
+def multiply_by_n(some_number):   # not enough arguments! 
+    print(some_number * n)        # print, instead of return!  
+```
+Here are some asserts for this situation 
+```
+assert len(sig.parameters) > 1, 'Are you sure you are passing the right arguments?'
+assert "return" in source, 'Please return to your answer. Return... get it?'
+assert "*" in source, 'What operation did we ask you to do again?'
+assert "8" not in source, "Did you try to hard code the answer? Tsk, tsk, tsk."
+assert "n" not in globals(), "you may be accidentally grabbing a global variable!"
+```
 ### Slightly more open form questions 
 
 Not all questions should be "insert code here". Sometimes we want to test them on their workflow, or ability to explore a dataset. 
