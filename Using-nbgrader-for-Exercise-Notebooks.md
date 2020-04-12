@@ -93,6 +93,9 @@ def multiply_by_n(some_number):   # not enough arguments!
 ```
 Here are some asserts for this situation 
 ```
+sig = inspect.signature(multiply_by_n)       # get the signature from the function 
+source = inspect.getsource(multiply_by_n)    # get the source from the function (as a string! Wooow!)
+
 assert len(sig.parameters) > 1, 'Are you sure you are passing the right arguments?'
 assert "return" in source, 'Please return to your answer. Return... get it?'
 assert "*" in source, 'What operation did we ask you to do again?'
