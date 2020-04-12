@@ -99,6 +99,28 @@ assert "*" in source, 'What operation did we ask you to do again?'
 assert "8" not in source, "Did you try to hard code the answer? Tsk, tsk, tsk."
 assert "n" not in globals(), "you may be accidentally grabbing a global variable!"
 ```
+
+#### Hashing the correct answer 
+Sometimes we are checking for a particular value (e.g. a string), and we don't want to put it in the assert. In this case we can hash the right answer, for instance by doing the following: 
+
+```
+import hashlib
+
+def _hash(s):
+    return hashlib.blake2b(bytes(s, encoding='utf8'), digest_size=5).hexdigest()
+```
+
+Let's say this is the student's answer: 
+```
+def what_is_the_capital_of_france():
+    return "Rome, I guess"
+```
+
+We can check this without having to show "Paris" in the asserts, as we've hashed Paris ahead of time, and are comparing hashes: 
+```
+assert _hash(what_is_the_capital_of_france()) == '4262400ad8', 'Wrong city!'
+```
+
 ### Slightly more open form questions 
 
 Not all questions should be "insert code here". Sometimes we want to test them on their workflow, or ability to explore a dataset. 
