@@ -12,8 +12,8 @@ Job offers must be for data science or data engineering related positions. Pleas
 
 ## What do I need to do?
 1. Read and understand these instructions. There will be a pop quiz at the end! (just kidding) 
-2. Draft your job offer using this form. 
-    - We will then turn it into a template that looks like this. 
+2. Draft your job offer using [this form](https://forms.gle/nCVBQFbCF5QaxCZq6). 
+    - We will then turn it into a [template like this](https://docs.google.com/document/d/1t_Ju1RamXB1zgkDVAdamBuoXBiX0-zhlXp1KRSiT7kc/edit?usp=sharing). 
     - Please ensure that it complies with all rules. 
     - The questions are based on [this document](https://docs.google.com/document/d/1HcJ9PtLP4Ks_-O7d9ykCJKZJraciLqkugBH6UoOpH4s/edit?pli=1#heading=h.9h9v9ad3ke2i), where we researched what applicants care about, so please take a look at it before getting started. If the questions require information your organization is not comfortable sharing, then it's good we caught it early, and saved everyone some time :) 
 4. Someone will reach out to you for corrections / alterations, if any are needed. 
