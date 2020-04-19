@@ -8,11 +8,14 @@ Any company, non-profit or government agency, anywhere in the world (though our 
 The only exception are companies that have previously had their job offers rejected, for failing to comply with our requirements. 
 
 ## What kind of job offers can I submit? 
-Job offers must be for data science or data engineering related positions. Please do not submit offers for positions not related to these two fields. If in doubt, contact us before 
+Job offers must be for data science or data engineering related positions. Please do not submit offers for positions not related to these two fields. If in doubt, contact us first :) 
 
 ## What do I need to do?
 1. Read and understand these instructions. There will be a pop quiz at the end! (just kidding) 
-2. Draft your job offer using this form. We will then turn it into a template that looks like this. Please ensure that it complies with all rules. 
+2. Draft your job offer using this form. 
+    - We will then turn it into a template that looks like this. 
+    - Please ensure that it complies with all rules. 
+    - The questions are based on [this document](https://docs.google.com/document/d/1HcJ9PtLP4Ks_-O7d9ykCJKZJraciLqkugBH6UoOpH4s/edit?pli=1#heading=h.9h9v9ad3ke2i), where we researched what applicants care about, so please take a look at it before getting started. If the questions require information your organization is not comfortable sharing, then it's good we caught it early, and saved everyone some time :) 
 4. Someone will reach out to you for corrections / alterations, if any are needed. 
 5. One of our volunteers will add your company to the jobs page, with a link to a copy of the job offer. 
 6. Once the position has been filled or become obsolete, you will let us know, and we will take it down (this is not optional as we don't want obsolete offers). You can also ask us to take it down at any time, at your discretion. 
@@ -22,7 +25,7 @@ Job offers must be for data science or data engineering related positions. Pleas
 ## What are the rules for submitting? 
 1. Organizations requesting to submit a job offer must be compatible with the [LDSA values](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#discrimination-and-harassment). 
 1. Organizations can have a maximum of 3 offers available at a given time. 
-1. Organizations must complete all sections of the template without missing information, nor excessive information. Each section will have a character limit that must be respected. The questions are based on [this document](https://docs.google.com/document/d/1HcJ9PtLP4Ks_-O7d9ykCJKZJraciLqkugBH6UoOpH4s/edit?pli=1#heading=h.9h9v9ad3ke2i), where we researched what applicants care about. 
+1. Organizations must complete all sections of the template without missing information, nor excessive information. Each section will have a character limit that must be respected.  
 1. Organizations must use factual and verifiable information in their descriptions. Vague, hyperbolic or non-falsifiable statements will be rejected. Examples (non comprehensive): 
     * Good: 	
         * The company has 400 employees
