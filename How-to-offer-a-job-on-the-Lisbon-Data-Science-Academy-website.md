@@ -22,7 +22,7 @@ Job offers must be for data science or data engineering related positions. Pleas
 ## What are the rules for submitting? 
 1. Organizations requesting to submit a job offer must be compatible with the [LDSA values](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#discrimination-and-harassment). 
 1. Organizations can have a maximum of 3 offers available at a given time. 
-1. Organizations must complete all sections of the template without missing information, nor excessive information. Each section will have a character limit that must be respected.  
+1. Organizations must complete all sections of the template without missing information, nor excessive information. Each section will have a character limit that must be respected. The questions are based on [this document](https://docs.google.com/document/d/1HcJ9PtLP4Ks_-O7d9ykCJKZJraciLqkugBH6UoOpH4s/edit?pli=1#heading=h.9h9v9ad3ke2i), where we researched what applicants care about. 
 1. Organizations must use factual and verifiable information in their descriptions. Vague, hyperbolic or non-falsifiable statements will be rejected. Examples (non comprehensive): 
     * Good: 	
         * The company has 400 employees
@@ -38,6 +38,7 @@ Job offers must be for data science or data engineering related positions. Pleas
 1. Companies must guarantee the applicant’s rights to privacy under GDPR, and not keep any personal information for longer than the application process should the application not result in a hire, including deleting the CV and any other personally identifiable information submitted, unless explicitly agreed to by the applicant or required by law.  
 1. Companies must submit only accurate information, and not misrepresent or exaggerate the information provided. 
 1. Job offer drafts which do not comply will receive comments requesting improvements, and will not be posted until they satisfy all criteria. 
+1. Candidates apply directly to the organization, no information is channeled through the Lisbon Data Science Academy. 
 
 ## FAQ
 
