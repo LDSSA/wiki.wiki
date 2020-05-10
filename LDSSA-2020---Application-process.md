@@ -20,7 +20,7 @@ In order to be consistent with our values of diversity, inclusion, and openness,
 
 ## Time commitment and behaviour expectations
 
-All the candidates of the Starters Academy are expected to read, acknowledge and follow our [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy). This is be one of the first steps in the application process.
+All the candidates of the Starters Academy are expected to read, acknowledge and follow our [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy). This is one of the first steps in the application process.
 
 We assume integrity in all of our students so we won't expend any resources attempting to disrupt or detect cheating. Instead, when you start the application process, we'll ask you to agree with the following:
 
