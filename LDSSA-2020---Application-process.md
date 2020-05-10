@@ -3,6 +3,7 @@
 Applications to the [**Lisbon Data Science Starters Academy**](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)) are designed to be fair and equal to anyone who wants to join.
 
 Candidates are required to show that they have sufficient skills to participate. During the application process, they'll have to complete a **coding test** that covers the Academy's [pre-requisites](https://github.com/LDSSA/wiki/wiki/Target-audience-and-Pre-requisites-for-the-Starters-Academy#pre-requisites), and **3 Learning Units** about [pandas](https://en.wikipedia.org/wiki/Pandas_(software)) where we'll teach new concepts and evaluate them.
+
 These tests aim to assert that students will be able to take full advantage of the Academy, without being stuck in technical implementation problems. It is a test for _sufficiency_, meaning we're not aiming to take "the best", just to confirm that the students' skills are sufficient.
 
 In case we have more people passing the tests than the 50 available seats in the Academy, candidates will be selected at random, respecting all the [entrance restrictions](#entrance-type-restrictions) that we have in place.
