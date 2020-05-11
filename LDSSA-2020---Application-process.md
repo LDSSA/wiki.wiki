@@ -22,12 +22,18 @@ In order to be consistent with our values of diversity, inclusion, and openness,
 
 All the candidates of the Starters Academy are expected to read, acknowledge and follow our [**Code of Conduct**](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct#application-to-the-academy). This is one of the first steps in the application process.
 
+In terms of time commitment, the weekly workload of the Academy is about 10h/week. In case you're not able to put in this much time for the majority of the duration of the Academy, you should think twice before applying: if you join the Academy and drop before the end, you'll be wasting a seat that could be better used by someone else!
+
+This year, the Academy will be remote, which means that you can participate from anywhere in the world. However, students are required to be online during all the events (bootcamp and hackathons), and these events will take place in Lisbon/London Time.
+So, if you're joining us from a country with a very different timezone, make sure that you're really available considering these timezone differences.
+
 We assume integrity in all of our students so we won't expend any resources attempting to disrupt or detect cheating. Instead, when you start the application process, we'll ask you to agree with the following:
 
 - I am willing to dedicate a minimum of 5 hours per week to the academy.
 - I understand that to get the most out of the experience, I should spend  an average of 10 hours per week on the Academy.
-- I acknowledge that by cheating or being dishonest on the entrance exam, I am only harming myself and those around me by placing myself in a situation in which I will not have a path to success.
-- I acknowledge that if I am caught cheating or it becomes apparent that I cheated on the entrance exam, I will be expelled from the Academy.
+- I understand that I have to be online during the Academy events, even if, because of timezone differences, this means being online at 4am in the morning.
+- I acknowledge that by cheating or being dishonest on the admission tests, or at any time during the course, I am only harming myself and those around me by placing myself in a situation in which I will not have a path to success.
+- I acknowledge that if I am caught cheating or it becomes apparent that I cheated on the admission tests, or at any time during the course, I will be expelled from the Academy.
 
 
 ## Application steps and important dates
