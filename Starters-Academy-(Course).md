@@ -2,7 +2,7 @@
 
 The Data Science Starters Academy is a series of events dedicated to helping people become entry-level data scientists, by teaching introductory material. 
 
-As of its third edition (2019) it consists of approximately 25 Learning Units, 5 Hackathons and 1 capstone project. 
+As of its fourth edition (2020) it consists of approximately 30 Learning Units, 6 Hackathons and 1 capstone project. It contains 3 units to be done during the admission process, see more about it in the [admission process](https://github.com/LDSSA/wiki/wiki/Application-process). This edition is also the first to be held remotely, following the guidelines recommended by the portuguese government and the world health organization.
 
 _It should not be mistaken for the [Lisbon Data Science Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)), which is the organization responsible for running the course._
 
@@ -12,62 +12,61 @@ The master schedule google calendar is [here](https://calendar.google.com/calend
 
 The high level schedule is as follows:
 
+- June: Prep Work and admissions
 - July bootcamp and Hackathon #1
 - August: Specialization #1
 - September: Specialization #2
 - October: Specialization #3
 - November: Specialization #4
-- December & January: Capstone
-    - Note that during December we won't have any deadlines but the material will be available to you in case you'd like to use the time to get ahead on things in preparation for the deadlines in January.
+- December: Specialization #5
+- January & February: Capstone
+    - Note that during the second half of December we won't have any deadlines but the material will be available to you in case you'd like to use the time to get ahead on things in preparation for the deadlines in January.
 
 ### Bootcamp Details
 
-The bootcamp will be held at [Feedzai's Lisbon Office](https://goo.gl/maps/bhkiw2Lxx2A2vvER8) located at `R. Camilo Castelo Branco 44 Piso 8, 1050-045 Lisboa`. Your names have been given to the security guard and you'll need to find yourself on the list when you enter so please arrive 15 minutes early in order to give yourself time to check in!
+Even though this is a remote edition, we expect everyone to be virtually present during the full length of the bootcamp. Note that these are 2 intensive days where you should be available for the 10 hour period below so make sure to get a good amount of rest!
 
-Note that all of the days are full 12 hour days every day so make sure to get a good amount of rest!
+#### Saturday (July 18th)
 
-#### Saturday (July 6th)
-
-- 8h00 - arrival, breakfast, student setup
+- 8h30 - session open for students to join
 - 8h45 - welcome, kickoff, meet the team- Sam Hopkins
-- 9h00 - SLU01 - Pandas 101
-- 10h00 - SLU02 - Subsetting Data in Pandas
-- 11h00 - SLU03 - Visualization with Pandas and Matplotlib 
-- 12h00 - Lunch
-- 13h00 - SLU04 - Basic Stats with Pandas
-- 14h00 - SLU05 - Covariance and Correlation 
-- 15h00 - Coffee break
-- 15h15 - SLU06 - Dealing with Data Problems 
-- 16h15 - SLU07 - Regression with Linear Regression
-- 17h15 - Coffee break
-- 17h30 - SLU08 - Classification with Logistic Regression
-- 18h30 - SLU09 - Model Selection and Overfitting
+- 9h00 - SLU04 - Basic Stats with Pandas
+- 10h00 - SLU05 - Covariance and Correlation
+- 11h00 - Coffee break
+- 11h15 - SLU06 - Dealing with Data Problems 
+- 12h30 - Lunch
+- 14h00 - SLU07 - Regression with Linear Regression
+- 15h00 - SLU08 - Classification with Logistic Regression 
+- 16h00 - Coffee break
+- 16h15 - SLU09 - Model Selection and Overfitting 
+- 17h15 - SLU10 - Metrics for Regression
+- 18h15 - Coffee break
+- 18h30 - SLU11 - Metrics for Classification
 - 19h30 - Closing Remarks
-- 20h00 - Change Venue for Networking and Beers
+- 20h00 - Remote Networking and Beers
 
-#### Sunday (July 7th)
-- 8h00 - arrival, breakfast, student setup
-- 8h30 - SLU10 - Metrics for Regression 
-- 9h30 - SLU11 - Metrics for Classification
-- 10h30 - Coffee break
-- 10h45 - SLU12 - Support Vector Machines
-- 11h45 - SLU13 - Tree-Based Models
-- 12h45 - Lunch
-- 13h45 - SLU14 - k-Nearest Neighbors
-- 14h45 - SLU15 - Feature Engineering
-- 15h45 - Coffee break
-- 16h00 - SLU16 - Data Sufficiency and Selection
-- 17h00 - SLU17 - Ethics and Fairness
-- 19h00 - Closing Remarks with Pedro Martinho
-- 20h00 - Change Venue for Networking and Beers
+#### Sunday (July 19th)
+- 8h30 - session open for students to join
+- 9h00 - SLU12 - Support Vector Machines 
+- 10h00 - SLU13 - Tree-Based Models
+- 11h00 - Coffee break
+- 11h15 - SLU14 - k-Nearest Neighbors
+- 12h30 - Lunch
+- 14h00 - SLU15 - Feature Engineering
+- 15h00 - SLU16 - Data Sufficiency and Selection
+- 16h00 - Coffee break
+- 16h15 - SLU17 - Ethics and Fairness
+- 17h15 - SLU18 - Hyperparameter Tuning
+- 18h15 - Coffee break
+- 18h30 - SLU19 - Workflow
+- 19h00 - Closing Remarks
+- 20h00 - Remote Networking and Beers
 
-#### Sunday (July 21st)
-- 8h00 - Arrival, Breakfast, Student setup
-- 8h30 - SLU18 - Hyperparameter Tuning
-- 9h30 - SLU19 - Workflow
-- 10h30 - Hackathon Prompt, Team Assignment
-- 10h45 - Start hacking!
-- 13h00 - Lunch Served (no need to stop hacking)
+#### Sunday (August 2nd)
+- 8h30 - session open for students to join
+- 9h00 - Hackathon Prompt, Team Assignment
+- 9h30 - Start hacking!
+- 12h30 - Lunch time
 - 14h00 - Goal - make first submission
 - 15h00 - Goal - make improved submission
 - 16h00 - Start Working on Presentation
@@ -75,14 +74,13 @@ Note that all of the days are full 12 hour days every day so make sure to get a 
 - 17h30 - Team Presentations
 - 18h20 - Instructor's Presentation
 - 18h30 - Winners Announced
-- 18h45 - Closing Remarks by Pedro Martinho
-- 20h00 - Building Closed / Move Party Elsewhere
-
+- 18h45 - Closing Remarks
+- 20h00 - Building Closed / Remote Party Elsewhere
 
 
 
 ## Structure 
-The Starters Academy lasts approximately 21 weeks of part-time work over the course of 7 months. Of that time, 8 days are in-person (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quit your primary responsibility to take part in this course.*
+The Starters Academy lasts approximately 21 weeks of part-time work over the course of 7 months. Of that time, there are 8 days where we request of you to be virtually present (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quit your primary responsibility to take part in this course.*
 
 The curriculum can be referenced via the [curriculum-development repo](https://github.com/LDSSA/curriculum-development).
 
@@ -92,9 +90,9 @@ You should be prepared to spend a recommended *10 hours per week* on the course 
 
 ### Bootcamp days 
 
-The _Bootcamp_ is a 3-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 6th (Saturday) and 7th (Sunday) and the last day of the bootcamp, which is the first hackathon, will be on July 21st (Sunday). In past editions we held the event over a long 3-day weekend. However, for this edition we don't have a holiday weekend at the beginning of July and, most importantly, we think it will make for a better learning experience. Last year, despite everyone working very hard, almost nobody was able to finish the bootcamp assignments in the first weekend so this time around we are giving people about two weeks to work on it at home before the first hackathon.
+The _Bootcamp_ is a 2-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 18th (Saturday) and 19th (Sunday). The first hackathon is about two weeks after the bootcamp, and will be held on August 2nd (Sunday). In past editions we held the bootcamp event over a long 3-day weekend, or divided part of the bootcamp into the first hackathon. However, for this edition we don't have a holiday weekend at the beginning of July and, most importantly, we think it will make for a better learning experience, with a slightly reduced work load. Last year, despite everyone working very hard, a lot of people struggled to finish the bootcamp assignments in the first weekend so this time around we are giving people about two weeks to work on it at home before the first hackathon.
 
-During the _Bootcamp_ the students and teachers will be in the same building for 10 hours per day, and the students will go through their first 19 _Learning Units_. The _Bootcamp_ ends with the first _Hackathon_. 
+During the _Bootcamp_ the students and teachers will participate virtually in a series of presentation and exercises, about 10 hours per day, and the students will go through their first 19 _Learning Units_. The _Bootcamp_ ends with the first _Hackathon_. 
 
 ### Learning Units 
 _Learning Units_ are the backbone of the Academy coursework. They consist of 
@@ -133,12 +131,8 @@ Specializations are sets of _Learning Units_ and _Hackathons_. After the _Bootca
 
 The _Capstone_ is the final _Specialization_. Unlike the others, the _Capstone_ must be completed individually, and requires a grade of at least 80% in order for the student to graduate.
 
-### Graduation Requirements
+### Final Certificate
 
-In order to graduate the Academy, it is required 
+In this edition, we will emit a certificate representing the degree of completion of the Academy. This will include exactly what was completed or left out by the student.
 
-- To get a minimum of 80% on all exercise notebooks
-    - That is, generally, 1 exercise notebook from each BLU, 1 exercise notebook from each SLU
-    - Even for specializations in which you missed the hackathon!
-- Fulfill the capstone completion requirements
-    - Please refer to the capstone Brief for completion requirements
+This certificate replaces the previous graduation process.
