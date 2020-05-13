@@ -73,6 +73,14 @@ After the admission tests period, we'll select the Academy students by taking a 
 
 The candidates who are selected will confirm their application by paying the admission fee. If this fee is not paid on time, we'll reject the candidate and give their seat to the next candidate in line.
 
+### Fees
+
+This year, because of the Covid-19 crisis, we've lowered some of our fees.
+For the 2020 Starters Academy, the fees will be:
+- Student: 100€ (You'll need to present a valid student card at payment time)
+- Regular: 250€
+- Company: 1500€
+
 
 ## Scholarships
 
