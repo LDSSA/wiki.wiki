@@ -104,3 +104,7 @@ The Prep course does not occur at any specific time. We only care about you comp
 
 ### The course's schedule is too intensive for me, can I follow the materials at my own pace instead?
 The Prep course's materials are 100% available on Github, and you can always go through it by yourself at any time. However, when the course is already finished, our instructor team will not be available to assist you with every question you might have. So, try your best to follow the Prep course' schedule and make the most out of it even though we know it might be hard sometimes! 
+
+### I've missed the registration for the Prep Course, but really wanted to prepare for the Academy ... What should I do?
+
+All materials taught in the Prep Course is publicly available [here](https://github.com/LDSSA/ds-prep-course) . We've tried our best to give very detaled instructions so that you could follow it on your own!
