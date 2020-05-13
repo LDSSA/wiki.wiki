@@ -53,6 +53,19 @@ The Leaning Units about pandas will have two parts: learning and exercises. In t
 
 The date when you submit the coding test and the Learning Units don't have any influence on the selection process, as long as it's before 2020-06-14. Finishing earlier doesn't give you any advantage, so take your time!
 
+These are the main topics that will be evaluated on the coding test:
+- Programming in Python
+- Numpy
+- Basics of working with the command line terminal
+- Git
+
+You can see them in more detail [here](https://docs.google.com/spreadsheets/d/165U7Y9ll0v5oKykIileYOTb7GcMPyQkkl18E-5-h_8k/edit?usp=sharing).
+
+This is the content that will be taught and evaluated on the Learning Units:
+- [Pandas 101](https://github.com/LDSSA/curriculum-development/blob/master/curriculum/01-bootcamp-and-binary-classification.md#slu01)
+- [Subsetting Data in Pandas](https://github.com/LDSSA/curriculum-development/blob/master/curriculum/01-bootcamp-and-binary-classification.md#slu02)
+- [Visualization with Pandas & Matplotlib](https://github.com/LDSSA/curriculum-development/blob/master/curriculum/01-bootcamp-and-binary-classification.md#slu03)
+
 
 ### Candidates selection
 
