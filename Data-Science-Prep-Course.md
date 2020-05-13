@@ -7,6 +7,8 @@ It is important to keep in mind that we cannot guarantee that by taking the Prep
 ### What will be covered
 Python Programming, Python Engineering, numpy, Linear Algebra, the *nix command line, Git Basics, Jupyter. You can see the curriculum in more details in this [document](https://docs.google.com/spreadsheets/d/165U7Y9ll0v5oKykIileYOTb7GcMPyQkkl18E-5-h_8k/edit#gid=2018895387).
 
+All learning units are publicly available [here](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course) and you can go through it on your own.
+
 ### When is the Prep Course
 The Prep Course starts from the 30th of March 2020 until the 29th May 2020
 
