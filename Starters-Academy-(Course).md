@@ -121,7 +121,7 @@ Hackathons consist of:
 3. A presentations stage, where each team must present their methodology 
 4. A leaderboard for students to know where they stand in the rankings
 
-There are 5 total hackathons. You are required to be physically present for at least 4 of them, may do 1 of them remote, and may miss 1 (though you still have to make it up later). The first hackathon cannot be missed. 
+There are 6 total hackathons. You are required to be virtually present for at least 5 of them, and to deliver all 6. This is, if you need to "miss" one that's ok, but it should still be delivered within 1 month of the date. The first hackathon cannot be missed. 
 
 ### Specializations 
 
