@@ -51,7 +51,7 @@ The academy is a community of professionals and every single member is expected 
 
 - *Be objective.* Not liking something is not a reason to request an adjustment or any other kind of change. Usually when you don't like something it is because, somewhere at it's core, it is unfair. If it is actually unfair, you can usually find a nice and clean way to explain why it is unfair and this is what should be done without exceptions.
 
-- *Be respectulf.* Personal insults or emotion-driven accusations do nothing to help resolve conflicts. It's amazing how much of a difference it makes to say something like "I'm not sure if this is being done the best way possible, can we talk about it?" rather than "This is so stupid and messed up!".
+- *Be respectful.* Personal insults or emotion-driven accusations do nothing to help resolve conflicts. It's amazing how much of a difference it makes to say something like "I'm not sure if this is being done the best way possible, can we talk about it?" rather than "This is so stupid and messed up!".
 
 - *Be constructive.* It's incredibly easy to find problems. It's much more difficult to suggest solutions but this is where progress comes from. Saying something like "I think that there's an issue with `X` and there's a potential solution in `Y` - what does everyone think?" rather than "`X` is stupid". 
 
