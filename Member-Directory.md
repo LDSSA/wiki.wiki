@@ -13,18 +13,18 @@
 
 | Area of Responsibility | People |
 |-|-|
-|Organization Admin|[Sam Hopkins](#sam-hopkins)|
-|Curriculum Development| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
-|Teaching| [Maria Dominguez (Chi)](#maria-domingues-chi) |
-|Operations| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
-|Communications|[Sam Hopkins](#sam-hopkins)|
+|[Organization Admin](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#organization-admin)|[Sam Hopkins](#sam-hopkins)|
+|[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
+|[Teaching](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#teaching)| [Maria Dominguez (Chi)](#maria-domingues-chi) |
+|[Operations](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#ops)| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
+|[Communications](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#communications)|[Sam Hopkins](#sam-hopkins)|
 |Marketing| [Carol Martins](#carol-martins) <br> [José Medeiros](#jos%C3%A9-medeiros)|
-|Partnerships| [Ivo Bernardo](#ivo-bernardo)|
-|Student Success| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
-|Community| [Surabhi](#surabhi) <br> [Pedro Ascensão](#pedro-ascens%C3%A3o) <br> [Catarina Freitas](#catarina-freitas) |
-|Dev-Ops|[Hugo Castilho](#hugo-castilho)<br> [Nuno Brás](#nuno-br%C3%A1s) <br>[Sofia Cardita](#sofia-cardita)|
-|Quality Assurance|[Gabo](#gabo)|
-|Finance|Manuel Costa Reis|
+|[Partnerships](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#partnerships)| [Ivo Bernardo](#ivo-bernardo)|
+|[Student Success](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#student-success)| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
+|[Community](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#community)| [Surabhi](#surabhi) <br> [Pedro Ascensão](#pedro-ascens%C3%A3o) <br> [Catarina Freitas](#catarina-freitas) |
+|[Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#dev-ops)|[Hugo Castilho](#hugo-castilho)<br> [Nuno Brás](#nuno-br%C3%A1s) <br>[Sofia Cardita](#sofia-cardita)|
+|[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|[Gabo](#gabo)|
+|[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|Manuel Costa Reis|
 |Python Prep Course| [Minh](#minh)|
 |Instructors| [André Pedrosa](#andr%C3%A9-pedrosa) <br> [Hugo Ferreira](#hugo-ferreira) <br> [Simon Esprit](#simon-esprit)|
 
