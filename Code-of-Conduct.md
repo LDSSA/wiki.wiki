@@ -18,7 +18,7 @@ You may not share your assignment solutions with anyone else unless explicitly p
 
 You may not engage in any other activities that will dishonestly improve your results or dishonestly improve or damage the results of others. 
 
-Students found (even retroactively) to have cheated (especially on the application tests) will be expelled. 
+Students found (even retroactively) to have cheated will be expelled. 
 
 ### No one shall provide answers to assignments, unless they have been officially provided 
 When students are stuck on an assignment, they can (and should!) reach out to other students and mentors for help. The code of conduct is to answer such requests with hints. These can be, for instance, a link to some documentation, or a reference of what the logic should be, and (if nothing else works) pseudo code with the sequence to follow.
@@ -46,7 +46,7 @@ To be professional means:
 
 - *Be constructive.* It's incredibly easy to find problems. It's much more difficult to suggest solutions but this is where progress comes from. Saying something like "I think that there's an issue with `X` and there's a potential solution in `Y` - what does everyone think?" rather than "`X` is stupid". 
 
-Repeated violations of these guidelines are grounds for dismissal from the academy without refund. More important than any amount of technical ability is being respectful and professional toward your fellow human beings.
+More important than any amount of technical ability is being respectful and professional toward your fellow human beings. 
 
 ### Follow the Academy's environmental policy 
 
@@ -57,4 +57,4 @@ That means, among other things, that you are expected not to bring discardable p
 Students or staff found disregarding this policy will be given a warning. 
 
 ### Epilogue 
-The code of conduct is strict, and goes way beyond what many organizations expect. Please understand that by accepting it, you are agreeing that you will be bound by it. 
+The code of conduct is strict, and goes way beyond what many organizations expect. Please understand that by accepting it, you are agreeing that you will be bound by it. Violations of these this code of conduct is grounds for dismissal from the academy without refund. 
