@@ -97,10 +97,10 @@ Part of the Marketing team.
 Alumni from 2018.  
 [LinkedIn](https://www.linkedin.com/in/joseprsm/)
 ***
-#### Maria Domingues (Chi)
+#### Maria Dominguez (Chi)
 _Research Engineer @ Spotify_  
-Head of Teaching.  
-Previously, Data Science Instructor.  
+Admissions AOR. 
+Data Science Instructor.  
 [LinkedIn](https://www.linkedin.com/in/maria-cristina-dominguez-3a09ab106/)
 ***
 #### Minh Hoang
