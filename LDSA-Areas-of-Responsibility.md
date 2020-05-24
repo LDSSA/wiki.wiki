@@ -1,7 +1,6 @@
 # Areas of Responsibility
 
 The comprehensive list is:
-
 - Ops
 - Marketing
 - Teaching
@@ -44,6 +43,8 @@ their area get done. NOT NECESSARILY PERFORMING THE TASKS THEMSELVES! Although t
 enabler will execute many tasks that are in their area, you can and should delegate tasks
 by assigning people and due dates to the tasks located in your area's trello board.
 
+You can see who the primary enabler is on the [Member directory](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
+
 ### Trello board
 
 Each area gets a single Trello board. The Primary Enabler is the one that sets the rules for
@@ -58,7 +59,7 @@ Any updates to tasks should be done in the form of a comment on the task.
 This is where you have any discussions that are short-lived or quick questions. The Area's Trello
 board should be hooked up with a Slack channel so that card movement also goes into it.
 
-## Here they are!
+# Areas of Responsibility (long form description)
 
 Each of the following is an area of responsibility, their primary enabler, and a brief description
 of the kinds of tasks that fall under each one.
