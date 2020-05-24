@@ -26,7 +26,7 @@ In terms of time commitment, the weekly workload of the Academy is about 10h/wee
 This year, the Academy will be remote, which means that you can participate from anywhere in the world. However, students are required to be online during all the events (bootcamp and hackathons), and these events will take place in Lisbon/London Time.
 So, if you're joining us from a country with a very different timezone, make sure that you're really available considering these timezone differences.
 
-We assume integrity in all of our students so we won't expend any resources attempting to disrupt or detect cheating. Instead, when you start the application process, we'll ask you to agree with the following:
+We assume integrity in all of our students so we won't expend any resources attempting to disrupt or detect cheating. Instead, you should only start the application process, if you agree with the following:
 
 - I am willing to dedicate a minimum of 5 hours per week to the academy.
 - I understand that to get the most out of the experience, I should spend  an average of 10 hours per week on the Academy.
