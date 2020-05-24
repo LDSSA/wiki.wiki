@@ -10,7 +10,7 @@
 ## Staff
 
 ### Organizational structure
-
+(first person listed in each AOR is the primary enabler) 
 | Area of Responsibility | People |
 |-|-|
 |[Organization Admin](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#organization-admin)|[Sam Hopkins](#sam-hopkins)|
