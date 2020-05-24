@@ -18,8 +18,6 @@ You may not share your assignment solutions with anyone else unless explicitly p
 
 You may not engage in any other activities that will dishonestly improve your results or dishonestly improve or damage the results of others. 
 
-Students found (even retroactively) to have cheated will be expelled. 
-
 ### No one shall provide answers to assignments, unless they have been officially provided 
 When students are stuck on an assignment, they can (and should!) reach out to other students and mentors for help. The code of conduct is to answer such requests with hints. These can be, for instance, a link to some documentation, or a reference of what the logic should be, and (if nothing else works) pseudo code with the sequence to follow.
 
@@ -31,8 +29,6 @@ Posting code answers online will be considered a breach of the code of conduct t
 The Lisbon Data Science Academy is dedicated to providing a harassment-free conference experience for everyone, regardless of gender, sexual orientation, gender identity and expression, disability, physical appearance, body size, race, or religion. We do not tolerate harassment by participants or staff in any form.
 
 All communication should be appropriate for a professional audience including people of many different backgrounds. Sexual language and imagery is not appropriate. Be kind to others. Do not insult or put down other attendees. Behave professionally. Remember that harassment and sexist, racist, or exclusionary jokes are not appropriate for the Academy. 
-
-Depending on the severity of the offense, it may result in a warning or an expulsion. Repeat offenses will result in expulsion, even if they are multiple mild offenses. 
 
 ### Be respectful and follow professional conduct
 
@@ -54,7 +50,6 @@ The Academy is, as part of its principles, a zero-plastic and environmentally fr
 
 That means, among other things, that you are expected not to bring discardable plastics (e.g. PET bottles) into the Academy lectures, and will be expected to (whenever possible) recycle your waste. 
 
-Students or staff found disregarding this policy will be given a warning. 
 
 ### Epilogue 
 The code of conduct is strict, and goes way beyond what many organizations expect. Please understand that by accepting it, you are agreeing that you will be bound by it. Violations of these this code of conduct is grounds for dismissal from the academy without refund. 
