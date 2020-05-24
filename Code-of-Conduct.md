@@ -38,7 +38,7 @@ To be professional means:
 
 - *Be objective.* Not liking something is not a reason to request an adjustment or any other kind of change. Usually when you don't like something it is because, somewhere at its core, it is unfair. If it is actually unfair, you can usually find a nice and clean way to explain why it is unfair and this is what should be done without exceptions.
 
-- *Be respectful.* Personal insults or emotion-driven accusations do nothing to help resolve conflicts. It's amazing how much of a difference it makes to say something like "I'm not sure if this is being done the best way possible, can we talk about it?" rather than "This is so stupid and messed up!". Sarcasm, comments with the intent of humiliating and and personal comments will not be tolerated, and have lead to warnings and subsequent expulsions in the past. 
+- *Be respectful.* Personal insults or emotion-driven accusations do nothing to help resolve conflicts. It's amazing how much of a difference it makes to say something like "I'm not sure if this is being done the best way possible, can we talk about it?" rather than "This is so stupid and messed up!". Sarcasm, comments with the intent of humiliating or personal comments will not be tolerated, and have lead to warnings and subsequent expulsions in the past. 
 
 - *Be constructive.* It's incredibly easy to find problems. It's much more difficult to suggest solutions but this is where progress comes from. Saying something like "I think that there's an issue with `X` and there's a potential solution in `Y` - what does everyone think?" rather than "`X` is stupid". 
 
