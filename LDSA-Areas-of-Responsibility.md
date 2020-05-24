@@ -59,13 +59,13 @@ Any updates to tasks should be done in the form of a comment on the task.
 This is where you have any discussions that are short-lived or quick questions. The Area's Trello
 board should be hooked up with a Slack channel so that card movement also goes into it.
 
-# Areas of Responsibility (long form description)
+--------
+## Areas of Responsibility in detail
 
-Each of the following is an area of responsibility, their primary enabler, and a brief description
-of the kinds of tasks that fall under each one.
+Each of the following is an area of responsibility with a brief description of the kinds of tasks. 
 
-### Ops
-
+### Ops 
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 We hold 6 events per batch in which we need wifi, food, outlets, desks, chairs, and good ambiance coordinated
 for each one of the. The most intensive event is the 3-day bootcamp in which we hold 3 10-hour days that provide
 breakfast and lunch per day. The rest of the events are single-day 10 hour hackathons that have similar
@@ -84,18 +84,18 @@ effort is concentrated at the beginning of the batch with the bootcamp.
 - Communicating with hackathon and bootcamp hosts to ensure delivery of things like food and internet connection are present.
 
 ### Curriculum Development
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - Define what concepts should be taught
 - Define the order in which these concepts should be taught
 
 ### Student Success
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - Ensuring that students have a path to success
 - Gathering feedback from students
 - Making sure students have a voice and can be heard
 
 ### Community
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 Why do we need one?
 - Academy’s mission is about building and maintaining a community. We have the teaching and learning part on the right track, what needs to be done now is to work on the community part which is now the #1 priority of the academy.
 - As of yet, we have not developed our community the way that we would like so it is key to improve upon this.
@@ -118,64 +118,60 @@ Activities
 - The low-level details about what you will be doing we don’t know yet. We will need to and would very much like to work with you to define exactly what needs to be done on a day-to-day basis.
 
 ### Communications
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - Answer or route questions that come in on open channels (info@, fb messenger, etc)
 - Work on communication strategies (need to be defined what this means)
 - Maintain the unbounce page
 
 ### Teaching
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - Ensure that instructional material is owned and delivered. This includes assigning LUs to
   instructors and making sure that they get done on schedule.
 - Ensuring that guest instructors clearly understand what is
   expected of them and make realistic commitments.
 
 ### Dev-Ops
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - Ensuring that students can set up their machines
 - Ensuring auto-grading infrastructure availability
 - Hosting and running the hackathons
 
 ### Finance
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - TODO
 
 ### Marketing
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - Ensure that visibility and credibility of the academy is communicated
 - Identify target audiences
 - Set and execute communication strategies for audiences
 
 ### Organization Admin
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 - Ensure that big organization-critical tasks are done
 - This includes writing job descriptions, getting bank account, strategies are written
 
 ### Partnerships
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 The Partnerships team should ensure that any relationship that we have with other companies or organizations stay healthy and are in line with the charter. You must also ensure that expectations for both organizations are in line and that it is a worthwhile experience. 
 
 Some specific tasks in this are are:
-
 - When we are contacted by outside organizations, they receive a polite, warm, and professional greeting.
 - Any time that an existing member wants to propose a partnership with an outside organization, you will take over the process or help guide them through it should they prefer to stay as the primary contact.
 - After sponsored events, following up with the sponsor and make sure that their expectations were and continue to be met.
 
 ### Quality Assurance
-
+[Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)
 The core product of the Starters Academy is the educational material. Unexpected issues such as bugs in the code
 or an exercise that is unclear and is likely to cause lots of confusion cause significant problems because of the number of people involved. In past academies, we have lost many man-hours fixing learning units after they have been released to the students.
 
 This area of responsibility is to ensure that no obvious mistakes make it into any learning material that is delivered to students. Less obvious things such as subtle mistakes in spelling or grammar or maybe even a contradiction of an earlier learning unit should be looked for but are not nearly as important to catch as bugs or totally incorrect questions.
 
 Some specific tasks are:
-
 - Making sure that notebooks run before they are released to the students
 - Making sure that a notebook accepts the correct answers
 - Doing one final reading of any material before it is released to find obvious issues
 
-
-## Final Notes
-
-If you have issues deciding where a task should go, feel free to contact Sam directly! It is
-his responsibility to make sure that everyone is happily contributing :-)
+# Final Notes
+If you have issues deciding where a task should go, feel free to contact the [primary enabler of organization admin](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure) directly! It is
+that person's responsibility to make sure that everyone is happily contributing :-)
