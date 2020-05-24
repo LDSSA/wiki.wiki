@@ -65,12 +65,6 @@ of the kinds of tasks that fall under each one.
 
 ### Ops
 
-#### Primary Enabler
-
-Angie
-
-#### Primary Responsibilities
-
 We hold 6 events per batch in which we need wifi, food, outlets, desks, chairs, and good ambiance coordinated
 for each one of the. The most intensive event is the 3-day bootcamp in which we hold 3 10-hour days that provide
 breakfast and lunch per day. The rest of the events are single-day 10 hour hackathons that have similar
@@ -90,33 +84,16 @@ effort is concentrated at the beginning of the batch with the bootcamp.
 
 ### Curriculum Development
 
-#### Primary Enabler
-João Ascencão
-
-#### Primary Responsibilities
-
 - Define what concepts should be taught
 - Define the order in which these concepts should be taught
 
 ### Student Success
-
-#### Primary Enabler
-
-Catarina Freitas
-
-#### Primary Responsibilities
 
 - Ensuring that students have a path to success
 - Gathering feedback from students
 - Making sure students have a voice and can be heard
 
 ### Community
-
-#### Primary Enabler
-
-Surabhi
-
-#### Primary Responsibilities
 
 Why do we need one?
 - Academy’s mission is about building and maintaining a community. We have the teaching and learning part on the right track, what needs to be done now is to work on the community part which is now the #1 priority of the academy.
@@ -141,23 +118,11 @@ Activities
 
 ### Communications
 
-#### Primary Enabler
-
-Sam
-
-#### Primary Responsibilities
-
 - Answer or route questions that come in on open channels (info@, fb messenger, etc)
 - Work on communication strategies (need to be defined what this means)
 - Maintain the unbounce page
 
 ### Teaching
-
-#### Primary Enabler
-
-Catarina Cruz Silva
-
-#### Primary Responsibilities
 
 - Ensure that instructional material is owned and delivered. This includes assigning LUs to
   instructors and making sure that they get done on schedule.
@@ -166,33 +131,15 @@ Catarina Cruz Silva
 
 ### Dev-Ops
 
-#### Primary Enabler
-
-Hugo Castilho
-
-#### Primary Responsibilities
-
 - Ensuring that students can set up their machines
 - Ensuring auto-grading infrastructure availability
 - Hosting and running the hackathons
 
 ### Finance
 
-#### Primary Enabler
-
-Manuel Costa Reis
-
-#### Primary Responsibilities
-
 - TODO
 
 ### Marketing
-
-#### Primary Enabler
-
-Carol Martins
-
-#### Primary Responsibilities
 
 - Ensure that visibility and credibility of the academy is communicated
 - Identify target audiences
@@ -200,22 +147,10 @@ Carol Martins
 
 ### Organization Admin
 
-#### Primary Enabler
-
-Sam Hopkins
-
-#### Primary Responsibilities
-
 - Ensure that big organization-critical tasks are done
 - This includes writing job descriptions, getting bank account, strategies are written
 
 ### Partnerships
-
-#### Primary Enabler
-
-Ivo Bernardo
-
-#### Primary Responsibilities
 
 The Partnerships team should ensure that any relationship that we have with other companies or organizations stay healthy and are in line with the charter. You must also ensure that expectations for both organizations are in line and that it is a worthwhile experience. 
 
@@ -226,12 +161,6 @@ Some specific tasks in this are are:
 - After sponsored events, following up with the sponsor and make sure that their expectations were and continue to be met.
 
 ### Quality Assurance
-
-#### Primary Enabler
-
-Filipa Rodrigues
-
-#### Primary Responsibilities
 
 The core product of the Starters Academy is the educational material. Unexpected issues such as bugs in the code
 or an exercise that is unclear and is likely to cause lots of confusion cause significant problems because of the number of people involved. In past academies, we have lost many man-hours fixing learning units after they have been released to the students.
