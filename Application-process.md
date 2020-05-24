@@ -50,7 +50,7 @@ The coding test should take less than 3 hours to complete. You can do the test a
 
 The Leaning Units about pandas will have two parts: learning and exercises. In the learning part, you'll learn new concepts. In the exercises, we'll evaluate if you understood these new concepts. Only the exercises need to be submitted and will be graded. There are no time constraints for the Learning Units: you can start them at any time after 2020-06-01 and you can make pauses while working on them, as long as you submit them before 2020-06-14.
 
-The date when you submit the coding test and the Learning Units don't have any influence on the selection process, as long as it's before 2020-06-14. Finishing earlier doesn't give you any advantage, so take your time!
+The dates when you submit the coding test and the Learning Units don't have any influence on the selection process, as long as it's before 2020-06-14. Finishing earlier doesn't give you any advantage, so take your time!
 
 These are the main topics that will be evaluated on the coding test:
 - Programming in Python
