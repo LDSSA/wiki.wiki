@@ -17,7 +17,6 @@ For applicants
 For students 
 - [BLU office hours](https://github.com/LDSSA/wiki/wiki/BLU-Office-Hours)
 - [Data Science Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course)
-- [Late Hackathon Policy](https://github.com/LDSSA/wiki/wiki/Late-hackathon-policy)
 
 Org
 - [Areas of responsibility](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)
