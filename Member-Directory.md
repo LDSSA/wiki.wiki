@@ -15,7 +15,7 @@
 |-|-|
 |[Organization Admin](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#organization-admin)|[Sam Hopkins](#sam-hopkins)|
 |[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
-|[Teaching](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#teaching)| [Maria Dominguez (Chi)](#maria-domingues-chi) |
+|[Teaching](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#teaching)| [Catarina Cruz Silva](#catarina-cruz-silva) |
 |[Operations](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#ops)| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
 |[Communications](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#communications)|[Sam Hopkins](#sam-hopkins)|
 |[Marketing](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#marketing)| [Carol Martins](#carol-martins) <br> [José Medeiros](#jos%C3%A9-medeiros)|
@@ -56,6 +56,12 @@ _Data Scientist @ Marionete_
 Primary enabler of Student Success and part of the Community team.  
 Alumni from 2018.  
 [LinkedIn](https://www.linkedin.com/in/catarinacfreitas/)
+***
+#### Catarina Cruz Silva
+_Research Engineer @ Unbabel_  
+Head of Teaching.
+Data Science Instructor.  
+[LinkedIn](https://www.linkedin.com/in/catarinacsilva/)
 ***
 #### Francisco Fonseca
 _Data Scientist @ Feedzai_  
