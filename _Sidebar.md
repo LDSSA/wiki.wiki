@@ -26,7 +26,6 @@ For teachers
 - [Buddy system](https://github.com/LDSSA/wiki/wiki/Buddy-System)
 - [Capstone grading guidelines](https://github.com/LDSSA/wiki/wiki/Capstone-Grading-Guidelines)
 - [Creating hackathon teams](https://github.com/LDSSA/wiki/wiki/Creating-Hackathon-Teams)
-- [Finishing the BLUs SLUs](https://github.com/LDSSA/wiki/wiki/Finishing-the-BLUs-SLUs)
 - [Hackathon leaderboard](https://github.com/LDSSA/wiki/wiki/Hackathon-Leaderboard)
 - [How to build learning units](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units)
 - [How to review learning units](https://github.com/LDSSA/wiki/wiki/How-to-review-learning-units)
