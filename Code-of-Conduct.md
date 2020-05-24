@@ -52,4 +52,6 @@ That means, among other things, that you are expected not to bring discardable p
 
 
 ### Epilogue 
-The code of conduct is strict, and goes way beyond what many organizations expect. Please understand that by accepting it, you are agreeing that you will be bound by it. Violations of these this code of conduct is grounds for dismissal from the academy without refund. 
+The code of conduct is strict, and goes way beyond what many organizations expect. Please understand that by accepting it, you are agreeing that you will be bound by it. 
+
+If you are found to have violated this code of conduct, you may receive a warnings or an expulsion order, depending on the severity, and the interpretation of the disciplinary committee is final. 
