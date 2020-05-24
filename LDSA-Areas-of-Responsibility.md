@@ -155,7 +155,7 @@ Sam
 
 #### Primary Enabler
 
-Maria Domingues (Chi)
+Catarina Cruz Silva
 
 #### Primary Responsibilities
 
