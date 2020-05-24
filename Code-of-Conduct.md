@@ -34,7 +34,7 @@ All communication should be appropriate for a professional audience including pe
 
 Depending on the severity of the offense, it may result in a warning or an expulsion. Repeat offenses will result in expulsion, even if they are multiple mild offenses. 
 
-### Respectful and Professional Conduct
+### Be respectful and follow professional conduct
 
 The academy is a community of professionals and every single member is expected to behave like one. To be professional means that everyone is treated with respect in both letter and spirit. This is especially important during stressful or difficult times in order to prevent disagreements from descending into anything resembling insulting or personal. 
 
@@ -48,7 +48,7 @@ To be professional means:
 
 Repeated violations of these guidelines are grounds for dismissal from the academy without refund. More important than any amount of technical ability is being respectful and professional toward your fellow human beings.
 
-### Environmental policy 
+### Follow the Academy's environmental policy 
 
 The Academy is, as part of its principles, a zero-plastic and environmentally friendly organization. That is why you will find senior data scientists serving you expressos to avoid using capsules. As a student you will be expected to follow the same high environmental standards, which are tighter than those demanded by law. 
 
