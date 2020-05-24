@@ -59,7 +59,7 @@ Alumni from 2018.
 ***
 #### Catarina Cruz Silva
 _Research Engineer @ Unbabel_  
-Head of Teaching.
+Head of Teaching.  
 Data Science Instructor.  
 [LinkedIn](https://www.linkedin.com/in/catarinacsilva/)
 ***
@@ -105,7 +105,7 @@ Alumni from 2018.
 ***
 #### Maria Dominguez (Chi)
 _Research Engineer @ Spotify_  
-Admissions AOR. 
+Admissions AOR.  
 Data Science Instructor.  
 [LinkedIn](https://www.linkedin.com/in/maria-cristina-dominguez-3a09ab106/)
 ***
