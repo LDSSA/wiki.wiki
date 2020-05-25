@@ -91,3 +91,10 @@ The application process will be exactly the same as the one described above, exc
 - During the payment period, we'll schedule a video call with you to learn more about you and why you need the scholarship. In this call, you should bring us proof that you're unemployed / have low income. After the call, and in case the scholarship is granted, you'll have to pay the 20€ fee and the application will be approved.
 
 In case we don't fill up all the scholarship seats, we'll select non-scholarship candidates in order to have 100 students on this batch of the Starters Academy.
+
+
+***
+
+
+_This is admissions process that will be followed in order to select the students for batch4 of the Lisbon Data Science Starters Academy._
+_However, we reserve the right to make changes to this process in case of unforeseen events that harm our Academy’s diversity._
