@@ -105,6 +105,7 @@ What will you do?
 - Managing the internal communication channels
 - Providing adequate gifs
 - Be sufficiently engaged with the community to have an insiders view
+- Create and manage the student slack
 - Tell us anything else that should be on this list
 What are the rewards?
 - Access to the data scientists in Lisbon
