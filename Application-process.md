@@ -97,4 +97,5 @@ In case we don't fill up all the scholarship seats, we'll select non-scholarship
 
 
 _This is admissions process that will be followed in order to select the students for batch4 of the Lisbon Data Science Starters Academy._
+
 _However, we reserve the right to make changes to this process in case of unforeseen events that harm our Academy’s diversity._
