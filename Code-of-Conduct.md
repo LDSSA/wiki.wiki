@@ -9,7 +9,7 @@ We believe that for a community centered on education to thrive, there must be a
 
 This code of conduct aims to clarify the expectation. It is both binding and enforced, meaning that anyone can be expelled for breaches of the code of conduct. It explains what the expected behavior is, rather than attempting to list all unacceptable behaviors. Students and all Staff are expected to follow the LDSA Code of Conduct, in letter and in spirit. 
 
-Enforcement is done by a [disciplinary commission](https://github.com/LDSSA/wiki/wiki/Disciplinary-action#disciplinary-commission), which has the power to issue warnings, or expulsion orders. Multiple warnings may result in expulsion, even if none of the warnings themselves would have been sufficient. In situations where there is ambiguity, this commission has final word. Students who have previously been expelled from any activity of the Academy will be denied access to future activities, and will not (where relevant) be issued any refunds. 
+Enforcement is done by a [disciplinary commission](https://github.com/LDSSA/wiki/wiki/Disciplinary-action#disciplinary-commission), which has the power to issue warnings, or expulsion orders. Multiple warnings may result in expulsion, even if none of the warnings themselves would have been sufficient. In situations where there is ambiguity, this commission has final word. Students who are expelled from any activity of the Academy will be denied access to future activities, and will not (where relevant) be issued any refunds. 
 
 ### Academic integrity is expected of everyone 
 Your answers to assignments must be your own work (except for assignments that explicitly permit collaboration).
