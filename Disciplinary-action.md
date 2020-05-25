@@ -16,7 +16,7 @@ All expulsions require a resolution, and some may require a prior warning, depen
 A resolution is a final verdict by the disciplinary commission. For there to be a resolution, the following steps must be taken: 
 1. A document is compiled with the reasons why the student/staff should be given disciplinary action. 
 1. The document is presented via email to the student/staff. At this stage the document is considered closed, and may not be altered a posteriori, unless new evidence surfaces which was not available at the time that the accusation was presented.
-1. The defending part is allowed to respond, via email, to the accusations. This response happens only once, unless there are requests for clarification.
+1. The defending part is allowed to respond, via email, to the accusations. This response happens only once, unless the disciplinary commission requests further clarification.
 1. The disciplinary commission reviews both the evidence and the defense, and comes to a conclusion. 
 1. There must be a 4/5th majority for disciplinary action.
 1. The defending party is communicated the results over email. 
