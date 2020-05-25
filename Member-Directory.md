@@ -25,7 +25,8 @@
 |[Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#dev-ops)|[Hugo Castilho](#hugo-castilho)<br> [Nuno Brás](#nuno-br%C3%A1s) <br>[Sofia Cardita](#sofia-cardita)|
 |[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|[Gabo](#gabo)|
 |[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|Manuel Costa Reis|
-|Python Prep Course| [Minh](#minh)|
+|Prep Course| [Minh](#minh)|
+|Admissions| [Chi](#maria-dominguez)|
 |Instructors| [André Pedrosa](#andr%C3%A9-pedrosa) <br> [Hugo Ferreira](#hugo-ferreira) <br> [Simon Esprit](#simon-esprit)|
 
 
