@@ -88,4 +88,6 @@ These scholarships will have a 20€ fee, instead of our regular pricing.
 
 The application process will be exactly the same as the one described above, except that:
 - At the beginning of the application process, we'll ask if you need a scholarship. If you do, you'll start your application in the scholarship mode, and **you won't be able to change this afterwards**.
-- During the payment period, we'll schedule a video call with you to learn more about you and why you need the scholarship. In this call, you should bring us proof that you're unemployed / have low income. After the call, and in case the scholarship is granted, you'll have to pay the 20€ fee and the application will be approved. 
+- During the payment period, we'll schedule a video call with you to learn more about you and why you need the scholarship. In this call, you should bring us proof that you're unemployed / have low income. After the call, and in case the scholarship is granted, you'll have to pay the 20€ fee and the application will be approved.
+
+In case we don't fill up all the scholarship seats, we'll select non-scholarship candidates in order to have 100 students on this batch of the Starters Academy.
