@@ -1,18 +1,18 @@
 # Areas of Responsibility
 
 The comprehensive list is:
-- Ops
-- Marketing
-- Teaching
-- Student Success
-- Community
-- Communications
-- Finance
-- Dev-Ops
-- Organizational Admin
-- Curriculum Development
-- Partnerships
-- Quality Assurance
+- [Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#ops)
+- [Marketing](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#marketing)
+- [Teaching](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#teaching)
+- [Student Success](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#student-success)
+- [Community](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#community)
+- [Communications](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#communications)
+- [Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#finance)
+- [Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#dev-ops)
+- [Organizational Admin](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#organization-admin)
+- [Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#curriculum-development)
+- [Partnerships](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#partnerships)
+- [Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#quality-assurance)
 
 The purpose of defining Areas of Responsibility is so that when a task needs to get done
 
