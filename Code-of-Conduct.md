@@ -11,26 +11,26 @@ This code of conduct aims to clarify the expectation. It is both binding and enf
 
 Enforcement is done by a [disciplinary commission](https://github.com/LDSSA/wiki/wiki/Disciplinary-action#disciplinary-commission), which has the power to issue warnings, or expulsion orders. Multiple warnings may result in expulsion, even if none of the warnings themselves would have been sufficient. In situations where there is ambiguity, this commission has final word. Students who are expelled from any activity of the Academy will be denied access to future activities, and will not (where relevant) be issued any refunds. 
 
-### Academic integrity is expected of everyone 
+### 1. Academic integrity is expected of everyone 
 Your answers to assignments must be your own work (except for assignments that explicitly permit collaboration).
 
 You may not share your assignment solutions with anyone else unless explicitly permitted by the instructor. This includes anything written by you, as well as any official solutions provided by the course staff. Plagiarism (copying words, ideas, or any other materials from another source without giving credit) is unacceptable.
 
 You may not engage in any other activities that will dishonestly improve your results or dishonestly improve or damage the results of others. 
 
-### No one shall provide answers to assignments, unless they have been officially provided 
+### 2. No one shall provide answers to assignments, unless they have been officially provided 
 When students are stuck on an assignment, they can (and should!) reach out to other students and mentors for help. The code of conduct is to answer such requests with hints. These can be, for instance, a link to some documentation, or a reference of what the logic should be, and (if nothing else works) pseudo code with the sequence to follow.
 
 Please **do not share the code solutions**, as it is important that students manage to get the answers themselves so that the logic "sinks in" on their own merits. Having answers posted on slack channels, GitHub issues etc makes the temptation to look up the answer too great. 
 
 Posting code answers online will be considered a breach of the code of conduct that will result in a warning. Repeated and intentional postings of answers can result in eventual suspension of the offending student, mentor or instructor. When in doubt, ask a mentor for advice on whether something is a hint or if infringes the code of conduct.  
 
-### No discrimination, harassment or bullying 
+### 3. No discrimination, harassment or bullying 
 The Lisbon Data Science Academy is dedicated to providing a harassment-free conference experience for everyone, regardless of gender, sexual orientation, gender identity and expression, disability, physical appearance, body size, race, or religion. We do not tolerate harassment by participants or staff in any form.
 
 All communication should be appropriate for a professional audience including people of many different backgrounds. Sexual language and imagery is not appropriate. Be kind to others. Do not insult or put down other attendees. Behave professionally. Remember that harassment and sexist, racist, or exclusionary jokes are not appropriate for the Academy. 
 
-### Be respectful and follow professional conduct
+### 4. Be respectful and follow professional conduct
 
 The academy is a community of professionals and every single member is expected to behave like one. To be professional means that everyone is treated with respect in both letter and spirit. This is especially important during stressful or difficult times in order to prevent disagreements from descending into anything resembling insulting or personal. 
 
@@ -44,7 +44,7 @@ To be professional means:
 
 More important than any amount of technical ability is being respectful and professional toward your fellow human beings. 
 
-### Follow the Academy's environmental policy 
+### 5. Follow the Academy's environmental policy 
 
 The Academy is, as part of its principles, a zero-plastic and environmentally friendly organization. That is why you will find senior data scientists serving you expressos to avoid using capsules. As a student you will be expected to follow the same high environmental standards, which are tighter than those demanded by law. 
 
