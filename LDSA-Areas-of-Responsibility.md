@@ -28,7 +28,7 @@ number of ambiguous steps as possible.
 ## What exactly is an Area of Responsibility?
 
 An Area of Responsibility corresponds to a type of job that needs to be done in order
-for LDSA to achieve it's mission. This kind of organization design is obviously not
+for LDSA to achieve its mission. This kind of organization design is obviously not
 an exact science and there will always be tasks that don't clearly fall into one
 Area. But we need to have a starting point and this is it!
 
