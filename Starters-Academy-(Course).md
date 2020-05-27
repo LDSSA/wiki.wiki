@@ -85,6 +85,10 @@ The Starters Academy lasts approximately 30 weeks of part-time work over the cou
 The curriculum can be referenced via the [curriculum-development repo](https://github.com/LDSSA/curriculum-development).
 
 
+### Time commitment
+You should be prepared to spend a recommended *10 hours per week* on the course and an absolute minimum of *5 hours per week* in case you are having a busy week.
+
+
 ### Bootcamp days 
 The _Bootcamp_ is a 3-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 18th (Saturday) and 19th (Sunday). The first hackathon is two weeks after the bootcamp, and will be held on August 2nd (Sunday).
 
@@ -141,10 +145,6 @@ In order to participate in an hackathon, the student must have completed all the
 
 ### Capstone
 The _Capstone_ is the final project, where students will put everything they've learned together. The _Capstone_ must be completed individually.
-
-
-### Time commitment
-You should be prepared to spend a recommended *10 hours per week* on the course and an absolute minimum of *5 hours per week* in case you are having a busy week.
 
 
 ## Final Certificate
