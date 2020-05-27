@@ -13,12 +13,12 @@ The master schedule google calendar is [here](https://calendar.google.com/calend
 The high level schedule is as follows:
 
 - June: Prep Work and admissions
-- July bootcamp and Hackathon #1
-- August: Specialization #1
-- September: Specialization #2
-- October: Specialization #3
-- November: Specialization #4
-- December: Specialization #5
+- July: Specialization #1 - Bootcamp and Hackathon #1
+- August: Specialization #2
+- September: Specialization #3
+- October: Specialization #4
+- November: Specialization #5
+- December: Specialization #6
 - January & February: Capstone
     - Note that during the second half of December we won't have any deadlines but the material will be available to you in case you'd like to use the time to get ahead on things in preparation for the deadlines in January.
 
@@ -28,8 +28,8 @@ Even though this is a remote edition, we expect everyone to be virtually present
 
 #### Saturday (July 18th)
 
-- 8h30 - session open for students to join
-- 8h45 - welcome, kickoff, meet the team- Sam Hopkins
+- 8h30 - Session open for students to join
+- 8h45 - Welcome, kickoff, meet the team- Sam Hopkins
 - 9h00 - SLU04 - Basic Stats with Pandas
 - 10h00 - SLU05 - Covariance and Correlation
 - 11h00 - Coffee break
@@ -46,7 +46,7 @@ Even though this is a remote edition, we expect everyone to be virtually present
 - 20h00 - Remote Networking and Beers
 
 #### Sunday (July 19th)
-- 8h30 - session open for students to join
+- 8h30 - Session open for students to join
 - 9h00 - SLU12 - Support Vector Machines 
 - 10h00 - SLU13 - Tree-Based Models
 - 11h00 - Coffee break
@@ -62,8 +62,8 @@ Even though this is a remote edition, we expect everyone to be virtually present
 - 19h00 - Closing Remarks
 - 20h00 - Remote Networking and Beers
 
-#### Sunday (August 2nd)
-- 8h30 - session open for students to join
+#### Sunday (August 2nd) - Hackathon #1
+- 8h30 - Session open for students to join
 - 9h00 - Hackathon Prompt, Team Assignment
 - 9h30 - Start hacking!
 - 12h30 - Lunch time
@@ -75,64 +75,83 @@ Even though this is a remote edition, we expect everyone to be virtually present
 - 18h20 - Instructor's Presentation
 - 18h30 - Winners Announced
 - 18h45 - Closing Remarks
-- 20h00 - Building Closed / Remote Party Elsewhere
+- 20h00 - Remote Networking and Beers
 
 
 
 ## Structure 
-The Starters Academy lasts approximately 21 weeks of part-time work over the course of 7 months. Of that time, there are 8 days where we request of you to be virtually present (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quit your primary responsibility to take part in this course.*
+The Starters Academy lasts approximately 30 weeks of part-time work over the course of 8 months. Of that time, there are 8 days where we request of you to be virtually present (usually on Sundays), and the rest is done remote via GitHub, Slack and the Academy's grading and submission system. *You do not need to quit your primary responsibility to take part in this course.*
 
 The curriculum can be referenced via the [curriculum-development repo](https://github.com/LDSSA/curriculum-development).
 
-## Time commitment
-
-You should be prepared to spend a recommended *10 hours per week* on the course and an absolute minimum of *5 hours per week* in case you are having a busy week.
 
 ### Bootcamp days 
+The _Bootcamp_ is a 3-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 18th (Saturday) and 19th (Sunday). The first hackathon is two weeks after the bootcamp, and will be held on August 2nd (Sunday).
 
-The _Bootcamp_ is a 2-day event that kicks off each Academy over the course of two weekends. The first two days will be on July 18th (Saturday) and 19th (Sunday). The first hackathon is about two weeks after the bootcamp, and will be held on August 2nd (Sunday). In past editions we held the bootcamp event over a long 3-day weekend, or divided part of the bootcamp into the first hackathon. However, for this edition we don't have a holiday weekend at the beginning of July and, most importantly, we think it will make for a better learning experience, with a slightly reduced work load. Last year, despite everyone working very hard, a lot of people struggled to finish the bootcamp assignments in the first weekend so this time around we are giving people about two weeks to work on it at home before the first hackathon.
+During the _Bootcamp_ the students and teachers will participate virtually in a series of presentation and exercises, about 10 hours per day, and the students will go through 16 _Learning Units_. The _Bootcamp_ ends with the first _Hackathon_.
 
-During the _Bootcamp_ the students and teachers will participate virtually in a series of presentation and exercises, about 10 hours per day, and the students will go through their first 19 _Learning Units_. The _Bootcamp_ ends with the first _Hackathon_. 
+**If you miss the Bootcamp or Hackathon #1, you won't be allowed to participate in any other Starters Academy activities.**
 
 ### Learning Units 
-_Learning Units_ are the backbone of the Academy coursework. They consist of 
-1. A guide or presentation
-2. A learning notebook, which explains the concepts in detail and shows how to solve the problems
-2. An example notebook, which summarizes the concepts so that it can be accessed quickly in the future
-3. An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises.
+_Learning Units_ (LUs) are the backbone of the Academy coursework.
+There are two types of LUs: Small Learning Units (SLUs) and Big Learning Units (BLUs).
 
-#### LU Types and Due Dates
+#### Small Learning Units (SLUs)
+SLUs are the LUs that we use during the Bootcamp. They consist of:
+1. A presentation
+1. A learning notebook, which explains the concepts in detail and shows how to solve the problems
+1. An example notebook, which summarizes the concepts so that it can be accessed quickly in the future
+1. An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises.
+We take about 1 hour to go through an SLU on the Bootcamp, but students will need to revisit them later, to review the contents and finish the exercises.
 
-There are two different types of Learning Units (LUs). The first are the Small Learning Units (SLUs) and the second are Big Learning Units (BLUs). All of the SLUs are due before Hackathon #1 and all of the BLUs are due before their respective Hackathon. For example, if there is a Data Wrangling hackathon is on August 25th, it means that all of the BLUs are due at 23h59 on August 24th.
-
-#### Late Policy
-
-There are no extensions for SLUs as they are considered part of the initial part of the course that must be completed on time in order to have a path to success for the remainder of the course.
-
-One specialization you may skip but are required to complete it before the end of the following month. For example, if you miss the August specialization, you must turn all BLUs in and complete the hackathon on your own before October 1st. 
+#### Big Learning Units (SLUs)
+BLUs are longer LUs that are used during the specializations. They consist of:
+1. 3 learning notebooks (usually), which explains the concepts in great detail and shows how to solve the problems
+1. An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises.
+Each specialization has 3 BLUs and it takes about 10 hours to go through the contents and solve the exercises.
+ 
 
 ### Hackathons 
-
 _Hackathons_ are longer and less structured exercises, always done in teams, in which the students must complete a relatively advanced project. Hackathons require the students to make use of the skills they learned in the _Learning Units_, but also to excel at teamwork and communication. Hackathons are graded both on the technical performance of the teams and on their presentation / communication. 
 
 Hackathons consist of: 
 1. A set of instructions 
-2. A submissions platform for students to submit their answers 
-3. A presentations stage, where each team must present their methodology 
-4. A leaderboard for students to know where they stand in the rankings
+1. A submissions platform for students to submit their answers 
+1. A presentations stage, where each team must present their methodology 
+1. A leaderboard for students to know where they stand in the rankings
 
-There are 6 total hackathons. You are required to be virtually present for at least 5 of them, and to deliver all 6. This is, if you need to "miss" one that's ok, but it should still be delivered within 1 month of the date. The first hackathon cannot be missed. 
+There are 6 hackathons in total.
+
 
 ### Specializations 
+Specializations are sets of _Learning Units_ and _Hackathons_, focusing on specific themes.
 
-Specializations are sets of _Learning Units_ and _Hackathons_. After the _Bootcamp_, students must complete all 5 Specializations to graduate. 
+The first specialization consists of:
+- 3 SLUs that are covered during the admissions process (see [here](https://github.com/LDSSA/wiki/wiki/Application-process#admission-tests))
+- 16 SLUs that are covered during the Bootcamp
+- Hackathon #1 about Binary Classification
 
-### Capstone  
+The remaining 5 specializations consists of:
+- 3 BLUs
+- An hackathon
 
-The _Capstone_ is the final _Specialization_. Unlike the others, the _Capstone_ must be completed individually, and requires a grade of at least 80% in order for the student to graduate.
+In order to participate in an hackathon, the student must have completed all the LUs for that specialization, with a minimum score of 80%.
 
-### Final Certificate
 
-In this edition, we will emit a certificate representing the degree of completion of the Academy. This will include exactly what was completed or left out by the student.
 
-This certificate replaces the previous graduation process.
+### Capstone
+The _Capstone_ is the final project, where students will put everything they've learned together. The _Capstone_ must be completed individually.
+
+
+### Time commitment
+You should be prepared to spend a recommended *10 hours per week* on the course and an absolute minimum of *5 hours per week* in case you are having a busy week.
+
+
+## Final Certificate
+
+We think that the most important thing you'll take our of the Academy will be the things you'll learn and the people you'll meet.
+
+But we recognize that a lot of people value a piece of paper stating that they've participated in something.
+So, in this edition, we will emit a Data Science Resume representing the student's degree of completion of the Academy.
+
+This resume will list all the Startes Academy's specializations, explain what it means to pass each specialization, and show the grades that you've achieved in each of them. If you miss a specialization, you'll score 0 (zero) on that specialization, and this will be shown in your resume. You'll only be issued a Data Science Resume in case you miss one or zero specializations. If you can't attend a specialization, you're allowed to deliver all the evaluation elements for that specialization (BLUs + hackathon) until the end of the following month, and it won't count as a missed specialization for the resume.
