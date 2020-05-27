@@ -10,7 +10,7 @@ All the main dates can be found [here](https://calendar.google.com/calendar/embe
 Please read the [Academy Guide](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)) carefully. If there are any questions left please feel free to [raise an issue](https://github.com/LDSSA/wiki/issues) or [contact us directly](http://www.lisbondatascience.org/#lp-pom-block-721).
 
 ### How do I apply? What are the prerequisites? 
-Oh, come on! Do you know how long it took me to write the [Application process](https://github.com/LDSSA/wiki/wiki/Application-process) and the [Prerequisites section](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#participatingas-a-student)? Minutes! Literally minutes, you understand?
+Here is the [Application process](https://github.com/LDSSA/wiki/wiki/Application-process) and the [Prerequisites section](https://github.com/LDSSA/wiki/wiki/Target-audience-and-Pre-requisites-for-the-Starters-Academy).
 
 ### Will I have any kind of teaching support, if I need, during the months following the Summer School Days?
 Definitely yes! This is one of the most strong things we want to build during the Academy experience: the community effect. We are working hard to make sure you have access to a community of colleagues, teachers and staff that will be there to help you in whatever ways it is possible for them. Even you will be able to help others! 
