@@ -154,4 +154,8 @@ We think that the most important thing you'll take our of the Academy will be th
 But we recognize that a lot of people value a piece of paper stating that they've participated in something.
 So, in this edition, we will emit a Data Science Resume representing the student's degree of completion of the Academy.
 
-This resume will list all the Starters Academy's specializations, explain what it means to pass each specialization, and show the grades that you've achieved in each of them. If you miss a specialization, you'll score 0 (zero) on that specialization, and this will be shown in your resume. You'll only be issued a Data Science Resume in case you miss one or zero specializations. If you can't attend a specialization, you're allowed to deliver all the evaluation elements for that specialization (BLUs + hackathon) until the end of the following month, and it won't count as a missed specialization for the resume. The capstone cannot be delivered later.
+This resume will list all the Starters Academy's specializations, explain what it means to pass each specialization, and show the grades that you've achieved in each of them. If you miss a specialization, you'll score 0 (zero) on that specialization, and this will be shown in your resume. 
+
+You'll only be issued a Data Science Resume in case you miss one or zero specializations. 
+ 
+The capstone, [Bootcamp days](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)#bootcamp-days) and Hackathon #1 cannot be missed or delivered late. If you can't attend one of the remaining specializations you're allowed to deliver all the evaluation elements for that specialization (BLUs + hackathon) until the end of the following month, and it won't count as a missed specialization for the resume.
