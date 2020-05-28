@@ -8,7 +8,8 @@ These tests aim to assert that students will be able to take full advantage of t
 
 In case we have more candidates passing the tests than the 50 available seats in the Academy, candidates will be selected at random, respecting all the [entrance restrictions](#entrance-type-restrictions) that we have in place.
 
-Applications will be managed through our Admissions Platform. [Subscribe](https://www.lisbondatascience.org/starters-academy/) to our newsletter to learn how to access the portal, when time comes.
+Applications will be managed through our Admissions Platform, that can be accessed [here](https://admissions.lisbondatascience.org/account/signup).
+
 
 ## Entrance type restrictions
 
