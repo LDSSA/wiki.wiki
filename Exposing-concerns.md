@@ -9,7 +9,7 @@ With that in mind, what should you do it you believe that someone is not respect
 ### What constitutes something worth reporting? 
 We know. This is uncomfortable. Let's separate two types of issues: 
 1. Personal - issues which are related to people's psychological safety, such as harassment, bullying, sexual harassment, or even general rudeness. We have a 0 tolerance policy towards these, and please, please, please report them if you see them, even if they aren't affecting you directly. Remember, someone who is being victim of harassment may not feel comfortable speaking out. There is nothing honorable about witnessing this and staying quiet. Saw something? Say something. Don't think twice about it.   
-1. Not personal - issues which don't affect people directly, such as a student sharing answers or a break of environmental policy are important, and knowing about them makes the academy better. We understand that you may not feel comfortable coming forward and that these don't feel as directly harmful as the "personal" category, but it is useful for us to know. Use your best judgement. 
+1. Not personal - issues which don't affect people directly, such as a student sharing answers or a break of environmental policy. These affect the Academy in a more systematic way, and knowing about them makes the academy better. We understand however that you may not feel comfortable coming forward and that these don't feel as directly harmful as the "personal" category. Use your best judgement. 
 
 ### How should you express a concern? 
 You have two mechanisms. 
