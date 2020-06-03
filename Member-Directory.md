@@ -88,8 +88,8 @@ Primary Enabler of Dev-Ops.
 [LinkedIn](https://www.linkedin.com/in/hpcastilho/)
 ***
 #### Miguel Dias
-_Data Scientist @ Bond Touch_
-Dev-Ops  
+_Data Scientist @ Bond Touch_   
+Dev-Ops.  
 [LinkedIn](https://www.linkedin.com/in/migueldias1212/)
 ***
 #### Hugo Ferreira
