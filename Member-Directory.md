@@ -26,6 +26,7 @@
 |[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|[Gabo](#gabo)|
 |[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|Manuel Costa Reis|
 |Prep Course| [Minh](#minh)|
+|Jobs| [Pedro Fonseca](#pedro-fonseca)|
 |Admissions| [Chi](#maria-dominguez)|
 |Instructors| [André Pedrosa](#andr%C3%A9-pedrosa) <br> [Hugo Ferreira](#hugo-ferreira) <br> [Simon Esprit](#simon-esprit)|
 
@@ -123,6 +124,13 @@ _Software Engineer @ Mercedes-Benz.io_
 Part of the Community team.  
 Alumni from 2018.  
 [LinkedIn](https://www.linkedin.com/in/pedroascensao/)
+***
+#### Pedro Fonseca
+_Staff Software Engineer @ Google_   
+Jobs AOR.  
+Data Science Instructor.  
+Prep Course Instructor.   
+[LinkedIn](https://www.linkedin.com/in/pedrogfonseca/)
 ***
 #### Sam Hopkins
 _Co-founder & Senior Data Scientist @ DareData Engineering_   
