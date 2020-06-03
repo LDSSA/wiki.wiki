@@ -22,7 +22,7 @@
 |[Partnerships](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#partnerships)| [Ivo Bernardo](#ivo-bernardo)|
 |[Student Success](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#student-success)| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
 |[Community](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#community)| [Surabhi](#surabhi) <br> [Pedro Ascensão](#pedro-ascens%C3%A3o) <br> [Catarina Freitas](#catarina-freitas) |
-|[Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#dev-ops)|[Hugo Castilho](#hugo-castilho)<br> [Nuno Brás](#nuno-br%C3%A1s) <br>[Sofia Cardita](#sofia-cardita)|
+|[Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#dev-ops)|[Hugo Castilho](#hugo-castilho)<br> [Miguel Dias](#miguel-dias)|
 |[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|[Gabo](#gabo)|
 |[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|Manuel Costa Reis|
 |Prep Course| [Minh](#minh)|
@@ -83,9 +83,14 @@ Alumni from 2018.
 [LinkedIn](https://www.linkedin.com/in/gaborsomogyi/)
 ***
 #### Hugo Castilho
-_Co-Founder & Software Developer @ Probe.ly_   
+_Co-Founder & Software Developer @ Probely_   
 Primary Enabler of Dev-Ops.  
 [LinkedIn](https://www.linkedin.com/in/hpcastilho/)
+***
+#### Miguel Dias
+Data Scientist @ Bond Touch
+Dev-Ops  
+[LinkedIn](https://www.linkedin.com/in/migueldias1212/)
 ***
 #### Hugo Ferreira
 _Data Scientist @ Feedzai_  
