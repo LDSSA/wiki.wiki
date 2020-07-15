@@ -2,7 +2,7 @@
 
 As everyone is aware, we are living through the biggest public health crisis in living memory. In the interest of safeguarding the instructors and students physical health, we are doing this batch 100% remote.
 
-In normal times, the course is 90% remote. Of the 10% of the time that we meet up, the bootcamp is the most important. It is where everyone spends a few days together and the community aspect of the LDSSA takes root. We think that this sense of community that you get from meeting people in person is what makes the difference between success and dropout for many students. Most online only courses have very high dropout rates. Our dropout rate is historically very low (~10%).
+In normal times, the course is 90% remote. Of the 10% of the time that we meet up, the bootcamp is the most important. It is where everyone spends a few days together and the community aspect of the LDSSA takes root. We think that this sense of community that you get from meeting people in person is what makes the difference between success and dropout for many students. Most online only courses have very high dropout rates (~90%). Our dropout rate is historically very low (~10%).
 
 So our challenge here is to find a way to maintain a sense of community while staying safe.
 
