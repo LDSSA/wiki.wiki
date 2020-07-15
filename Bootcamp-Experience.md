@@ -24,7 +24,7 @@ We will use google meet for the entire bootcamp. If this works we'll continue us
 
 ### The auditorium room
 
-The master room is the room from which all presentations will be given. This is the big room that everyone can enter when someone needs to speak to everyone else. All SLU presentations and all important announcements will be given from this room and only this room.
+The auditorium room is the room from which all presentations will be given. This is the big room that everyone can enter when someone needs to speak to everyone else. All SLU presentations and all important announcements will be given from this room and only this room.
 
 TODO: put link here
 
