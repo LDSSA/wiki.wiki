@@ -26,6 +26,8 @@ We will use google meet for the entire bootcamp. If this works we'll continue us
 
 The master room is the room from which all presentations will be given. This is the big room that everyone can enter when someone needs to speak to everyone else. All SLU presentations and all important announcements will be given from this room and only this room.
 
+TODO: put link here
+
 ### Side rooms
 
 Side rooms are specific to SLUs, BLUs, Hackathons, and even coffee breaks. On the google calendar, there are links for each of these. If you want to enter a side room, you can leave the auditorium and go into the side room. Easy-peasy. Just don't remember to go back to the auditorium before the next lecture starts!
