@@ -48,7 +48,7 @@ There are a few different types of experiences that you can have with this forma
 
 This one is easy. If you are overqualified for the course, are super confident that you can breeze through all of the material, and are not a particularly social person then this is the one for you. You leave the auditorium room open, pay attention when presentations are up, and then just work away for the rest of the time.
 
-If you are an introverted person that is not particularly confident in your ability to complete the course, the solitary experience will be very tempting. DON'T FUCKING DO IT! This is a trap. This is how you end up in your own head with a nice piece of imposter syndrome eating away at your path to success. Bite the bullet and go for Experience 2.
+If you are an introverted person that is not particularly confident in your ability to complete the course, the solitary experience will be very tempting. DON'T FUCKING DO IT! This is a trap. It's a nice, warm, safe, familiar blanket that will suffocate your chances of completing the course. This is how you end up in your own head with a nice piece of imposter syndrome eating away at your path to success. Bite the bullet and go for Experience 2.
 
 ### Experience 2: Social
 
