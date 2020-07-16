@@ -32,6 +32,14 @@ TODO: put link here
 
 Side rooms are specific to SLUs, BLUs, Hackathons, and even coffee breaks. On the google calendar, there are links for each of these. If you want to enter a side room, you can leave the auditorium and go into the side room. Easy-peasy. Just don't remember to go back to the auditorium before the next lecture starts!
 
+## Slido
+
+We have all been in that work meeting or class where that one person forgets to mute themselves, making a huge mess of the meeting. Managing so many people in a meeting and making sure everyone gets a turn is a big challenge. To avoid confusion and give everyone a chance to clarify the presentation content or just ask more about a topic, the Q&A this year will make use of slido (https://www.sli.do/).
+
+This is a platform where you can write your own questions or vote for other people’s questions to be answered. Without any need for an account, you can just access the website and introduce a slide code, which will be given both in the beginning of each presentation and at the time of Q&A. The instructor will then go through the most voted questions until their out of time. 
+
+But even if your question doesn’t get answered live, it can still get answered. First, you can take advantage of the rooms to discuss those questions left and answered. But additionally, at the end of the bootcamp all instructors will try to compile a list of questions and answers that will then be shared.
+
 ## Slack
 
 This is how you have written conversations and ask questions that don't require an immediate response. The majority of your experience in the academy will be on slack. Please note that there are rooms created for each of the SLUs, BLUs, and hackathons. Be sure to post your question in the right place!
@@ -48,13 +56,13 @@ There are a few different types of experiences that you can have with this forma
 
 This one is easy. If you are overqualified for the course, are super confident that you can breeze through all of the material, and are not a particularly social person then this is the one for you. You leave the auditorium room open, pay attention when presentations are up, and then just work away for the rest of the time.
 
-If you are an introverted person that is not particularly confident in your ability to complete the course, the solitary experience will be very tempting. DON'T FUCKING DO IT! This is a trap. It's a nice, warm, safe, familiar blanket that will suffocate your chances of completing the course. This is how you end up in your own head with a nice piece of imposter syndrome eating away at your path to success. Bite the bullet and go for Experience 2.
+If you are an introverted person that is not particularly confident in your ability to complete the course, the solitary experience will be very tempting. DON'T DO IT! This is a trap. It's a nice, warm, safe, familiar blanket that will suffocate your chances of completing the course. This is how you end up in your own head with a nice piece of imposter syndrome eating away at your path to success. Bite the bullet and go for Experience 2.
 
 ### Experience 2: Social
 
 Send direct messages to people. Jump around to all of the specific rooms. If a technical problem presents itself, be proactive and collaborative in coming up with a solution. Invite someone that interests you to a private video chat. If there's too many people in a specific room for it to be useful, create another one and invite specific people to it. You'll spend less time on the learning material but you'll spend more time problem solving with other people. Problem solving with people is how real relationships are built. Having relationships with people in the course are what will carry you through when you're doubting yourself. 
 
-There are going to be technical difficulties. We are a volunteer organization and this is the first time we've done this. When there are problems, make it an opportunity to meet someone somehow. Even if it means talking shit about the LDSSA staff that couldn't get it together enough to pull this thing off without hitches. In doing this, you'll make a friend or two and that friend or two will make the next 9 months so much better.
+There are going to be technical difficulties. We are a volunteer organization and this is the first time we've done this. When there are problems, make it an opportunity to meet someone somehow and treat it as an ice breaker. In doing this, you'll make a friend or two and that friend or two will make the next 9 months so much better.
 
 
 
