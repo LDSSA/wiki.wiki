@@ -26,7 +26,7 @@ We will use google meet for the entire bootcamp. If this works we'll continue us
 
 The auditorium room is the room from which all presentations will be given. This is the big room that everyone can enter when someone needs to speak to everyone else. All SLU presentations and all important announcements will be given from this room and only this room.
 
-TODO: put link here
+[This is the auditorium room](https://meet.google.com/qne-ypod-msq). As with all rooms, when you join, someone will need to let you in. If you see the option appear on your screen to let someone join, do it!
 
 ### Side rooms
 
