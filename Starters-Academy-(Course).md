@@ -26,41 +26,9 @@ The high level schedule is as follows:
 
 Even though this is a remote edition, we expect everyone to be virtually present during the full length of the bootcamp. Note that these are 2 intensive days where you should be available for the 10 hour period below so make sure to get a good amount of rest!
 
-#### Saturday (July 18th)
+#### Saturday and Sunday (July 18th and 19th)
 
-- 8h30 - Session open for students to join
-- 8h45 - Welcome, kickoff, meet the team- Sam Hopkins
-- 9h00 - SLU04 - Basic Stats with Pandas
-- 10h00 - SLU05 - Covariance and Correlation
-- 11h00 - Coffee break
-- 11h15 - SLU06 - Dealing with Data Problems 
-- 12h30 - Lunch
-- 14h00 - SLU07 - Regression with Linear Regression
-- 15h00 - SLU08 - Classification with Logistic Regression 
-- 16h00 - Coffee break
-- 16h15 - SLU09 - Model Selection and Overfitting 
-- 17h15 - SLU10 - Metrics for Regression
-- 18h15 - Coffee break
-- 18h30 - SLU11 - Metrics for Classification
-- 19h30 - Closing Remarks
-- 20h00 - Remote Networking and Beers
-
-#### Sunday (July 19th)
-- 8h30 - Session open for students to join
-- 9h00 - SLU12 - Support Vector Machines 
-- 10h00 - SLU13 - Tree-Based Models
-- 11h00 - Coffee break
-- 11h15 - SLU14 - k-Nearest Neighbors
-- 12h30 - Lunch
-- 14h00 - SLU15 - Feature Engineering
-- 15h00 - SLU16 - Data Sufficiency and Selection
-- 16h00 - Coffee break
-- 16h15 - SLU17 - Ethics and Fairness
-- 17h15 - SLU18 - Hyperparameter Tuning
-- 18h15 - Coffee break
-- 18h30 - SLU19 - Workflow
-- 19h00 - Closing Remarks
-- 20h00 - Remote Networking and Beers
+Be sure to check the official calendar for the final dates.
 
 #### Sunday (August 2nd) - Hackathon #1
 - 8h30 - Session open for students to join
