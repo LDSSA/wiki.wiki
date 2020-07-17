@@ -28,7 +28,7 @@ Even though this is a remote edition, we expect everyone to be virtually present
 
 #### Saturday and Sunday (July 18th and 19th)
 
-Be sure to check the official calendar for the final dates.
+Be sure to check the official calendar for the official source of truth.
 
 #### Sunday (August 2nd) - Hackathon #1
 - 8h30 - Session open for students to join
