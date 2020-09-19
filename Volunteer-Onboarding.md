@@ -117,11 +117,11 @@ documentation that you'll need to be aware of as well.
 1. [batch3-students](https://github.com/LDSSA/batch3-students) - This is is the single source of truth for the
    learning material from the perspective of the students. They are not
    aware of the existence of the instructors repo.
-1. [Learning Materials Development] - To Be Developed
+1. Learning Materials Development - To Be Developed
 * Development Process
 * Setting Up
 * Develop Learning Notebooks
 * Develop Exercise Notebooks
 * Notebook Submission
 * Quality Assurance Process
-1. [Who is Responsible for What] - To Be Developed
+1. Who is Responsible for What - To Be Developed
