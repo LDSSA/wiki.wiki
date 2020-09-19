@@ -118,10 +118,10 @@ documentation that you'll need to be aware of as well.
    learning material from the perspective of the students. They are not
    aware of the existence of the instructors repo.
 1. Learning Materials Development - To Be Developed
-* Development Process
+* How does it work?
 * Setting Up
-* Develop Learning Notebooks
-* Develop Exercise Notebooks
-* Notebook Submission
+* Developing Learning Notebooks
+* Developing Exercise Notebooks
+* Submitting Notebooks
 * Quality Assurance Process
 1. Who is Responsible for What - To Be Developed
