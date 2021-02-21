@@ -174,7 +174,6 @@ Main responsibilities are:
 - Encourage and ensure the whole organization to document important information/decisions and they are up-to-date
    * Creation of new documentation
    * Review and update of stale/obsolete docs
-- 
 
 ### Quality Assurance  
 [Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)  
