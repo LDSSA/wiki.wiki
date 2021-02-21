@@ -8,11 +8,13 @@ reference point for documents and locations of things for the LDSA.
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
 Here details a list of things you will receive, which you should receive as a part of the Onboarding process.
 
-1. Staff email with full access to Google Drive
+In case you are missing any of the following, please either ping @Minh or @Catarina get what you need.
+
+1. Staff email with full access to Google Drive 
 2. Access to Slack (Both Leaders of LDSAcademy & Student)
 3. Access to a staff calendar with all important dates and deadlines 
 4. Permission access to all required tools, depending on your AORs
-
+ 
 ## Finding stuff
 
 We have three main places where important reference material is stored. In no
