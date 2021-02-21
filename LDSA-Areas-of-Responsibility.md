@@ -13,7 +13,7 @@ The comprehensive list is:
 - [Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#curriculum-development)
 - [Partnerships](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#partnerships)
 - [Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#quality-assurance)
-- [Documentation](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#documentation)
+- [Documentation](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#documentation)
 
 The purpose of defining Areas of Responsibility is so that when a task needs to get done
 
