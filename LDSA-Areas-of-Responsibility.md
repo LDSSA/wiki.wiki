@@ -162,7 +162,7 @@ Some specific tasks in this are are:
 - After sponsored events, following up with the sponsor and make sure that their expectations were and continue to be met.
 
 ### Documentation
-After a few years of operations, we have accumulated a large amount of knowledge and information. To avoid this exists inside the heads of a few people, Documentation AOR exists to ensure that volunteers can find what they need easily to do their jobs well. It's important to stress that this AOR doesn't need to necessary document everything, but rather identify what's missing and ensure that part get updated.
+After a few years of operations, we have accumulated a large amount of knowledge and information. To avoid this exists inside the heads of a few people, Documentation AOR exists to ensure that volunteers can find what they need easily to do their jobs well. It's important to stress that this AOR doesn't need to necessarily document everything, but rather identify what's missing and get other AORs to update their parts. 
 
 Main responsibilities are:
 - Organize the structure of the wiki and Google Drive Index
