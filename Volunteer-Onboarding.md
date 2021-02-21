@@ -109,7 +109,7 @@ and be familiar with regardless of your role in the organization.
    be covered in the Starters Academy.
 1. [The academy AORs](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)- We divide responsibilities via things called
    Areas of Responsibility
-1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)
+1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory) - Who is responsible for what
 
 ### Instructors
 
