@@ -164,11 +164,17 @@ Some specific tasks in this are are:
 ### Documentation
 After a few years of operations, we have accumulated a large amount of knowledge and information. To avoid this exists inside the heads of a few people, Documentation AOR exists to ensure that volunteers can find what they need easily to do their jobs well. It's important to stress that this AOR doesn't need to necessarily document everything, but rather identify what's missing and get other AORs to update their parts. 
 
+Right now we're storing information in 3 different places:
+- Wiki: public, contains all required rules and final processes that we want to expose for transparency
+- Google Drive Index: private, like meeting docs, extra things like evaluation spreadsheets, etc
+- Google Calendar (Staff + Students): private to staff + students, contains all important dates and deadlines
+
 Main responsibilities are:
 - Organize the structure of the wiki and Google Drive Index
-- Make sure we document important information/decisions and they are up-to-date
+- Encourage and ensure the whole organization to document important information/decisions and they are up-to-date
    * Creation of new documentation
    * Review and update of stale/obsolete docs
+- 
 
 ### Quality Assurance  
 [Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)  
