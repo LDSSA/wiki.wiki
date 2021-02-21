@@ -1,13 +1,25 @@
 # Member Directory
 
 1. [Staff](#staff)
-   1. [Organizational sctructure](#organizational-structure)
+   1. [Executive Team](#executive-team)
+   2. [Organizational sctructure](#organizational-structure)
    3. [All staff](#all-staff)
 2. [Students](#students)
 3. [Alumni](#alumni)
 4. [Graduates](#graduates)
 
 ## Staff
+
+
+### Executive Team
+
+The executive team consists of three people, which have generally behaved the same. The exception would be the president. For issues in which there is no clear consensus amongst the executive, the president has the final decision. These cases are generally difficult and contentious and whatever decision the president makes must be supported even if the rest of the executive does not agree. Historically this has been very rare
+
+* President: Minh Hoang
+* Vice-president: Catarina Silva
+* Vice-president: Maria Dominguez (Chi)
+
+
 
 ### Organizational structure
 (first person listed in each AOR is the [primary enabler](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#primary-enabler)) 
