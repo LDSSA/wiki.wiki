@@ -108,7 +108,8 @@ and be familiar with regardless of your role in the organization.
 1. [The Starters Academy](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)) - Main reference for the format and what will
    be covered in the Starters Academy.
 1. [The academy AORs](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)- We divide responsibilities via things called
-   Areas of Responsibility.
+   Areas of Responsibility
+1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)
 
 ### Instructors
 
