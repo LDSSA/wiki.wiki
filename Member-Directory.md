@@ -23,65 +23,41 @@ The executive team consists of three people, which have generally behaved the sa
 
 ### Organizational structure
 (first person listed in each AOR is the [primary enabler](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#primary-enabler)) 
+
 | Area of Responsibility | People |
 |-|-|
 |[Organization Admin](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#organization-admin)|[Sam Hopkins](#sam-hopkins)|
-|[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| [João Ascensão](#jo%C3%A3o-ascens%C3%A3o)| 
+|[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| - | 
 |[Teaching](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#teaching)| [Catarina Cruz Silva](#catarina-cruz-silva) |
-|[Operations](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#ops)| [Brett-Morgan Nielsen](#brett-morgan-nielsen)|
+|[Operations](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#ops)| - |
 |[Communications](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#communications)|[Sam Hopkins](#sam-hopkins)|
 |[Marketing](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#marketing)| [Carol Martins](#carol-martins) <br> [José Medeiros](#jos%C3%A9-medeiros)|
 |[Partnerships](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#partnerships)| [Ivo Bernardo](#ivo-bernardo)|
-|[Student Success](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#student-success)| [Catarina Freitas](#catarina-freitas) <br> [Francisco Fonseca](#francisco-fonseca)|
-|[Community](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#community)| [Surabhi](#surabhi) <br> [Pedro Ascensão](#pedro-ascens%C3%A3o) <br> [Catarina Freitas](#catarina-freitas) |
+|[Student Success](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#student-success)| Juliana Rodrigues|
+|[Community](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#community)| - |
 |[Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#dev-ops)|[Hugo Castilho](#hugo-castilho)<br> [Miguel Dias](#miguel-dias)|
-|[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|[Gabo](#gabo)|
-|[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|Manuel Costa Reis|
+|[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|Filipa Rodrigues|
+|[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|-|
 |Prep Course| [Minh](#minh)|
-|Jobs| [Pedro Fonseca](#pedro-fonseca)|
+|Jobs| [Pedro Fonseca](#pedro-fonseca)<br> [Miguel Dias](#miguel-dias)|
 |Admissions| [Chi](#maria-dominguez)|
-|Instructors| [André Pedrosa](#andr%C3%A9-pedrosa) <br> [Hugo Ferreira](#hugo-ferreira) <br> [Simon Esprit](#simon-esprit)|
+|Documentation| -|
 
 
-### All staff
+
+### All current staff
 (complete with roles and info, linked link, etc)  
 
-***
-#### André Pedrosa
-_Data Scientist @ Feedzai_  
-Instructor.  
-Alumni from 2018.  
-[LinkedIn](https://www.linkedin.com/in/andr%C3%A9-pedrosa-732948126/)
-***
 
-#### Angelica Verhulst 
-Primary Enabler of Operations.  
-***
-#### Brett-Morgan Nielsen
-Primary Enabler of Operations.  
-[LinkedIn](https://www.linkedin.com/in/brettmorgannielsen/)
-***
 #### Carol Martins
 Primary Enabler of Marketing.  
 [LinkedIn](https://www.linkedin.com/in/carolinaiglesiasmartins/)
-***
-#### Catarina Freitas
-_Data Scientist @ Marionete_  
-Primary enabler of Student Success and part of the Community team.  
-Alumni from 2018.  
-[LinkedIn](https://www.linkedin.com/in/catarinacfreitas/)
 ***
 #### Catarina Cruz Silva
 _Research Engineer @ Unbabel_  
 Head of Teaching.  
 Data Science Instructor.  
 [LinkedIn](https://www.linkedin.com/in/catarinacsilva/)
-***
-#### Francisco Fonseca
-_Data Scientist @ Feedzai_  
-Part of the Student Success team.  
-Alumni from 2018.  
-[LinkedIn](https://www.linkedin.com/in/urbanofonseca/)
 ***
 #### Ivo Bernardo
 _Customer Analytics Manager @ Jerónimo Martins_  
@@ -110,12 +86,6 @@ Instructor.
 Alumni from 2018.  
 [LinkedIn](https://www.linkedin.com/in/hugo-ferreira8/)
 ***
-#### João Ascensão
-_Data Science Manager @Farfetch_  
-Head of Curriculum Development.  
-Previously, Data Science Instructor & Specialization Lead.  
-[LinkedIn](https://www.linkedin.com/in/jtascensao/)
-***
 #### José Medeiros
 _Head of R&D @ TravelCentral24_   
 Part of the Marketing team.  
@@ -136,12 +106,6 @@ President of Data Science Prep Course.
 _Data Scientist & Data Engineer @ DareData Engineering_  
 Full Stack developer
 ***
-#### Pedro Ascensão
-_Software Engineer @ Mercedes-Benz.io_   
-Part of the Community team.  
-Alumni from 2018.  
-[LinkedIn](https://www.linkedin.com/in/pedroascensao/)
-***
 #### Pedro Fonseca
 _Staff Software Engineer @ Google_   
 Jobs AOR.  
@@ -153,21 +117,6 @@ Prep Course Instructor.
 _Co-founder & Senior Data Scientist @ DareData Engineering_   
 Co-Founder and president of the Academy. Head of Organization Administration.  
 [LinkedIn](https://www.linkedin.com/in/sam-hopkins-01914364/) 
-***
-#### Simon Esprit
-_CTO @ Daltix_  
-Instructor.  
-[LinkedIn](https://www.linkedin.com/in/simonesprit/)
-***
-#### Sofia Cardita
-_Data Engineer @ Bright Pixel SA_   
-Part of the Dev-Ops team.  
-Alumni from 2018.  
-[LinkedIn](https://www.linkedin.com/in/sofiacardita/)
-***
-#### Surabhi
-Primary Enabler of Community.  
-[LinkedIn](https://www.linkedin.com/in/surabhi-r-03041a24/)
 ***
 #### Manuel Garrido
 _Lead Data Scientist @ Daltix_  
@@ -181,19 +130,31 @@ Instructor.
 - Rui Figueiredo
 - Telmo Felgueira
 - Luis Andrade
-- Nuno Carneiro
 - Filipa Rodrigues
-- Sofia Jerónimo
-- André Espírito Santo Pedrosa
-- Pedro Ascensão
-- Francisco Fonseca
 - Manuel Garrido
 - Hugo Ferreira
 - Catarina Cruz Silva
 - Christine Maroti
+- André Pedrosa
+- Angelica Verhulst 
+- Brett-Morgan Nielsen
+- Catarina Freitas
+
+
+### All former staff & Instructors
 - Rodrigo Verissimo
 - Hugo Lopes
- 
+- Sofia Jerónimo
+- André Espírito Santo Pedrosa
+- Pedro Ascensão
+- Nuno Carneiro
+- Francisco Fonseca
+- João Ascensão
+- Pedro Ascensão
+- Simon Esprit
+- Surabhi
+- Sofia Cardita
+
 ## Students
 
 #### Batch 4 (2020)
