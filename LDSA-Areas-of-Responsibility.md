@@ -13,6 +13,7 @@ The comprehensive list is:
 - [Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#curriculum-development)
 - [Partnerships](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#partnerships)
 - [Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#quality-assurance)
+- [Documentation](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility/4a36c9f84da195e7a5f076e4fb59d99b1bb18ae7#documentation)
 
 The purpose of defining Areas of Responsibility is so that when a task needs to get done
 
@@ -159,6 +160,15 @@ Some specific tasks in this are are:
 - When we are contacted by outside organizations, they receive a polite, warm, and professional greeting.
 - Any time that an existing member wants to propose a partnership with an outside organization, you will take over the process or help guide them through it should they prefer to stay as the primary contact.
 - After sponsored events, following up with the sponsor and make sure that their expectations were and continue to be met.
+
+### Documentation
+After a few years of operations, we have accumulated a large amount of knowledge and information. To avoid this exists inside the heads of a few people, Documentation AOR exists to ensure that volunteers can find what they need easily to do their jobs well. It's important to stress that this AOR doesn't need to necessary document everything, but rather identify what's missing and ensure that part get updated.
+
+Main responsibilities are:
+- Organize the structure of the wiki and Google Drive Index
+- Make sure we document important information/decisions and they are up-to-date
+   * Creation of new documentation
+   * Review and update of stale/obsolete docs
 
 ### Quality Assurance  
 [Primary enabler](https://github.com/LDSSA/wiki/wiki/Member-Directory#organizational-structure)  
