@@ -15,9 +15,9 @@
 
 The executive team consists of three people, which have generally behaved the same. The exception would be the president. For issues in which there is no clear consensus amongst the executive, the president has the final decision. These cases are generally difficult and contentious and whatever decision the president makes must be supported even if the rest of the executive does not agree. Historically this has been very rare
 
-* President: Minh Hoang
-* Vice-president: Catarina Silva
-* Vice-president: Maria Dominguez (Chi)
+* President: [Minh Hoang](#minh)
+* Vice-president: [Catarina Silva](#catarina-cruz-silva)
+* Vice-president: [Maria Dominguez](#maria-dominguez)
 
 
 
