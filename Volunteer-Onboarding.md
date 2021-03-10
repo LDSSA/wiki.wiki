@@ -18,7 +18,7 @@ In case you are missing any of the following, please either ping @Minh or @Catar
 ## Finding stuff
 
 We have three main places where important reference material is stored. In no
-way every should slack be a place where you go to find important stuff.
+way should Slack be a place where you go to find important stuff.
 
 ### This wiki
 
