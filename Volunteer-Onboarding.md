@@ -11,6 +11,9 @@ What's in this page:
     - [GitHub](#github-forums)
 - [Communication](#communication)
     - [Communication tools](#communication-tools)
+    - [Communication methods](#communication-methods)
+- [Important documents and links](#important-documents-and-links)
+- [Instructors](#instructors)
 
 ## Onboarding checklist
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
