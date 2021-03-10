@@ -1,8 +1,11 @@
-
 # Volunteer Onboarding
 
 Welcome to the official Volunteer Onboarding page which is meant to be your main
 reference point for documents and locations of things for the LDSA.
+
+What's in this page:
+- [Onboarding checklist](##onboarding-checklist)
+- [Finding stuff](##finding-stuff)
 
 ## Onboarding checklist
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
