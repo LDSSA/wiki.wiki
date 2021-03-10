@@ -21,9 +21,14 @@ Here details a list of things you will receive, which you should receive as a pa
 
 In case you are missing any of the following, please either ping @Minh or @Catarina to get what you need.
 
-1. **Staff email** with full access to Google Drive;
-2. Access to Slack workspaces: Both Leaders of LDSAcademy and Student;
-3. Access to a staff calendar with all important dates and deadlines;
+1. **Staff Google Accoun** with full access to Google Drive, Gmail and the Calendar;
+2. **Access to Slack** workspaces:
+    - Leaders of LDSAcademy;
+    - Student's Slack of the ongoing Batch;
+3. Access to all important dates and deadlines:
+    - LDSSA Batch #4;
+    - LDSSA Birthday Calendar;
+    - LDSSA Instructors Calendar.
 4. Permission access to all required tools and GitHub repos, depending on your AORs.
  
 ## Finding stuff
