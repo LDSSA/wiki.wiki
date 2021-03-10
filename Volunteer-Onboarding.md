@@ -60,8 +60,7 @@ There are two main ways that you can find stuff in the google drive Index folder
 1. Use the regular google drive search bar
 1. Browse the folder structure looking inside of folders according to their AOR
 
-### GitHub Forums
-(aka GitHub issues)
+### GitHub
 
 There are several GitHub repos in which we ignore the repo portion of it and
 only use the issue board as a way to track discussion and decisions for
@@ -91,7 +90,8 @@ multiple people can see the answer.
    for more than 48 hours. Any information that is on Slack and is older than
    48 hours should be considered unreliable. If it is important enough, it needs
    to be recorded somewhere else.
-1. Use the forums for traceable discussions. If you need to make a big decision
+1. Use GitHub issues!
+1. [To Be Checked] Use the forums for traceable discussions. If you need to make a big decision
    that everyone needs to be aware of and will span multiple days or weeks,
    it needs to exist as a forum discussion.
 
@@ -100,11 +100,11 @@ multiple people can see the answer.
 In order to avoid duplicating work and making sure that everyone is on board
 with how things need to be done, there are a few rules you should try to follow.
 
-1. Ask publicly if possible. More people will see the question and you have a
+1. Ask publicly if possible (preferentially by opening an issue). More people will see the question and you have a
    better chance of getting a good answer. Slack for quick things, a forum
    post for bigger things
 1. When choosing how and where to ask, try to guess what AOR is most likely
-   to have an answer and ask in that slack channel or forum.
+   to have an answer (hint: check the Member Directory) and ask in that slack channel or forum.
    
 ## Important documents and links
 
