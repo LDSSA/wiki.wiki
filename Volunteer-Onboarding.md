@@ -10,10 +10,10 @@ Here details a list of things you will receive, which you should receive as a pa
 
 In case you are missing any of the following, please either ping @Minh or @Catarina to get what you need.
 
-1. Staff email with full access to Google Drive 
-2. Access to Slack (Both Leaders of LDSAcademy & Student)
-3. Access to a staff calendar with all important dates and deadlines 
-4. Permission access to all required tools, depending on your AORs
+1. **Staff email** with full access to Google Drive;
+2. Access to Slack workspaces: Both Leaders of LDSAcademy and Student;
+3. Access to a staff calendar with all important dates and deadlines;
+4. Permission access to all required tools and GitHub repos, depending on your AORs.
  
 ## Finding stuff
 
@@ -22,25 +22,25 @@ way should Slack be a place where you go to find important stuff.
 
 ### This wiki
 
-On this wiki is where we write and keep simple things that need to be distributed
+This wiki is where we write and keep simple things that need to be distributed
 as a web page and easily viewable in a browser without the need to login or authenticate
-anywhere. Examples of this would be this onboarding document, the Starters
+anywhere. Examples of this would be this onboarding document or the Starters
 Academy course description.
 
 There are three main ways to find things on this wiki:
 
-1. Go here and use the sidebar at the top left of the page as a regular search.
-1. Browser the sidebar and visually scan for what you need
-1. Use CTRL-f in your browser and look at the results on the sidebar
+1. Go here and use the sidebar at the top left of the page as a regular search;
+1. Browse the sidebar and visually scan for what you need;
+1. Use CTRL-F in your browser and look at the results on the sidebar.
 
 ### Our Google Drive
 
-Members that have more administrative duties will have an @lisbondatascience
-gsuite account. In that account is a folder that is shared with everyone
+Members that have more administrative duties will have an @lisbondatascience.org
+Google Workplace account. In that account is a folder that is shared with everyone
 called "Index". This is not the most organized drive folder but there is an
 ongoing attempt to keep things organized by their [AOR](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility).
 
-Things that should be stored in the google drive are for when a specific need
+Things that should be stored in the Google Drive are for when a specific need
 arises and a wiki cannot support it. Examples are needing spreadsheets or
 needing to iterate on an early-stage idea using comments and assigned TODOs.
 
