@@ -4,8 +4,13 @@ Welcome to the official Volunteer Onboarding page which is meant to be your main
 reference point for documents and locations of things for the LDSA.
 
 What's in this page:
-- [Onboarding checklist](##onboarding-checklist)
-- [Finding stuff](##finding-stuff)
+- [Onboarding checklist](#onboarding-checklist)
+- [Finding stuff](#finding-stuff)
+    - [This wiki](#this-wiki)
+    - [Our Google Drive](#our-google-drive)
+    - [GitHub](#github-forums)
+- [Communication](#communication)
+    - [Communication tools](#communication-tools)
 
 ## Onboarding checklist
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
@@ -53,6 +58,7 @@ There are two main ways that you can find stuff in the google drive Index folder
 1. Browse the folder structure looking inside of folders according to their AOR
 
 ### GitHub Forums
+(aka GitHub issues)
 
 There are several GitHub repos in which we ignore the repo portion of it and
 only use the issue board as a way to track discussion and decisions for
