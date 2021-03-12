@@ -2,7 +2,7 @@
 
 1. [Staff](#staff)
    1. [Executive Team](#executive-team)
-   2. [Organizational sctructure](#organizational-structure)
+   2. [Organizational structure](#organizational-structure)
    3. [All staff](#all-staff)
 2. [Students](#students)
 3. [Alumni](#alumni)
