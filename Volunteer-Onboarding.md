@@ -19,9 +19,9 @@ What's in this page:
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
 Here details a list of things you will receive, which you should receive as a part of the Onboarding process.
 
-In case you are missing any of the following, please either ping @Minh or @Catarina to get what you need.
+In case you are missing any of the following, please ask the Documentation AOR, [Juliana](juliana.rodrigues@lisbondatascience.org). You can also contact the Executive Team [Minh](minh@lisbondatascience.org) or [Catarina](catarina@lisbondatascience.org).
 
-1. **Staff Google Accoun** with full access to Google Drive, Gmail and the Calendar;
+1. **Staff Google Account** with full access to Google Drive, Gmail and the Calendar;
 2. **Access to Slack** workspaces:
     - Leaders of LDSAcademy;
     - Student's Slack of the ongoing Batch;
