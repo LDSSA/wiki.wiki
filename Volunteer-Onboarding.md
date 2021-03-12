@@ -97,10 +97,13 @@ multiple people can see the answer.
    for more than 48 hours. Any information that is on Slack and is older than
    48 hours should be considered unreliable. If it is important enough, it needs
    to be recorded somewhere else.
-1. Use GitHub issues!
-1. [To Be Checked] Use the forums for traceable discussions. If you need to make a big decision
+1. Use GitHub issues for traceable discussions. If you need to make a big decision
    that everyone needs to be aware of and will span multiple days or weeks,
-   it needs to exist as a forum discussion.
+   it needs to exist as a GitHub issue. 📌
+
+< TO BE DONE -- HOW TO OPEN ISSUES LIKE A PRO -- https://guides.github.com/features/issues/ >
+
+### **If it's not an issue, it doesn't exist.**
 
 ### Communication methods
 
@@ -130,7 +133,9 @@ and be familiar with regardless of your role in the organization.
    Areas of Responsibility
 1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory) - Who is responsible for what
 
-### Instructors
+### Instructors [WIP]
+
+_Disclaimer: this section is currently a work in progress, some of the info might be outdated._
 
 If you are coming on as an instructor, there's some additional technical
 documentation that you'll need to be aware of as well.
@@ -141,15 +146,15 @@ documentation that you'll need to be aware of as well.
 1. [The past curriculum](https://github.com/LDSSA/wiki/wiki/Batch2-Starters-Academy-Curriculum-and-Material-Reference) - A reference of the material that was taught
    in the past. Please note that the curriculum for the current batch may have
    changed.
-1. [batch3-instructors](https://github.com/LDSSA/batch3-instructors) - This is the single source of truth for the
+1. [batch5-instructors](https://github.com/LDSSA/batch5-instructors) - This is the single source of truth for the
    learning material that will be deployed to students. You push to this repo,
    open PRs to start the QA process, and then via some CD will be sent to the
    students.
-1. [batch3-students](https://github.com/LDSSA/batch3-students) - This is is the single source of truth for the
+1. [batch5-students](https://github.com/LDSSA/batch5-students) - This is is the single source of truth for the
    learning material from the perspective of the students. They are not
    aware of the existence of the instructors repo.
-1. Who is Responsible for What - To Be Developed
-1. Learning Materials Development - To Be Developed
+1. Who is Responsible for What - < _To be done._ >
+1. Learning Materials Development - < _To be done._ >
 * How does it work?
 * Setting Up
 * Developing Learning Notebooks
