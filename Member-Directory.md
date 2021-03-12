@@ -40,7 +40,7 @@ The executive team consists of three people, which have generally behaved the sa
 |[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|-|
 |Prep Course| [Minh](#minh-hoang)|
 |Jobs| [Pedro Fonseca](#pedro-fonseca)<br> [Miguel Dias](#miguel-dias)|
-|Admissions| [Chi](#maria-dominguez)|
+|Admissions| - |
 |Documentation| -|
 
 
