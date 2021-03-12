@@ -19,7 +19,7 @@ What's in this page:
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
 Here details a list of things you will receive, which you should receive as a part of the Onboarding process.
 
-In case you are missing any of the following, please ask the Documentation AOR, [Juliana](juliana.rodrigues@lisbondatascience.org). You can also contact the Executive Team [Minh](minh@lisbondatascience.org) or [Catarina](catarina@lisbondatascience.org).
+In case you are missing any of the following, please ask the Documentation AOR, [Juliana](juliana.rodrigues@lisbondatascience.org). You can also reach out to the Executive Team and contact [Minh](minh@lisbondatascience.org) or [Catarina](catarina@lisbondatascience.org).
 
 1. **Staff Google Account** with full access to Google Drive, Gmail and the Calendar;
 2. **Access to Slack** workspaces:
