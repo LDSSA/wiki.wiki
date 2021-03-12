@@ -1,4 +1,4 @@
-For everyone
+## General
 - [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
 - [Exposing concerns](https://github.com/LDSSA/wiki/wiki/Exposing-concerns)
 - [Lisbon Data Science Academy (organization)](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization))
