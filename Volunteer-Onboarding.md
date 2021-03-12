@@ -13,9 +13,9 @@ What's in this page:
     - [Communication tools](#communication-tools)
     - [Communication methods](#communication-methods)
 - [List of all important documents and links](#important-documents-and-links)
-- [Onboarding for instructors](#instructors) (read this if you're going to create a learning unit)
+- [Onboarding for instructors](#instructors) _Read this if you're going to create a learning unit._
+- [Onboarding for QAers](#qa) _Read this if you're going to be a member of the Quality Assurance (QA) team).
 
-< TO-DO: documentation for other AORs >
 
 ## Onboarding checklist
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
@@ -156,3 +156,7 @@ documentation that you'll need to be aware of as well.
 * Developing Exercise Notebooks
 * Submitting Notebooks
 * Quality Assurance Process
+
+### QA
+
+< _To be done._ >
