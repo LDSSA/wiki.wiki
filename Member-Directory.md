@@ -41,7 +41,7 @@ The executive team consists of three people, which have generally behaved the sa
 |Prep Course| [Minh](#minh-hoang)|
 |Jobs| [Pedro Fonseca](#pedro-fonseca)<br> [Miguel Dias](#miguel-dias)|
 |Admissions| - |
-|Documentation| -|
+|Documentation| Juliana Rodrigues |
 
 
 
