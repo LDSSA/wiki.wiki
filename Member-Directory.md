@@ -15,9 +15,9 @@
 
 The executive team consists of three people, which have generally behaved the same. The exception would be the president. For issues in which there is no clear consensus amongst the executive, the president has the final decision. These cases are generally difficult and contentious and whatever decision the president makes must be supported even if the rest of the executive does not agree. Historically this has been very rare
 
-* President: [Minh Hoang](#minh)
+* President: [Minh Hoang](#minh-hoang)
 * Vice-president: [Catarina Silva](#catarina-cruz-silva)
-* Vice-president: [Maria Dominguez (Chi)](#maria-dominguez-(chi))
+* Vice-president: [Maria Dominguez (Chi)](#maria-dominguez-chi)
 
 
 
@@ -27,7 +27,7 @@ The executive team consists of three people, which have generally behaved the sa
 | Area of Responsibility | People |
 |-|-|
 |[Organization Admin](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#organization-admin)|[Sam Hopkins](#sam-hopkins)|
-|[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| [Maria Dominguez (Chi)](#maria-dominguez-(chi)) | 
+|[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| [Maria Dominguez (Chi)](#maria-dominguez-chi) | 
 |[Teaching](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#teaching)| [Catarina Cruz Silva](#catarina-cruz-silva) |
 |[Operations](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#ops)| - |
 |[Communications](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#communications)|[Sam Hopkins](#sam-hopkins)|
@@ -38,7 +38,7 @@ The executive team consists of three people, which have generally behaved the sa
 |[Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#dev-ops)|[Hugo Castilho](#hugo-castilho)<br> [Miguel Dias](#miguel-dias)|
 |[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|Filipa Rodrigues|
 |[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|-|
-|Prep Course| [Minh](#minh)|
+|Prep Course| [Minh](#minh-hoang)|
 |Jobs| [Pedro Fonseca](#pedro-fonseca)<br> [Miguel Dias](#miguel-dias)|
 |Admissions| [Chi](#maria-dominguez)|
 |Documentation| -|
