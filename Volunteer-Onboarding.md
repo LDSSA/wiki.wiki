@@ -12,8 +12,10 @@ What's in this page:
 - [Communication](#communication)
     - [Communication tools](#communication-tools)
     - [Communication methods](#communication-methods)
-- [Important documents and links](#important-documents-and-links)
-- [Instructors](#instructors)
+- [List of all important documents and links](#important-documents-and-links)
+- [Specific documentation for instructors](#instructors)
+
+< TO-DO: documentation for other AORs >
 
 ## Onboarding checklist
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
