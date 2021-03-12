@@ -13,7 +13,7 @@ What's in this page:
     - [Communication tools](#communication-tools)
     - [Communication methods](#communication-methods)
 - [List of all important documents and links](#important-documents-and-links)
-- [Specific documentation for instructors](#instructors)
+- [Onboarding for instructors](#instructors) (read this if you're going to create a learning unit)
 
 < TO-DO: documentation for other AORs >
 
