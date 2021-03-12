@@ -34,6 +34,6 @@
 - [Updating exercise notebooks for SLUs](https://github.com/LDSSA/wiki/wiki/Updating-exercise-notebooks-for-SLUs)
 - [Using NBgrader for exercise notebooks](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks)
 
-# For staff 
+### Internal Ops
 - [Job posting approval (WIP)](https://github.com/LDSSA/wiki/wiki/Job-Posting-Approval-%5BWIP%5D)
 - [Where is the...](https://github.com/LDSSA/wiki/wiki/Where-is-the...)
