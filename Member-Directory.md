@@ -17,7 +17,7 @@ The executive team consists of three people, which have generally behaved the sa
 
 * President: [Minh Hoang](#minh)
 * Vice-president: [Catarina Silva](#catarina-cruz-silva)
-* Vice-president: [Maria Dominguez](#maria-dominguez)
+* Vice-president: [Maria Dominguez (Chi)](#maria-dominguez-(chi))
 
 
 
@@ -27,7 +27,7 @@ The executive team consists of three people, which have generally behaved the sa
 | Area of Responsibility | People |
 |-|-|
 |[Organization Admin](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#organization-admin)|[Sam Hopkins](#sam-hopkins)|
-|[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| [Maria Dominguez](#maria-dominguez) | 
+|[Curriculum Development](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#curriculum-development)| [Maria Dominguez (Chi)](#maria-dominguez-(chi)) | 
 |[Teaching](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#teaching)| [Catarina Cruz Silva](#catarina-cruz-silva) |
 |[Operations](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#ops)| - |
 |[Communications](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#communications)|[Sam Hopkins](#sam-hopkins)|
