@@ -36,7 +36,7 @@ The executive team consists of three people, which have generally behaved the sa
 |[Student Success](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#student-success)| Juliana Rodrigues|
 |[Community](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#community)| - |
 |[Dev-Ops](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#dev-ops)|[Hugo Castilho](#hugo-castilho)<br> [Miguel Dias](#miguel-dias)|
-|[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|Filipa Rodrigues|
+|[Quality Assurance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#quality-assurance)|Filipa Rodrigues <br> Inês Pessoa <br> Rita Sousa <br> Juliana Rodrigues|
 |[Finance](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility#finance)|-|
 |Prep Course| [Minh](#minh-hoang)|
 |Jobs| [Pedro Fonseca](#pedro-fonseca)<br> [Miguel Dias](#miguel-dias)|
