@@ -14,7 +14,7 @@ What's in this page:
     - [Communication methods](#communication-methods)
 - [List of all important documents and links](#important-documents-and-links)
 - [Onboarding for instructors](#instructors) _Read this if you're going to create a learning unit._
-- [Onboarding for QAers](#qa) _Read this if you're going to be a member of the Quality Assurance (QA) team).
+- [Onboarding for QAers](#qa) _Read this if you're going to be a member of the Quality Assurance (QA) team)._
 
 
 ## Onboarding checklist
