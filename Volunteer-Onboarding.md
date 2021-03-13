@@ -29,7 +29,7 @@ Here details a list of things you will receive, which you should receive as a pa
     - LDSSA Batch #4;
     - LDSSA Birthday Calendar;
     - LDSSA Instructors Calendar.
-4. Permission access to all required tools and GitHub repos, depending on your AORs.
+4. Permission access to all required tools and GitHub repos, depending on your AORs. < TO DO -- access to add labels to Wiki issues >
  
 In case you are missing anything from that list, please ask one of the following:
 - Juliana (juliana.rodrigues@lisbondatascience.org)
