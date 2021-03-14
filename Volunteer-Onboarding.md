@@ -33,7 +33,6 @@ Here details a list of things you will receive, which you should receive as a pa
 _<TO-DO> Check how to give access to edit issue labels on the Wiki and add this to checklist.<TO-DO>_
  
 In case you are missing anything from that list, please ask one of the following:
-- Juliana (juliana.rodrigues@lisbondatascience.org)
 - Minh (minh@lisbondatascience.org)
 - Catarina (catarina@lisbondatascience.org)
 
