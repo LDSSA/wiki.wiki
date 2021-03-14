@@ -21,15 +21,16 @@ What's in this page:
 You're now official part of the team! Let's make sure you get all the necessary things to get started.
 Here details a list of things you will receive, which you should receive as a part of the Onboarding process.
 
-1. **Staff Google Account** with full access to Google Drive, Gmail and the Calendar;
-2. **Access to Slack** workspaces:
-    - Leaders of LDSAcademy;
-    - Student's Slack of the ongoing Batch;
-3. Access to all important dates and deadlines:
+1. **Staff Google Account** with full access to Google Drive, Gmail and the Calendar. This will give you access to all important dates and deadlines:
     - LDSSA Batch #4;
     - LDSSA Birthday Calendar;
     - LDSSA Instructors Calendar.
-4. Permission access to all required tools and GitHub repos, depending on your AORs. < TO DO -- access to add labels to Wiki issues >
+2. **Access to Slack** workspaces:
+    - Leaders of LDSAcademy;
+    - Student's Slack of the ongoing Batch;
+3. Permission access to all required tools and GitHub repos, depending on your AORs.
+
+_<TO-DO> Check how to give access to edit issue labels on the Wiki and add this to checklist.<TO-DO>_
  
 In case you are missing anything from that list, please ask one of the following:
 - Juliana (juliana.rodrigues@lisbondatascience.org)
