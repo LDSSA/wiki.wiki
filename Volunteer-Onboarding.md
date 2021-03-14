@@ -36,6 +36,7 @@ In case you are missing anything from that list, please ask one of the following
 - Minh (minh@lisbondatascience.org)
 - Catarina (catarina@lisbondatascience.org)
 
+Alternatively, you can open an issue [on the Wiki](https://github.com/LDSSA/wiki/issues) and your request will be redirected to someone who can help.
 
 ## Finding stuff
 
