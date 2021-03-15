@@ -75,10 +75,11 @@ There are two main ways that you can find stuff in the google drive Index folder
 
 _If it is not in an issue, it does not exist._
 
-This is our motto here at the Academy. Any discussion that is to last for more than 2 days or any decision that should be known to all (usually all should) should be in an issue. For any public matter use the LDSSA/wiki, for anything related with notebook solutions and any other sensitive information that cannot be revealed to the students, please use the LDSSA/batch-5-instructors repo.
-
+Make this your new motto! For any public matter open an issue on the LDSSA/wiki, for anything related with notebook solutions and any other sensitive information that cannot be revealed to the students, please use the LDSSA/batch-5-instructors repo.
 1. [Wiki](https://github.com/LDSSA/wiki)
 2. [batch-5-instructors](https://github.com/LDSSA/batch-5-instructors)
+
+There are also repos specific to certain AORs, such as:
 3. [Curriculum Development](https://github.com/LDSSA/curriculum-development) - This is where discussions around curriculum
    specific things are held.
 
