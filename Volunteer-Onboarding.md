@@ -28,7 +28,7 @@ Here details a list of things you will receive, which you should receive as a pa
 2. **Access to Slack** workspaces:
     - Leaders of LDSAcademy;
     - Student's Slack of the ongoing Batch;
-3. Permission access to all required tools and GitHub repos, depending on your AORs.
+3. Log your **GitHub handle** in the organization's GitHub to get **access** to all required tools and **GitHub** repos, depending on your AORs.
 
 _<TO-DO> Check how to give access to edit issue labels on the Wiki and add this to checklist.<TO-DO>_
  
