@@ -84,36 +84,27 @@ This is our motto here at the Academy. Any discussion that is to last for more t
 
 ## Communication
 
-If you are having a difficult time getting an answer for something, send
-Sam a slack message or, even better, ping him on a public channel so that
-multiple people can see the answer.
-
-### Communication tools
-
-1. Use slack for notifications and quick conversations that don't need to last
+### Where?
+1. Use **Slack** for notifications and quick conversations that don't need to last
    for more than 48 hours. Any information that is on Slack and is older than
    48 hours should be considered unreliable. If it is important enough, it needs
    to be recorded somewhere else.
-1. Use GitHub issues for traceable discussions. If you need to make a big decision
+1. Use **GitHub issues** for traceable discussions. If you need to make a big decision
    that everyone needs to be aware of and will span multiple days or weeks,
-   it needs to exist as a GitHub issue. 📌
+   it needs to exist as a GitHub issue](#github). 📌
 
-< TO BE DONE -- HOW TO OPEN ISSUES LIKE A PRO -- https://guides.github.com/features/issues/ >
 
-### **If it's not an issue, it doesn't exist.**
+< TO BE DONE > Quick tutorial on how to open an issue < TO BE DONE >
 
-### Communication methods
-
-In order to avoid duplicating work and making sure that everyone is on board
-with how things need to be done, there are a few rules you should try to follow.
-
+### How?
 1. Ask publicly if possible (preferentially by opening an issue). More people will see the question and you have a
    better chance of getting a good answer. Slack for quick things, a forum
    post for bigger things
 1. When choosing how and where to ask, try to guess what AOR is most likely
    to have an answer (hint: check the Member Directory) and ask in that slack channel or forum.
-   
-## Important documents and links
+
+
+## Important links in the Wiki
 
 So now that you know how to search for stuff and where things are generally
 stored, here is a list of important things that you should definitely read
