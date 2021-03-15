@@ -4,7 +4,7 @@ Welcome to the official Volunteer Onboarding page which is meant to be your **ma
 
 What's in this page:
 - [Onboarding checklist](#onboarding-checklist)
-- [Finding stuff](#finding-stuff)
+- [Documentation](#finding-stuff)
     - [This wiki](#this-wiki)
     - [Our Google Drive](#our-google-drive)
     - [GitHub](#github-forums)
