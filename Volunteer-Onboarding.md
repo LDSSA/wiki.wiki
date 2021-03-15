@@ -74,20 +74,13 @@ There are two main ways that you can find stuff in the google drive Index folder
 
 ### GitHub
 
-There are several GitHub repos in which we ignore the repo portion of it and
-only use the issue board as a way to track discussion and decisions for
-important things. These forums will always be under the LDSSA github
-organization and should always have notifications configured to send updates
-such as new topics or comments being left on topics. If you're wondering
-how a particular critical decision was made at any point, these are great
-places to look. Some examples of these are:
+_If it is not in an issue, it does not exist._
 
-1. [General forum](https://github.com/LDSSA/forum/issues) - This is a generall catch-all forum for all kinds of
-   things. We should probably break this down a bit more to be more focused
-   but in the meantime feel free to use this as a dumping ground for questions
-   as long as they are well-thought-out. It is hooked up to the slack `#forum`
-   channel where all notifications are sent.
-1. [Curriculum Development](https://github.com/LDSSA/curriculum-development) - This is where discussions around curriculum
+This is our motto here at the Academy. Any discussion that is to last for more than 2 days or any decision that should be known to all (usually all should) should be in an issue. For any public matter use the LDSSA/wiki, for anything related with notebook solutions and any other sensitive information that cannot be revealed to the students, please use the LDSSA/batch-5-instructors repo.
+
+1. [Wiki](https://github.com/LDSSA/wiki)
+2. [batch-5-instructors](https://github.com/LDSSA/batch-5-instructors)
+3. [Curriculum Development](https://github.com/LDSSA/curriculum-development) - This is where discussions around curriculum
    specific things are held.
 
 ## Communication
