@@ -29,9 +29,9 @@ Here details a list of things you will receive, which you should receive as a pa
     - Student's Slack of the ongoing Batch;
 3. Log your **GitHub handle** in the organization's GitHub to get **access** to all required tools and **GitHub** repos, depending on your AORs.
 
-_<TO-DO> Check how to give access to edit issue labels on the Wiki and add this to checklist.<TO-DO>_
+__<TO-DO> Check how to give access to edit issue labels on the Wiki and add this to checklist.<TO-DO>__
  
-In case you are missing anything from that list, please ask one of the following:
+In case you are missing anything from that list, please ask:
 - Minh (minh@lisbondatascience.org)
 - Catarina (catarina@lisbondatascience.org)
 
@@ -106,20 +106,17 @@ This is our motto here at the Academy. Any discussion that is to last for more t
 
 ## Important links in the Wiki
 
-So now that you know how to search for stuff and where things are generally
-stored, here is a list of important things that you should definitely read
-and be familiar with regardless of your role in the organization.
+Here is a list of important things that you should definitely read and be familiar with regardless of your role in the organization.
 
-1. [The mission and values](https://docs.google.com/document/d/1EDQF8lFZA0DYKhru57rxLI4d7s3ReiN90BFdjTHtP-Q/edit?usp=sharing) - Who are we?
-1. [The code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct) - If you've been accepted you will have already
-   seen this and agreed to it but you really should know it.
-1. [The Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)) - Learn about the difference between the LDSA and the
-   LDSSA. 
+1. [Our mission and values](https://docs.google.com/document/d/1EDQF8lFZA0DYKhru57rxLI4d7s3ReiN90BFdjTHtP-Q/edit?usp=sharing);
+1. [Our code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct) - If you've been accepted you will have already
+   seen this and agreed to it but you really should know it;
+1. [The Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)) - Learn about the difference between the LDSA and LDSSA;
 1. [The Starters Academy](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)) - Main reference for the format and what will
-   be covered in the Starters Academy.
+   be covered in the Starters Academy;
 1. [The academy AORs](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)- We divide responsibilities via things called
-   Areas of Responsibility
-1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory) - Who is responsible for what
+   Areas of Responsibility;
+1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory) - Who is responsible for what.
 
 ### Instructors [WIP]
 
@@ -150,6 +147,6 @@ documentation that you'll need to be aware of as well.
 * Submitting Notebooks
 * Quality Assurance Process
 
-### QA
+### QA [WIP]
 
 < _To be done._ >
