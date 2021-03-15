@@ -79,9 +79,7 @@ Make this your new motto! For any public matter open an issue on the LDSSA/wiki,
 1. [Wiki](https://github.com/LDSSA/wiki)
 2. [batch-5-instructors](https://github.com/LDSSA/batch-5-instructors)
 
-There are also repos specific to certain AORs, such as:
-3. [Curriculum Development](https://github.com/LDSSA/curriculum-development) - This is where discussions around curriculum
-   specific things are held.
+There are also repos specific to certain AORs, such as the [Curriculum Development](https://github.com/LDSSA/curriculum-development).
 
 ## Communication
 
