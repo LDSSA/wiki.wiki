@@ -39,4 +39,4 @@
 - [Where is the...](https://github.com/LDSSA/wiki/wiki/Where-is-the...)
 
 ### Student Success
-- [Polls from Batch 2](https://github.com/LDSSA/wiki/wiki/Poll-results-on-student-dropout-from-Batch-2)
+- [Poll results from Batch 2](https://github.com/LDSSA/wiki/wiki/Poll-results-on-student-dropout-from-Batch-2)
