@@ -62,9 +62,8 @@ Primary Enabler of **Marketing**, Social Media and Communication.
 [LinkedIn](https://www.linkedin.com/in/carolinaiglesiasmartins/)
 ***
 #### Catarina Cruz Silva
-_Research Engineer @ Unbabel_  
-Primary Enabler of **Teaching**.
-Data Science Instructor.  
+_Research Engineer @ Unbabel_
+President of Lisbon Data Science Academy. Primary Enabler of **Teaching**. Data Science Instructor.
 [LinkedIn](https://www.linkedin.com/in/catarinacsilva/)
 ***
 #### Ivo Bernardo
