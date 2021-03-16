@@ -43,6 +43,14 @@ The executive team consists of three people, which have generally behaved the sa
 |Admissions| - |
 |Documentation| Juliana Rodrigues |
 
+#### Prep Course
+
+| Area of Responsibility | People |
+|-|-|
+|Teaching|[Minh](#minh-hoang)|
+|Quality Assurance| Inês Pessoa |
+|Student Success| Ricardo Alberto |
+|Dev-Ops|[Miguel Dias](#miguel-dias)|
 
 
 ### All current staff
@@ -50,23 +58,23 @@ The executive team consists of three people, which have generally behaved the sa
 
 
 #### Carol Martins
-Primary Enabler of Marketing.  
+Primary Enabler of **Marketing**, Social Media and Communication.  
 [LinkedIn](https://www.linkedin.com/in/carolinaiglesiasmartins/)
 ***
 #### Catarina Cruz Silva
 _Research Engineer @ Unbabel_  
-Head of Teaching.  
+Primary Enabler of **Teaching**.
 Data Science Instructor.  
 [LinkedIn](https://www.linkedin.com/in/catarinacsilva/)
 ***
 #### Ivo Bernardo
 _Customer Analytics Manager @ Jerónimo Martins_  
-Primary Enabler of Partnerships.  
+Primary Enabler of **Partnerships**.  
 [LinkedIn](https://www.linkedin.com/in/ivobernardo/)
 ***
 #### Gábor Somogyi
 _Full Stack Developer_
-Primary enabler of Quality Assurance.  
+Primary enabler of **Quality Assurance**.  
 Alumni from 2018.  
 [LinkedIn](https://www.linkedin.com/in/gaborsomogyi/)
 ***
