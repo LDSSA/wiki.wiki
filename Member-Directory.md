@@ -47,10 +47,10 @@ The executive team consists of three people, which have generally behaved the sa
 
 | Area of Responsibility | People |
 |-|-|
-|Teaching|[Minh](#minh-hoang)|
-|Quality Assurance| Inês Pessoa |
-|Student Success| Ricardo Alberto |
-|Dev-Ops|[Miguel Dias](#miguel-dias)|
+|Teaching (Prep Course)|[Minh](#minh-hoang)|
+|Quality Assurance (Prep Course)| Inês Pessoa |
+|Student Success (Prep Course)| Ricardo Alberto |
+|Dev-Ops (Prep Course)|[Miguel Dias](#miguel-dias)|
 
 
 ### All current staff
