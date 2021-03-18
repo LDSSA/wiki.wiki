@@ -23,8 +23,9 @@
 ### For students 
 - [BLU office hours](https://github.com/LDSSA/wiki/wiki/BLU-Office-Hours)
 ### For new volunteers
-- [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
+- [Membership Types](https://docs.google.com/document/d/1kQSYyhxYkYIxTXOb2PbQF8qZfGikFzy_nypathWPJ5E/edit?usp=sharing)
 - [Volunteer Onboarding](https://github.com/LDSSA/wiki/wiki/Volunteer-Onboarding)
+- [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
 
 ### For instructors
 - [Creating hackathon teams](https://github.com/LDSSA/wiki/wiki/Creating-Hackathon-Teams)
