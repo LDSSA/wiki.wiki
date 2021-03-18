@@ -28,10 +28,10 @@
 - [Volunteer Onboarding](https://github.com/LDSSA/wiki/wiki/Volunteer-Onboarding)
 - [LDSA Primary Enabler Agreement](https://github.com/LDSSA/wiki/wiki/LDSA-Primary-Enabler-Agreement)
 
-### For LDSA staff
+### For staff
 
 - [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
-#### Guidelines for instructors
+Guidelines for instructors
 - [Creating hackathon teams](https://github.com/LDSSA/wiki/wiki/Creating-Hackathon-Teams)
 - [How to build learning units](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units)
 - [Updating exercise notebooks for SLUs](https://github.com/LDSSA/wiki/wiki/Updating-exercise-notebooks-for-SLUs)
