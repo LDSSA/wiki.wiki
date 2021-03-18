@@ -13,26 +13,22 @@
 - [How to help improve the materials](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials)
 - [FAQ](https://github.com/LDSSA/wiki/wiki/FAQ)
 
+### Data Science Prep Course
+- [Data Science Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course)
+
 ### For applicants 
 - [Application process](https://github.com/LDSSA/wiki/wiki/Application-process)
 - [Target audience and pre requisites for the Starters Academy](https://github.com/LDSSA/wiki/wiki/Target-audience-and-Pre-requisites-for-the-Starters-Academy)
 
 ### For students 
 - [BLU office hours](https://github.com/LDSSA/wiki/wiki/BLU-Office-Hours)
-- [Data Science Prep Course](https://github.com/LDSSA/wiki/wiki/Data-Science-Prep-Course)
-
 ### For new volunteers
 - [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
 - [Volunteer Onboarding](https://github.com/LDSSA/wiki/wiki/Volunteer-Onboarding)
 
 ### For instructors
-- [Releasing a BLU](https://github.com/LDSSA/wiki/wiki/%5BOps%5D-Releasing-a-BLU)
-- [Buddy system](https://github.com/LDSSA/wiki/wiki/Buddy-System)
-- [Capstone grading guidelines](https://github.com/LDSSA/wiki/wiki/Capstone-Grading-Guidelines)
 - [Creating hackathon teams](https://github.com/LDSSA/wiki/wiki/Creating-Hackathon-Teams)
-- [Hackathon leaderboard](https://github.com/LDSSA/wiki/wiki/Hackathon-Leaderboard)
 - [How to build learning units](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units)
-- [How to review learning units](https://github.com/LDSSA/wiki/wiki/How-to-review-learning-units)
 - [Updating exercise notebooks for SLUs](https://github.com/LDSSA/wiki/wiki/Updating-exercise-notebooks-for-SLUs)
 - [Using NBgrader for exercise notebooks](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks)
 

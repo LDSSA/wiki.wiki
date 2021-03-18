@@ -50,7 +50,7 @@ The expected time split for students is:
 - 20 minutes of teaching material
 - 25 minutes of exercise. 
 
-### 2. Large Learning Units (BLU) 
+### 2. Big Learning Units (BLU) 
 BLUs form the backbone of the Academy after the Bootcamp ends. They do not contain presentations, as they will be done exclusively in remote mode. The total time a student is expected to spend on a BLU is 5 hours (this is a minimum requirement, but should be used by instructors as the guideline to avoid excessive content). 
 The time expected time split for students is: 
 - 2 hours of teaching materials 
