@@ -1,15 +1,17 @@
 ### General
-- [Organization - Areas of responsibility](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)
+- [Lisbon Data Science Academy (organization)](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization))
+- [Organization - Areas of Responsibility (AORs)](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)
+- [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)
+- [Lisbon Data Science Academy teaching philosophy](https://github.com/LDSSA/wiki/wiki/Teaching-Philosophy)
 - [Code of Conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
 - [Exposing concerns](https://github.com/LDSSA/wiki/wiki/Exposing-concerns)
-- [Lisbon Data Science Academy (organization)](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization))
+
+### Lisbon Data Science Starters Academy (Course)
+- [Starters Academy program, structure and main concepts](https://github.com/LDSSA/wiki/wiki/Starters-Academy-program-structure-overview,-and-main-concepts)
 - [Starters Academy (Course)](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course))
 - [How to ask for and give help](https://github.com/LDSSA/wiki/wiki/How-to-ask-for-and-give-help)
 - [How to help improve the materials](https://github.com/LDSSA/wiki/wiki/How-to-help-improve-the-materials)
-- [Starters Academy program, structure and main concepts](https://github.com/LDSSA/wiki/wiki/Starters-Academy-program-structure-overview,-and-main-concepts)
-- [Lisbon Data Science Academy teaching philosophy](https://github.com/LDSSA/wiki/wiki/Teaching-Philosophy)
 - [FAQ](https://github.com/LDSSA/wiki/wiki/FAQ)
-- [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)
 
 ### For applicants 
 - [Application process](https://github.com/LDSSA/wiki/wiki/Application-process)
@@ -39,4 +41,4 @@
 - [Where is the...](https://github.com/LDSSA/wiki/wiki/Where-is-the...)
 
 ### Student Success
-- [Polls from Batch 2](https://github.com/LDSSA/wiki/wiki/Poll-results-on-student-dropout-from-Batch-2)
+- [Poll results from Batch 2](https://github.com/LDSSA/wiki/wiki/Poll-results-on-student-dropout-from-Batch-2)
