@@ -22,9 +22,11 @@
 
 ### For students 
 - [BLU office hours](https://github.com/LDSSA/wiki/wiki/BLU-Office-Hours)
+
 ### For new volunteers
 - [Membership Types](https://docs.google.com/document/d/1kQSYyhxYkYIxTXOb2PbQF8qZfGikFzy_nypathWPJ5E/edit?usp=sharing)
 - [Volunteer Onboarding](https://github.com/LDSSA/wiki/wiki/Volunteer-Onboarding)
+- [LDSA Primary Enabler Agreement](https://github.com/LDSSA/wiki/wiki/LDSA-Primary-Enabler-Agreement)
 - [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
 
 ### For instructors
