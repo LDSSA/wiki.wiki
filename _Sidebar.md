@@ -27,13 +27,16 @@
 - [Membership Types](https://docs.google.com/document/d/1kQSYyhxYkYIxTXOb2PbQF8qZfGikFzy_nypathWPJ5E/edit?usp=sharing)
 - [Volunteer Onboarding](https://github.com/LDSSA/wiki/wiki/Volunteer-Onboarding)
 - [LDSA Primary Enabler Agreement](https://github.com/LDSSA/wiki/wiki/LDSA-Primary-Enabler-Agreement)
-- [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
 
-### For instructors
+### For LDSA staff
+
+- [Recruiting and onboarding new instructors](https://github.com/LDSSA/wiki/wiki/Recruiting-and-Onboarding-New-Instructors)
+#### Guidelines for instructors
 - [Creating hackathon teams](https://github.com/LDSSA/wiki/wiki/Creating-Hackathon-Teams)
 - [How to build learning units](https://github.com/LDSSA/wiki/wiki/How-to-build-Learning-Units)
 - [Updating exercise notebooks for SLUs](https://github.com/LDSSA/wiki/wiki/Updating-exercise-notebooks-for-SLUs)
 - [Using NBgrader for exercise notebooks](https://github.com/LDSSA/wiki/wiki/Using-nbgrader-for-Exercise-Notebooks)
+
 
 ### Internal Ops
 - [Job posting approval (WIP)](https://github.com/LDSSA/wiki/wiki/Job-Posting-Approval-%5BWIP%5D)
