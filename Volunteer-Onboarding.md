@@ -5,22 +5,16 @@ Welcome to the official Volunteer Onboarding page which is meant to be your **ma
 What's in this page:
 - [Onboarding checklist](#onboarding-checklist)
 - [Documentation](#finding-stuff)
-    - [This wiki](#this-wiki)
-    - [Our Google Drive](#our-google-drive)
-    - [GitHub](#github-forums)
+   - [This wiki](#this-wiki)
+   - [Our Google Drive](#our-google-drive)
+   - [GitHub](#github-forums)
 - [Communication](#communication)
-    - [Communication tools](#communication-tools)
-    - [Communication methods](#communication-methods) 
-- [List of all important documents and links](#important-documents-and-links)
-- [Start guide for Instructors (WIP)](#instructors) _Read this if you're going to create a learning unit._
-- [Start guide for QAers (WIP)](#qa) _Read this if you're going to be a member of the Quality Assurance (QA) team._
+- [Important documents and links](#important-documents-and-links)
 
 
 ## Onboarding checklist
 
-This is the first step in your journey as a volunteer at the LDSA! Make sure you check all items on the checklist below:
-
-If you're still missing access to any of the items below, ask a member of the **Executive Team** or the **Documentation AOR** ([member directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)).
+Make sure you check all items on the checklist below before anything else. If you weren't given access to some of the items below, ask anyone from the Executive Team or the Documentation AOR ([member directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)).
 
    1. ⬜️ Read and agree to our [code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
 
@@ -28,7 +22,7 @@ If you're still missing access to any of the items below, ask a member of the **
     
    3. ⬜️ Have a staff Google Account (`@lisbondatascience.org`) with full access to Google Drive, Gmail and Calendar
 
-   4. ⬜️ Follow these calendars for all the important dates:
+   4. ⬜️ Add these Google calendars (associated with your staff account):
       - LDSSA Instructors Calendar -- our internal deadlines
       - LDSSA Batch #5 -- general deadlines visible to students
       - LDSSA Birthday Calendar
@@ -77,9 +71,9 @@ There are two main ways that you can find stuff in the google drive Index folder
 1. Use the regular google drive search bar
 1. Browse the folder structure looking inside of folders according to their AOR
 
-### GitHub issues
+### GitHub
 
-For any decision open an issue on the LDSSA/wiki, for anything related with notebook solutions and any other sensitive information that cannot be revealed to the students, please use the LDSSA/batch-5-instructors repo.
+For any general question, feedback, etc.,  **open an issue** on the LDSSA/wiki, for anything related with notebook solutions and any other sensitive information that cannot be revealed to the students, please use the LDSSA/batch-5-instructors repo.
 1. [Wiki](https://github.com/LDSSA/wiki)
 2. [batch-5-instructors](https://github.com/LDSSA/batch-5-instructors)
 
@@ -107,7 +101,7 @@ For any other thing however, do use the Wiki issues section.
    to have an answer (hint: check the [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)) and ask in that slack channel or forum.
 
 
-## Important links in the Wiki
+## Important documents and links
 
 Here is a list of important things that you should definitely read and be familiar with regardless of your role in the organization.
 
@@ -121,7 +115,7 @@ Here is a list of important things that you should definitely read and be famili
    Areas of Responsibility;
 1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory) - Who is responsible for what.
 
-### Instructors [WIP]
+### Start guide for instructors [WIP]
 
 _Disclaimer: this section is currently a work in progress, some of the info might be outdated._
 
@@ -150,6 +144,6 @@ documentation that you'll need to be aware of as well.
 * Submitting Notebooks
 * Quality Assurance Process
 
-### QA [WIP]
+### Start guide for QAers [WIP]
 
 < _To be done._ >
