@@ -107,16 +107,15 @@ For any other thing however, do use the Wiki issues section.
 Here is a list of important things that you should definitely read and be familiar with regardless of your role in the organization.
 
 1. [Our mission and values](https://docs.google.com/document/d/1EDQF8lFZA0DYKhru57rxLI4d7s3ReiN90BFdjTHtP-Q/edit?usp=sharing);
-1. [Our code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct) - If you've been accepted you will have already
-   seen this and agreed to it but you really should know it;
+1. [Our code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct) - If you've been accepted and gone through the checklist you already read and agreed to it;
 1. [The Academy](https://github.com/LDSSA/wiki/wiki/Lisbon-Data-Science-Academy-(Organization)) - Learn about the difference between the LDSA and LDSSA;
 1. [The Starters Academy](https://github.com/LDSSA/wiki/wiki/Starters-Academy-(Course)) - Main reference for the format and what will
    be covered in the Starters Academy;
 1. [The academy AORs](https://github.com/LDSSA/wiki/wiki/LDSA-Areas-of-Responsibility)- We divide responsibilities via things called
-   Areas of Responsibility;
+   Areas of Responsibility (AORs);
 1. [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory) - Who is responsible for what.
 
-### Start guide for instructors [WIP]
+## Start guide for instructors [WIP]
 
 _Disclaimer: this section is currently a work in progress, some of the info might be outdated._
 
@@ -145,6 +144,6 @@ documentation that you'll need to be aware of as well.
 * Submitting Notebooks
 * Quality Assurance Process
 
-### Start guide for QAers [WIP]
+## Start guide for QAers [WIP]
 
 < _To be done._ >
