@@ -22,18 +22,20 @@ This is the first step in your journey as a volunteer at the LDSA! Make sure you
 
 If you're still missing access to any of the items below, ask a member of the **Executive Team** or the **Documentation AOR** ([member directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)).
 
-- [] Read and agree to our [code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
+   1. ⬜️ Read and agree to our [code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
 
-- [] Have access to the _Leaders of LDSAcademy_ Slack workspace **and** any other relevant workspace (e.g. Prep Course, Batch 5):
+   2. ⬜️ Have access to the _Leaders of LDSAcademy_ Slack workspace **and** any other relevant workspace (e.g. Prep Course, Batch 5)
     
-- [] Have a staff Google Account (`@lisbondatascience.org`) with full access to Google Drive, Gmail and Calendar.
+   3. ⬜️ Have a staff Google Account (`@lisbondatascience.org`) with full access to Google Drive, Gmail and Calendar
 
-- [] Follow the following calendars for all the important dates:
+   4. ⬜️ Follow the following calendars for all the important dates:
     - **LDSSA Instructors Calendar**
     - **LDSSA Batch #5**
     - LDSSA Birthday Calendar
 
-- [] Ask a member of the dev-ops team to add your GitHub handle (username) to the organization's GitHub.
+   5. ⬜️ Ask a member of the dev-ops team to add your GitHub handle (username) to the organization's GitHub
+
+   6. ⬜️ Introduce yourself on Slack! 😀
 
 **If** you are going to be an AOR Primary Enabler (the lead of an AOR) you also need to sign the [LDSA Primary Enabler Agreement](https://github.com/LDSSA/wiki/wiki/LDSA-Primary-Enabler-Agreement).
 
