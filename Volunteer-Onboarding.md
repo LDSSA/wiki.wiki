@@ -8,34 +8,38 @@ What's in this page:
     - [This wiki](#this-wiki)
     - [Our Google Drive](#our-google-drive)
     - [GitHub](#github-forums)
-- [Communication](#communication) _**If it is not in an issue, it does not exist!**_
+- [Communication](#communication)
     - [Communication tools](#communication-tools)
     - [Communication methods](#communication-methods) 
 - [List of all important documents and links](#important-documents-and-links)
-- [Start guide for Instructors](#instructors) _Read this if you're going to create a learning unit._
-- [Start guide for QAers](#qa) _Read this if you're going to be a member of the Quality Assurance (QA) team._
+- [Start guide for Instructors (WIP)](#instructors) _Read this if you're going to create a learning unit._
+- [Start guide for QAers (WIP)](#qa) _Read this if you're going to be a member of the Quality Assurance (QA) team._
 
 
 ## Onboarding checklist
-You're now official part of the team! Let's make sure you get all the necessary things to get started.
-Here details a list of things you will receive, which you should receive as a part of the Onboarding process.
 
-1. **Staff Google Account** with full access to Google Drive, Gmail and the Calendar. This will give you access to all important dates and deadlines:
-    - LDSSA Batch #4;
-    - LDSSA Birthday Calendar;
-    - LDSSA Instructors Calendar.
-2. **Access to Slack** workspaces:
-    - Leaders of LDSAcademy;
-    - Student's Slack of the ongoing Batch;
-3. Log your **GitHub handle** in the organization's GitHub to get **access** to all required tools and **GitHub** repos, depending on your AORs.
+This is the first step in your journey as a volunteer at the LDSA! Make sure you check all items on the checklist below:
 
-__<TO-DO> Check how to give access to edit issue labels on the Wiki and add this to checklist.<TO-DO>__
- 
-In case you are missing anything from that list, please ask:
-- Minh (minh@lisbondatascience.org)
-- Catarina (catarina@lisbondatascience.org)
+If you're still missing access to any of the items below, ask a member of the **Executive Team** or the **Documentation AOR** ([member directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)).
 
-Alternatively, you can open an issue [on the Wiki](https://github.com/LDSSA/wiki/issues) and your request will be redirected to someone who can help.
+- [] Read and agree to our [code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
+
+- [] Have access to the _Leaders of LDSAcademy_ Slack workspace **and** any other relevant workspace (e.g. Prep Course, Batch 5):
+    
+- [] Have a staff Google Account (`@lisbondatascience.org`) with full access to Google Drive, Gmail and Calendar.
+
+- [] Follow the following calendars for all the important dates:
+    - **LDSSA Instructors Calendar**
+    - **LDSSA Batch #5**
+    - LDSSA Birthday Calendar
+
+- [] Ask a member of the dev-ops team to add your GitHub handle (username) to the organization's GitHub.
+
+**If** you are going to be an AOR Primary Enabler (the lead of an AOR) you also need to sign the [LDSA Primary Enabler Agreement](https://github.com/LDSSA/wiki/wiki/LDSA-Primary-Enabler-Agreement).
+
+You're now official part of the team!
+
+
 
 ## Finding stuff
 
@@ -71,15 +75,15 @@ There are two main ways that you can find stuff in the google drive Index folder
 1. Use the regular google drive search bar
 1. Browse the folder structure looking inside of folders according to their AOR
 
-### GitHub
+### GitHub issues
 
-_If it is not in an issue, it does not exist._
-
-Make this your new motto! For any public matter open an issue on the LDSSA/wiki, for anything related with notebook solutions and any other sensitive information that cannot be revealed to the students, please use the LDSSA/batch-5-instructors repo.
+For any decision open an issue on the LDSSA/wiki, for anything related with notebook solutions and any other sensitive information that cannot be revealed to the students, please use the LDSSA/batch-5-instructors repo.
 1. [Wiki](https://github.com/LDSSA/wiki)
 2. [batch-5-instructors](https://github.com/LDSSA/batch-5-instructors)
 
-There are also repos specific to certain AORs, such as the [Curriculum Development](https://github.com/LDSSA/curriculum-development).
+There are also repos specific to certain AORs, such as the [Curriculum Development](https://github.com/LDSSA/curriculum-development). If you're working in QA, for example, you'll be given access to specific repos where you should open work-related issues.
+
+For any other thing however, do use the Wiki issues section.
 
 ## Communication
 
@@ -90,17 +94,15 @@ There are also repos specific to certain AORs, such as the [Curriculum Developme
    to be recorded somewhere else.
 1. Use **GitHub issues** for traceable discussions. If you need to make a big decision
    that everyone needs to be aware of and will span multiple days or weeks,
-   it needs to exist as a GitHub issue](#github). 📌
+   it needs to exist as a [GitHub issue](#github-issues).
 
-
-< TO BE DONE > Quick tutorial on how to open an issue < TO BE DONE >
+> _**If it's not a GitHub issue, it doesn't exist.**_ 🌳
 
 ### How?
-1. Ask publicly if possible (preferentially by opening an issue). More people will see the question and you have a
-   better chance of getting a good answer. Slack for quick things, a forum
-   post for bigger things
+1. Ask publicly if possible. More people will see the question and you have a
+   better chance of getting a good answer.
 1. When choosing how and where to ask, try to guess what AOR is most likely
-   to have an answer (hint: check the Member Directory) and ask in that slack channel or forum.
+   to have an answer (hint: check the [Member Directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)) and ask in that slack channel or forum.
 
 
 ## Important links in the Wiki
