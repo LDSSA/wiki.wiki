@@ -12,7 +12,7 @@ What's in this page:
 
 ## Onboarding checklist
 
-Make sure you check all items on the checklist below before anything else. If you weren't given access to some of the items below, ask anyone from the Executive Team or the Documentation AOR ([member directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)).
+Make sure you check all items on the checklist below before anything else. If you need help, ask anyone from the Executive Team or the Documentation AOR ([member directory](https://github.com/LDSSA/wiki/wiki/Member-Directory)).
 
    1. ⬜️ Read and agree to our [code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
 
@@ -20,10 +20,10 @@ Make sure you check all items on the checklist below before anything else. If yo
     
    3. ⬜️ Have a staff Google Account (`@lisbondatascience.org`) with full access to Google Drive, Gmail and Calendar
 
-   4. ⬜️ Add these Google calendars (associated with your staff account):
-      - LDSSA Instructors Calendar -- our internal deadlines
-      - LDSSA Batch #5 -- general deadlines visible to students
-      - LDSSA Birthday Calendar
+   4. ⬜️ Subscribe to these Google calendars (associated with your staff account):
+      - [LDSSA Instructors Calendar](https://calendar.google.com/calendar/embed?src=c_oqhjbe9r3cv5kqkotkes373dog%40group.calendar.google.com&ctz=Europe%2FLisbon) -- our internal deadlines _(you need to be logged in with your LDSA account!)_
+      - [LDSSA Birthday Calendar](https://calendar.google.com/calendar/embed?src=c_ki195gmib0aln8b8ipk6cg925c%40group.calendar.google.com&ctz=Europe%2FLisbon) _(you need to be logged in with your LDSA account!)_
+      - LDSSA Batch #5 (to be created) -- general deadlines visible to students
 
    5. ⬜️ Ask a member of the dev-ops team to add your GitHub handle (username) to the organization's GitHub
 
