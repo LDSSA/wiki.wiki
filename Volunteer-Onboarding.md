@@ -24,14 +24,14 @@ If you're still missing access to any of the items below, ask a member of the **
 
    1. ⬜️ Read and agree to our [code of conduct](https://github.com/LDSSA/wiki/wiki/Code-of-Conduct)
 
-   2. ⬜️ Have access to the _Leaders of LDSAcademy_ Slack workspace **and** any other relevant workspace (e.g. Prep Course, Batch 5)
+   2. ⬜️ Have access to the _Leaders of LDSAcademy_ Slack workspace **and** other relevant workspaces (e.g. Batch 5)
     
    3. ⬜️ Have a staff Google Account (`@lisbondatascience.org`) with full access to Google Drive, Gmail and Calendar
 
-   4. ⬜️ Follow the following calendars for all the important dates:
-    - **LDSSA Instructors Calendar**
-    - **LDSSA Batch #5**
-    - LDSSA Birthday Calendar
+   4. ⬜️ Follow these calendars for all the important dates:
+      - LDSSA Instructors Calendar -- our internal deadlines
+      - LDSSA Batch #5 -- general deadlines visible to students
+      - LDSSA Birthday Calendar
 
    5. ⬜️ Ask a member of the dev-ops team to add your GitHub handle (username) to the organization's GitHub
 
