@@ -54,46 +54,54 @@ Since the schedule is tight, you should do everything that you can in order to c
 <br>
 
 # Schedule
-As mentioned previously, this is our suggested schedule to help you keep track of your learning. That being said, feel free to skip certain topics you already knew. The other way around, take the time to study the materials that you are not comfortable with.
+As mentioned previously, this is our suggested schedule to help you keep track of your learning. That being said, feel free to skip certain topics you already know. The other way around, take the time to study the materials that you are not comfortable with.
 
-Below we listed the 15 learning units that you need to complete, and when you should finish all the materials and exercises.
+Below we listed the 18 learning units that you need to complete, and when you should finish all the materials and exercises.
 
-### Week 0: 23/03/2020 - 29/04/2020
-- Setting up (Follow the instructions from ds-prep-course README.md)
-- SLU000 - Jupyter Notebook 
+### Week 0: 29/03/2021 - 04/04/2021
+- Setting up (Follow the instructions from [`ds-prep-course-2021`](https://github.com/LDSSA/ds-prep-course-2021))
+- SLU00 - Jupyter Notebook 
 
-### Week 1: 30/03/2020 - 05/04/2020
-- SLU01 - Programming Basics
-- SLU02 - Data Structures
+### Week 1: 05/04/2021 - 11/04/2021
+- SLU01 - Command Lines & Text Editor
+- SLU02 - Programming Basics
 
-### Week 2: 06/04/2020 - 12/04/2020
-- SLU03 - Flow Control
-- SLU04 - Functions Fundamentals
+### Week 2: 12/04/2021 - 18/04/2021
+- SLU03 - Git Basics
+- SLU04 - Data Structures
 
-### Week 3: 13/04/2020 - 19/04/2020
-- SLUO5 - Functions Intermediate
-- SLU06 - String & File Handing
+### Week 3: 19/04/2021 - 25/04/2021
+- SLUO5 - Git Intermediate
+- SLU06 - Flow Control
 
-### Week 4: 20/04/2020 - 26/04/2020
-- SLU07 - Object Oriented Programming Basics
+### Week 4: 26/04/2021 - 02/05/2021
+- SLU07 - Functions: Fundamentals
+- SLU08 - Functions: Intermediate
 
-### Week 5: 27/04/2020 - 03/05/2020
-- SLU08 - Object Oriented Programming Inheritance
+### Week 5: 03/05/2021 - 09/05/2021
+- SLU09 - OOP Basics
 
-### Week 6: 04/05/2020 - 10/05/2020
-- SLU09 - Numpy & Linear Algebra Basics
-- SLU010 - Numpy & Linear Algebra Intermediate
+### Week 6: 10/05/2021 - 16/05/2021
+- SLU10 - OOP Inheritance
+- SLU11 - String & File Handling
 
-### Week 7: 11/05/2020 - 17/05/2020
-- SLU11 - Command Lines
-- SLU12 - Git Basics
+### Week 7: 17/05/2021 - 23/05/2021
+- SLU12 - Linear Algebra & NumPy, Part 1
 
-### Week 8: 18/05/2020 - 24/05/2020
-- SLU13 - Git Intermediate
+### Week 8: 24/05/2021 - 30/05/2021
+- SLU13 - Linear Algebra & NumPy, Part 2
 - SLU14 - Modules & Packages
 
-### Week 9: 25/05/2020 - 29/05/2020
-- SLU14 - Final projects
+### Week 9: 31/05/2021 - 06/06/2021
+- SLU15 - Debugging
+- SLU16 - Final Project
+
+### Week 10: 07/06/2021 - 13/06/2021
+- SLU17 - Exam Prep I
+
+### Week 11: 14/06/2021 - 20/06/2021
+- SLU18 - Exam Prep II
+
 
 <br>
 
