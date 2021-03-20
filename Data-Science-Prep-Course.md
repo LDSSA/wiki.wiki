@@ -1,6 +1,23 @@
 What's in this page:
-- [What will be covered](#what-will-be-covered)
-- [What will be covered](#what-will-be-covered)
+
+- [Course overview](#course-overview)
+    - [What will be covered](#what-will-be-covered)
+    - [When is the Prep Course](#when-is-the-prep-course)
+    - [Fees](#fees)
+- [How does the Prep Course work](#how-does-the-prep-course-work)
+    - [Learning materials](#learning-materials)
+    - [What support will I receive during the course](#what-support-will-i-receive-during-the-course)
+    - [Time requirements](#time-requirements)
+    - [Deadlines](#deadlines)
+- [Schedule](#schedule)
+- [Practicalities](#practicalities)
+- [Late policy](#late-policy)
+- [How to ask for help](#how-to-ask-for-help)
+- [Frequently Asked Questions](#frequently-asked-questions)
+
+<br>
+
+# Course overview
 
 The Data Science Prep Course (Prep Course) is a preparation course designed to equip you with prerequisite knowledge in order to enter the Lisbon Data Science Starters Academy. Having said that, the Prep Course would still be useful for anyone interested in learning Data Science, whether or not it is through Lisbon Data Science Academy; or who is simply looking to gain foundational knowledge in Python programming. 
 
@@ -75,7 +92,7 @@ Below we listed the 15 learning units that you need to complete, and when you sh
 - SLU14 - Final projects
 
 # Practicalities
-Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #setup, #week-1, #week-2, #week-3. Questions should be posted to the right channels, e.g. You have a question about Week 2- SLU04 - Functions Fundamentals, so you should go to #week-2 channel and post your questions there.
+Here we will talk about each of the channels available in our slack channel and how they should be used. This is super important because it dictates how important information will be organized. Essentially, there will be a Slack channel dedicated to each week's materials, e.g. #setup, #week-01, #week-02, #week-03. Questions should be posted to the right channels, e.g. If you have a question about Week 02, you should go to #week-02 channel and post your questions there.
 
 ![](https://i.imgur.com/rF06usq.png)
 
