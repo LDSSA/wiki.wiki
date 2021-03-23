@@ -5,7 +5,7 @@ What's in this page:
 - [Documentation](#finding-stuff)
    - [This wiki](#this-wiki)
    - [Our Google Drive](#our-google-drive)
-   - [GitHub](#github-forums)
+   - [GitHub](#github)
 - [Communication](#communication)
 - [Important documents and links](#important-documents-and-links)
 
