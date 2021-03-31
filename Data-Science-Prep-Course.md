@@ -1,4 +1,4 @@
-Please visit the new page here: https://ldssa.github.io/wiki/DS%20Prep%20Course/Data-Science-Prep-Course/.
+This page was moved to https://ldssa.github.io/wiki/DS%20Prep%20Course/Data-Science-Prep-Course/.
 
 ---
 
