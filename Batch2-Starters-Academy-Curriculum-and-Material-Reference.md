@@ -1,4 +1,4 @@
-This page was archived.
+This page was archived. Refer to https://github.com/LDSSA/wiki/tree/main/old_wiki if you wish to see its contents.
 
 ---
 
